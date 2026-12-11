@@ -128,6 +128,10 @@
     if (!window.JZAnalytics && !document.querySelector('script[data-jz-analytics]')) {
       var a = document.createElement('script'); a.src = REL + 'assets/analytics.js?v=20260921'; a.defer = true; a.setAttribute('data-jz-analytics', '1'); document.body.appendChild(a);
     }
+    // 联系二维码：卫瓴智能码
+    if (!window.JZContactQr && !document.querySelector('script[data-jz-qr]')) {
+      var q = document.createElement('script'); q.src = REL + 'assets/contact-qr.js?v=20261211'; q.defer = true; q.setAttribute('data-jz-qr', '1'); document.body.appendChild(q);
+    }
     // 全站对话层：加载 askbar.js（AI-native 大改核心）
     if (!window.__jzab && !document.querySelector('script[data-jzab]')) {
       var s = document.createElement('script'); s.src = REL + 'assets/askbar.js?v=20261018'; s.defer = true; s.setAttribute('data-jzab', '1'); document.body.appendChild(s);
@@ -137,7 +141,7 @@
   // ---- 全局弹窗 API（nav 内联 onclick 依赖）----
   window.openModal = function (id) { var el = document.getElementById(id); if (el) { el.classList.add('open'); document.body.style.overflow = 'hidden'; } };
   window.closeModal = function (id) { var el = document.getElementById(id); if (el) { el.classList.remove('open'); document.body.style.overflow = ''; } };
-  window.openContact = function () { window.openModal('contactModal'); };
+  window.openContact = function () { window.openModal('contactModal'); if (window.JZContactQr) window.JZContactQr.show(document.querySelector('#contactModal .qr-img')); };
 
   function wire() {
     var nav = document.getElementById('nav');
