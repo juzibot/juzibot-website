@@ -1,33 +1,51 @@
-/* 联系二维码：从卫瓴取智能码，取不到就显示页面里原来的静态码。
-   - 没用卫瓴手册里的 qrcode-custom-comp 脚本，直接调它背后的取码接口。那个脚本要等
-     访客上报（marketing_track/track）成功才取码，2026-12-11 实测上报接口一直 503，码永远出不来。
-   - 二维码要露出时才取，卫瓴每取一次就分出一个新码；同一次访问只取一次。
-   - 传给卫瓴的只有当前页面网址，没有来源和停留时长。
+/* 联系二维码 + 访客上报：按卫瓴《扫码加微组件技术部署手册（自定义）》接入。
+   - 页面一打开就初始化卫瓴脚本，它会上报页面网址、标题、来源，之后每 5 秒报一次停留时长（最多 5 分钟）。
+   - 二维码要露出时才取码：卫瓴每取一次就分出一个新码，同一次访问只取一次。
+   - 卫瓴脚本要等上报成功才取码，上报失败时不会回调，
+     所以自己计时，超时就显示页面里原来的静态码。
+   - 测试要用有界面的真实浏览器：卫瓴按 User-Agent 拦无头浏览器和命令行，上报接口会回 503。
    用法：window.JZContactQr.show(img) */
 (function () {
   if (window.JZContactQr) return;
 
-  var API = 'https://scrm-wx.weiling.cn/client_v2/live_code/select_code';
+  var SDK_URL = 'https://material.weiling.cn/h5/willing-third-party-js/v1/qrcode-custom-comp-v1.min.js';
   var WL_ID = 'wpW2WmDAAAJTiOeDOb7LlMNAXvLgYmYw';
   // 必须是字符串：这个数超过 JS 整数精度，写成数字会变成另一个 id
   var WL_QRCODE_ID = '2130977280968159232';
-  var TIMEOUT = 4000;
-  var pending = null;
+  var TIMEOUT = 8000;
 
+  var sdk = new Promise(function (resolve, reject) {
+    var s = document.createElement('script');
+    s.id = 'wlQRCS';
+    s.src = SDK_URL;
+    s.async = true;
+    s.onerror = function () { reject(new Error('sdk load failed')); };
+    s.onload = function () {
+      try {
+        window.wlQrcodeCustomComp.init({ wl_id: WL_ID });
+        resolve(window.wlQrcodeCustomComp);
+      } catch (e) { reject(e); }
+    };
+    document.head.appendChild(s);
+  });
+  sdk.catch(function () {}); // 没打开二维码的页面不用报错
+
+  var pending = null;
   function load() {
     if (pending) return pending;
     pending = new Promise(function (resolve, reject) {
-      setTimeout(function () { reject(new Error('timeout')); }, TIMEOUT);
-      fetch(API + '?corp_id=' + WL_ID + '&code_channel_id=' + WL_QRCODE_ID + '&url=' + encodeURIComponent(location.href), { credentials: 'include' })
-        .then(function (r) { return r.json(); })
-        .then(function (res) {
-          var url = res && res.code === 200 && res.data && res.data.qr_code;
-          if (!url) throw new Error('no qr_code');
+      var timer = setTimeout(function () { reject(new Error('timeout')); }, TIMEOUT);
+      sdk.then(function (comp) {
+        comp.getQrCodeUrl({ wl_qrcode_id: WL_QRCODE_ID }, function (res) {
+          var url = res && res.data && res.data.qr_code;
+          if (!url) { reject(new Error('no qr_code')); return; }
+          clearTimeout(timer); // 码已经拿到，只差下图，慢网多等一会儿也比退回旧码好
           var probe = new Image();
           probe.onload = function () { resolve(url); };
           probe.onerror = function () { reject(new Error('image load failed')); };
           probe.src = url;
-        }).catch(reject);
+        });
+      }).catch(reject);
     });
     return pending;
   }
