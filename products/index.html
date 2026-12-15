@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>产品 · 六个产品基建 | 句子互动</title>
+<meta name="description" content="句子互动的六个产品基建：Mio 和 Mio Tag 是人直接用的入口，Mio Builder 把智能体搭出来，句子 CLI 接上现有业务系统，句子懂行是全公司共用的公司智脑，句子守护从上线前到每天运行全程把关。" />
+<link rel="icon" href="../logo.png" />
+<link rel="canonical" href="https://juzibot.com/products/" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link rel="stylesheet" href="../assets/site.css?v=20260921" />
+<style>
+  /* scoped · 仅用 site.css 既有变量，承接首页配色，不引入异色 */
+  .ph{position:relative;overflow:hidden;padding:clamp(96px,12vh,132px) var(--gut) clamp(40px,5vw,64px);
+    background:radial-gradient(1100px 540px at 82% 4%,var(--blue-100),transparent 60%),
+               radial-gradient(680px 480px at 4% 10%,var(--orange-lt),transparent 56%),
+               linear-gradient(180deg,var(--blue-50),#fff 78%)}
+  .ph .wrap{position:relative}
+  .crumbs{display:flex;align-items:center;gap:9px;font-size:13px;color:var(--ink-3);margin-bottom:clamp(14px,2vw,20px);flex-wrap:wrap}
+  .crumbs a{color:var(--ink-2)}
+  .crumbs a:hover{color:var(--blue)}
+  .crumbs .sep{color:var(--line)}
+  .crumbs .here{color:var(--ink-2);font-weight:650}
+  .ph-grid{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(28px,3.4vw,48px);align-items:center}
+  .ph h1{font-size:clamp(30px,3.5vw,46px);font-weight:850;letter-spacing:-.04em;line-height:1.14;
+    word-break:keep-all;text-wrap:balance;margin-bottom:clamp(14px,1.8vw,20px)}
+  .ph h1 .accent{color:var(--blue)}
+  .ph-lede{font-size:clamp(15.5px,1.3vw,17.5px);color:var(--ink-2);max-width:46ch;line-height:1.75}
+  .ph-lede strong{color:var(--ink);font-weight:700}
+  .ph-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:clamp(20px,2.4vw,28px)}
+
+  /* —— 六个产品基建 · 总图 —— */
+  .map{display:grid;grid-template-columns:minmax(0,1fr) clamp(150px,15vw,190px);gap:12px;min-width:0}
+  .map-l{display:flex;flex-direction:column;min-width:0}
+  .band{display:grid;grid-template-columns:86px minmax(0,1fr) minmax(0,1fr);gap:10px;align-items:stretch;
+    border-radius:var(--radius-sm);padding:10px 12px;border:1.5px solid var(--blue-200);background:var(--blue-50)}
+  .band.b{background:#F1FBF9;border-color:#BFEDE5}
+  .band.c{background:var(--ink);border-color:var(--ink)}
+  .band-lab{display:flex;flex-direction:column;justify-content:center;gap:3px;min-width:0}
+  .band-lab b{font-size:14.5px;font-weight:850;letter-spacing:-.01em}
+  .band-lab span{font-size:11.5px;color:var(--ink-2);line-height:1.4}
+  .band.c .band-lab b{color:#fff}.band.c .band-lab span{color:#A5B4FC}
+  .cell{display:flex;flex-direction:column;justify-content:center;gap:3px;background:#fff;border:1.5px solid var(--line);
+    border-radius:11px;padding:10px 13px;min-width:0;transition:transform .3s var(--ease),box-shadow .3s var(--ease),border-color .3s}
+  .cell:hover{transform:translateY(-2px);border-color:var(--blue);box-shadow:var(--shadow-soft)}
+  .cell h5{font-size:16.5px;font-weight:850;letter-spacing:-.02em;line-height:1.25}
+  .cell h5 small{display:block;font-size:11.5px;font-weight:700;color:var(--blue);letter-spacing:.02em;margin-top:2px}
+  .cell p{font-size:12.5px;line-height:1.5;color:var(--ink-2)}
+  .band.c .cell{grid-column:2/4;background:#1E293B;border-color:#334155}
+  .band.c .cell:hover{border-color:#818CF8}
+  .band.c .cell h5{color:#fff;font-size:18px}.band.c .cell h5 small{color:#A5B4FC}
+  .band.c .cell p{color:#CBD5E1}
+  .chips{display:flex;gap:7px;margin-top:5px;flex-wrap:wrap}
+  .chips i{font-style:normal;font-size:11.5px;font-weight:700;color:#fff;background:var(--blue);border-radius:6px;padding:2px 9px}
+  .gap{display:grid;grid-template-columns:86px minmax(0,1fr) minmax(0,1fr);gap:10px;padding:0 12px;height:26px;align-items:center}
+  .gap div{display:flex;justify-content:center;gap:14px;font-size:11px;font-weight:700;color:var(--blue);white-space:nowrap}
+  .gap.one div{grid-column:2/4}
+  .guard{display:flex;flex-direction:column;gap:8px;background:#fff;border:2px solid var(--blue);border-radius:var(--radius-sm);
+    padding:13px 14px;min-width:0;transition:box-shadow .3s var(--ease)}
+  .guard:hover{box-shadow:var(--shadow)}
+  .guard-tt{display:flex;flex-direction:column;gap:2px;padding-bottom:8px;border-bottom:1.5px dashed var(--blue-200)}
+  .guard-tt b{font-size:17.5px;font-weight:850;color:var(--blue);letter-spacing:-.02em}
+  .guard-tt span{font-size:11.5px;color:var(--ink-2);line-height:1.45}
+  .guard-st{display:flex;flex-direction:column;gap:2px;flex:1;justify-content:center}
+  .guard-st small{font-size:11px;font-weight:800;color:var(--blue);letter-spacing:.08em}
+  .guard-st p{font-size:12.3px;line-height:1.5;color:var(--ink-2)}
+  .map-foot{grid-column:1/3;background:var(--orange-lt);border:1px solid #A7E9DF;border-radius:10px;padding:8px 14px;
+    font-size:12.8px;color:var(--ink-2);line-height:1.6}
+  .map-foot b{color:var(--ink)}
+
+  /* —— 分层区块 —— */
+  .duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,1.6vw,22px);margin-top:clamp(28px,3.4vw,44px)}
+  .prod{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(22px,2.4vw,30px);box-shadow:var(--shadow-soft);min-width:0}
+  .prod-hd{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+  .prod-hd h3{font-size:clamp(24px,2.4vw,32px);font-weight:850;letter-spacing:-.03em;line-height:1.2}
+  .prod-hd .role{font-size:13px;font-weight:750;color:var(--blue);background:var(--blue-50);border:1px solid var(--blue-200);
+    padding:3px 11px;border-radius:999px}
+  .prod .one{font-size:16px;font-weight:650;color:var(--ink);line-height:1.6;margin-top:12px}
+  .prod .ap-feats{margin-top:14px}
+  .prod .ap-feats li{color:var(--ink-2);padding-left:22px}
+  .prod .ap-feats li::before{content:"";position:absolute;left:2px;top:9px;width:7px;height:7px;border-radius:50%;background:var(--orange);border:0}
+  .prod .ap-feats li::after{display:none}
+  .prod-art{margin-top:20px}
+  .prod-art img{width:100%;height:auto;border:1px solid var(--line);border-radius:var(--radius-sm);background:#F6F8FE}
+  .cap{font-family:var(--mono);font-size:11px;letter-spacing:.06em;color:var(--ink-3);margin-top:8px}
+  .prod-links{display:flex;flex-wrap:wrap;gap:18px;margin-top:auto;padding-top:20px}
+  .prod-links a{display:inline-flex;align-items:center;gap:7px;font-size:14px;font-weight:700;color:var(--blue)}
+  .prod-links a:hover{color:var(--blue-deep)}
+  .prod-links a.sub2{color:var(--ink-2)}
+  /* Mio Tag · 群聊示意 */
+  .chat{border:1px solid var(--line);border-radius:var(--radius-sm);background:#F6F8FE;overflow:hidden}
+  .chat-top{display:flex;align-items:center;gap:8px;padding:10px 14px;background:#fff;border-bottom:1px solid var(--line);
+    font-size:13px;font-weight:750}
+  .chat-top span{font-weight:500;color:var(--ink-3);font-size:12px}
+  .chat-msgs{display:flex;flex-direction:column;gap:12px;padding:14px}
+  .cm{display:flex;gap:9px;align-items:flex-start}
+  .cm .av{flex:0 0 30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:800;color:#fff;background:#94A3B8}
+  .cm.bot .av{background:var(--blue)}
+  .cm .bd{min-width:0}
+  .cm .nm{font-size:11.5px;color:var(--ink-3);margin-bottom:3px}
+  .cm .tx{display:inline-block;background:#fff;border:1px solid var(--line);border-radius:4px 12px 12px 12px;padding:8px 12px;
+    font-size:13.5px;line-height:1.6;color:var(--ink)}
+  .cm .tx em{font-style:normal;color:var(--blue);font-weight:700}
+  .cm.bot .tx{border-color:var(--blue-200);background:#fff}
+  .cm .done{display:flex;flex-direction:column;gap:4px;margin-top:6px}
+  .cm .done i{font-style:normal;font-size:12.5px;color:var(--ink-2)}
+  .cm .done i::before{content:"✓";color:var(--orange-deep);font-weight:800;margin-right:7px}
+
+  /* 公司智脑 · 深色带 */
+  .brain{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:clamp(24px,3vw,44px);align-items:center;
+    margin-top:clamp(28px,3.4vw,44px);background:var(--ink);border-radius:var(--radius-lg);padding:clamp(24px,3vw,44px);color:#fff}
+  .brain h3{font-size:clamp(26px,2.6vw,36px);font-weight:850;letter-spacing:-.03em}
+  .brain .role{display:inline-block;font-size:13px;font-weight:750;color:#C7D2FE;border:1px solid #475569;padding:3px 11px;border-radius:999px;margin-left:10px;vertical-align:middle}
+  .brain p{font-size:15.5px;line-height:1.8;color:#CBD5E1;margin-top:14px}
+  .brain .chips{margin-top:16px}
+  .brain .chips i{font-size:13px;padding:4px 12px}
+  .brain ul{list-style:none;margin-top:18px;display:grid;gap:9px}
+  .brain li{position:relative;padding-left:20px;font-size:14.5px;line-height:1.6;color:#E2E8F0}
+  .brain li::before{content:"";position:absolute;left:0;top:9px;width:8px;height:8px;border-radius:50%;background:var(--orange)}
+  .brain img{width:100%;height:auto;border-radius:var(--radius-sm);border:1px solid #334155}
+  .brain .cap{color:#94A3B8}
+  .brain .prod-links a{color:#A5B4FC}
+  .brain .prod-links a:hover{color:#fff}
+
+  /* 句子守护 · 三步 */
+  .g3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,1.6vw,20px);margin-top:clamp(28px,3.4vw,44px)}
+  .gstep{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(20px,2.2vw,28px);box-shadow:var(--shadow-soft)}
+  .gstep small{font-family:var(--mono);font-size:11.5px;font-weight:700;letter-spacing:.14em;color:var(--orange-deep)}
+  .gstep h3{font-size:clamp(19px,1.8vw,23px);font-weight:820;letter-spacing:-.02em;line-height:1.35;margin-top:10px}
+  .gstep p{font-size:14.5px;line-height:1.7;color:var(--ink-2);margin-top:10px}
+  .gshot{margin-top:clamp(14px,1.6vw,20px)}
+  .gshot img{width:100%;height:auto;aspect-ratio:2880/1130;object-fit:cover;object-position:top;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-soft)}
+  .more{display:inline-flex;align-items:center;gap:7px;font-size:14px;font-weight:700;color:var(--blue);margin-top:16px}
+
+  /* 越用越好 · 四步环 */
+  .loop{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:clamp(28px,3.4vw,44px);
+    border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;box-shadow:var(--shadow-soft)}
+  .lp{position:relative;padding:clamp(20px,2.2vw,28px);border-right:1px solid var(--line)}
+  .lp:last-child{border-right:0}
+  .lp .n{font-family:var(--mono);font-size:12px;font-weight:700;color:var(--blue);letter-spacing:.1em}
+  .lp h3{font-size:clamp(18px,1.7vw,22px);font-weight:820;letter-spacing:-.02em;margin-top:8px;line-height:1.35}
+  .lp p{font-size:14px;line-height:1.7;color:var(--ink-2);margin-top:8px}
+  .lp:not(:last-child)::after{content:"→";position:absolute;right:-11px;top:50%;transform:translateY(-50%);width:22px;height:22px;
+    border-radius:50%;background:#fff;border:1px solid var(--line);display:grid;place-items:center;font-size:12px;color:var(--blue);z-index:1}
+  .loop-foot{margin-top:14px;font-size:14.5px;color:var(--ink-2);line-height:1.7}
+  .loop-foot b{color:var(--ink)}
+
+  /* 企业会问的问题 · 表 */
+  .qa{margin-top:clamp(28px,3.4vw,44px);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;box-shadow:var(--shadow-soft)}
+  .qa-row{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,2.3fr) minmax(0,.7fr);gap:18px;padding:15px clamp(18px,2vw,26px);
+    border-top:1px solid var(--line);align-items:center;font-size:14.5px;line-height:1.65}
+  .qa-row:first-child{border-top:0;background:var(--blue-50);font-family:var(--mono);font-size:11.5px;font-weight:700;letter-spacing:.12em;color:var(--ink-2)}
+  .qa-row .q{font-weight:750;color:var(--ink)}
+  .qa-row .a{color:var(--ink-2)}
+  .qa-row .p{font-weight:750;color:var(--blue)}
+
+  @media(max-width:1080px){
+    .ph-grid{grid-template-columns:1fr}
+  }
+  @media(max-width:900px){
+    .duo,.brain,.g3{grid-template-columns:1fr}
+    .loop{grid-template-columns:1fr 1fr}
+    .lp:nth-child(2){border-right:0}
+    .lp:nth-child(-n+2){border-bottom:1px solid var(--line)}
+    .lp:nth-child(2)::after{display:none}
+  }
+  @media(max-width:640px){
+    .ph h1{font-size:clamp(29px,7.8vw,38px)}
+    .ph-cta .btn-lg{flex:1 1 100%;justify-content:center;min-height:48px}
+    .map{grid-template-columns:1fr}
+    .map-foot{grid-column:1}
+    .band,.gap{grid-template-columns:1fr 1fr}
+    .band-lab{grid-column:1/3;flex-direction:row;align-items:baseline;gap:8px}
+    .band.c .cell{grid-column:1/3}
+    .gap > span{display:none}
+    .gap{height:auto;padding:6px 12px}
+    .gap div{flex-direction:column;gap:0;align-items:center;white-space:normal;text-align:center}
+    .gap.one div{grid-column:1/3}
+    .loop{grid-template-columns:1fr}
+    .lp{border-right:0;border-bottom:1px solid var(--line)}
+    .lp:last-child{border-bottom:0}
+    .lp::after{display:none !important}
+    .qa-row{grid-template-columns:1fr;gap:4px}
+    .qa-row:first-child{display:none}
+  }
+</style>
+</head>
+<body>
+<div id="site-nav"></div>
+<main>
+
+  <!-- ════════════ 页头 · 标题 + 六个产品基建总图 ════════════ -->
+  <header class="ph" id="top">
+    <div class="wrap">
+      <div class="crumbs">
+        <a href="../index.html">首页</a><span class="sep">/</span>
+        <span class="here">产品</span>
+      </div>
+      <div class="ph-grid">
+        <div class="ph-copy">
+          <span class="eyebrow"><span class="dot"></span>产品 · 六个产品基建</span>
+          <h1>六个产品基建，<br/>搭出能上岗的 <span class="accent" style="white-space:nowrap">AI 员工</span></h1>
+          <p class="ph-lede">员工用 <strong>Mio</strong> 和 <strong>Mio Tag</strong> 把活派出去。岗位用 <strong>Mio Builder</strong> 搭出来，用<strong>句子 CLI</strong> 接上现有系统。知识和规则放在<strong>句子懂行</strong>，<strong>句子守护</strong>从上线前到每天运行全程把关。</p>
+          <div class="ph-cta">
+            <button type="button" class="btn btn-blue btn-lg ar-host" onclick="openContact('产品总览·页头','预约演示')">
+              预约演示
+              <span class="ar"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9h11M10 4l5 5-5 5"/></svg><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9h11M10 4l5 5-5 5"/></svg></span>
+            </button>
+            <a href="https://az-bg.juzibot.com/auth/register" target="_blank" rel="noopener" class="btn btn-ghost btn-lg" data-track-name="注册试用 Mio" data-track-source="产品总览·页头" data-track-area="产品总览页头">注册试用 Mio</a>
+          </div>
+        </div>
+
+        <div class="map" aria-label="六个产品基建总图">
+          <div class="map-l">
+            <div class="band a">
+              <div class="band-lab"><b>干活</b><span>人直接用的入口</span></div>
+              <a class="cell" href="#work"><h5>Mio<small>AI 办公搭子</small></h5><p>每人一个，把活干完，不只是回答问题</p></a>
+              <a class="cell" href="#work"><h5>Mio Tag<small>把 Mio 放在聊天软件里</small></h5><p>接手群里的活，干完把经验存回句子懂行</p></a>
+            </div>
+            <div class="gap"><span></span><div><em>↑ 取知识和规则</em></div><div><em>↓ 干完的经验存回</em></div></div>
+            <div class="band b">
+              <div class="band-lab"><b>搭建与连接</b><span>把岗位搭出来，把系统接上</span></div>
+              <a class="cell" href="#build"><h5>Mio Builder<small>智能体运行时</small></h5><p>说一句话搭出智能体，搭完就能跑</p></a>
+              <a class="cell" href="#build"><h5>句子 CLI<small>连接</small></h5><p>给智能体一个授权账号，按权限读写现有业务系统</p></a>
+            </div>
+            <div class="gap"><span></span><div><em>↑ 按本体取数</em></div><div><em>↓ 系统里的记录进库</em></div></div>
+            <div class="band c">
+              <div class="band-lab"><b>公司智脑</b><span>全公司一个库，可私有部署</span></div>
+              <a class="cell" href="#brain"><h5>句子懂行<small>知识 · 规则 · 本体</small></h5>
+                <p>制度、标准、经验和每天的工作记录进同一个库</p>
+                <div class="chips"><i>知识库</i><i>规则</i><i>业务本体</i><i>记忆</i></div></a>
+            </div>
+          </div>
+          <a class="guard" href="#guard">
+            <div class="guard-tt"><b>句子守护</b><span>从上线前到每天运行，全程把关</span></div>
+            <div class="guard-st"><small>上线前</small><p>拿企业自己的历史数据出题考试</p></div>
+            <div class="guard-st"><small>运行中</small><p>每一步怎么判的都能点开</p></div>
+            <div class="guard-st"><small>改错</small><p>规则按版本发布，改错了能退回</p></div>
+          </a>
+          <div class="map-foot"><b>越用越好：</b>上层每干完一件活，结果和人的确认存回懂行；下一件活从懂行取，守护拿新数据再测一遍。</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ════════════ 干活 · Mio + Mio Tag ════════════ -->
+  <section class="sec pad" id="work">
+    <div class="wrap">
+      <div class="sec-top rv">
+        <div>
+          <span class="sec-eyebrow">干活 · 人直接用的入口</span>
+          <h2>自己的活找 Mio，<span class="hl"><span>群里的活交给 Mio Tag</span></span>。</h2>
+        </div>
+        <p class="sub">员工不用学新系统。Mio 是每个人自己的办公搭子，Mio Tag 是工作群里的 AI 同事，两个都把活干完再交回结果。</p>
+      </div>
+      <div class="duo">
+        <div class="prod rv">
+          <div class="prod-hd"><h3>Mio</h3><span class="role">AI 办公搭子</span></div>
+          <p class="one">每人一个，把活干完，不只是回答问题。</p>
+          <ul class="ap-feats">
+            <li>写方案、做 PPT、理数据、查资料，一句话布置，交回能直接验收的成果</li>
+            <li>接着企业自己的数据问数、搭看板、盯指标</li>
+            <li>干顺的活做成 Skill，全公司拿来就用</li>
+          </ul>
+          <div class="prod-art">
+            <img src="../assets/product-shots/mio-dash.webp" alt="Mio 搭出的数据看板" width="1400" height="779" loading="lazy" decoding="async" />
+            <div class="cap">产品界面 · 演示数据</div>
+          </div>
+          <div class="prod-links">
+            <a href="mio.html">了解 Mio →</a>
+            <a class="sub2" href="https://az-bg.juzibot.com/auth/register" target="_blank" rel="noopener" data-track-name="注册试用" data-track-source="产品总览·Mio 卡片" data-track-area="产品总览">注册试用</a>
+          </div>
+        </div>
+        <div class="prod rv rv-d1">
+          <div class="prod-hd"><h3>Mio Tag</h3><span class="role">工作群里的 AI 同事</span></div>
+          <p class="one">把 Mio 放在聊天软件里，接手群里的活。</p>
+          <ul class="ap-feats">
+            <li>会后纪要和待办、线索录进表、日报周报、到点的定时任务，它在群里直接办完</li>
+            <li>复杂的活派给对口的智能体，结果回到群里；要人拍板的回群里找人</li>
+            <li>权限跟着群走，知识不串群；每件活先从句子懂行取知识，干完把经验存回去</li>
+            <li>飞书、钉钉这类办公聊天软件都能进群</li>
+          </ul>
+          <div class="prod-art">
+            <div class="chat">
+              <div class="chat-top">华东销售一组 <span>· 12 人</span></div>
+              <div class="chat-msgs">
+                <div class="cm"><div class="av">周</div><div class="bd"><div class="nm">小周 · 销售</div>
+                  <div class="tx"><em>@Mio Tag</em> 把下午客户会的纪要和待办整理一下</div></div></div>
+                <div class="cm bot"><div class="av">M</div><div class="bd"><div class="nm">Mio Tag</div>
+                  <div class="tx">办完了，周五前我在群里跟进完成情况。
+                    <div class="done"><i>纪要已发到群文档</i><i>3 条待办已建好，分给了负责人</i><i>2 条新线索已录进线索表</i></div></div></div></div>
+              </div>
+            </div>
+            <div class="cap">示意图</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════ 搭建与连接 · Mio Builder + 句子 CLI ════════════ -->
+  <section class="sec pad" id="build">
+    <div class="wrap">
+      <div class="sec-top rv">
+        <div>
+          <span class="sec-eyebrow">搭建与连接</span>
+          <h2>把岗位搭出来，<span class="hl warm"><span>把现有系统接上</span></span>。</h2>
+        </div>
+        <p class="sub">财务对账、合同审核、设备巡检这类要走多步、要进业务系统、要按规则判断的活，先搭成一位有岗位说明的 AI 员工，再让它上岗。</p>
+      </div>
+      <div class="duo">
+        <div class="prod rv">
+          <div class="prod-hd"><h3>Mio Builder</h3><span class="role">智能体运行时</span></div>
+          <p class="one">说一句话搭出智能体，数据库、登录权限、密钥、发布和回滚都备好，搭完就能跑。</p>
+          <ul class="ap-feats">
+            <li>每位 AI 员工都有岗位说明、业务知识、能调的系统和权限</li>
+            <li>企业还没有的系统，用它搭一个补上</li>
+            <li>搭出的系统，数据进句子懂行，别的 AI 员工也能用</li>
+          </ul>
+        </div>
+        <div class="prod rv rv-d1">
+          <div class="prod-hd"><h3>句子 CLI</h3><span class="role">连接</span></div>
+          <p class="one">给智能体一个授权账号，按权限读写企业现有的业务系统。</p>
+          <ul class="ap-feats">
+            <li>现有系统不用换，也不用改造</li>
+            <li>有接口走接口，没接口就像人一样操作界面</li>
+            <li>系统里的记录进句子懂行，和知识、规则放在一起</li>
+          </ul>
+          <div class="prod-links"><a href="cli.html">了解句子 CLI →</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════ 公司智脑 · 句子懂行 ════════════ -->
+  <section class="sec pad" id="brain">
+    <div class="wrap">
+      <div class="sec-top rv">
+        <div>
+          <span class="sec-eyebrow">公司智脑</span>
+          <h2>全公司的知识和规则，<br/><span class="hl"><span>放在一个库里</span></span>。</h2>
+        </div>
+        <p class="sub">上面四个产品干活时都从这里取知识和规则，干完的结果和人的确认再存回来。</p>
+      </div>
+      <div class="brain rv">
+        <div>
+          <h3>句子懂行<span class="role">知识 · 规则 · 本体</span></h3>
+          <p>制度、标准、经验和每天的工作记录进同一个库。业务本体把散在各个系统里的同一个客户、同一张单子认成一个对象。</p>
+          <div class="chips"><i>知识库</i><i>规则</i><i>业务本体</i><i>记忆</i></div>
+          <ul>
+            <li>资料里互相打架和缺的地方它自己找出来，让人做选择题</li>
+            <li>每天夜里自动把当天的事重新整理一遍</li>
+            <li>可私有部署，公司智脑可以放在企业内网</li>
+          </ul>
+          <div class="prod-links"><a href="dongxing.html">了解句子懂行 →</a></div>
+        </div>
+        <div>
+          <img src="../assets/product-shots/dongxing-health-conflict.png" alt="句子懂行找出资料冲突，让人选择" width="1800" height="1026" loading="lazy" decoding="async" />
+          <div class="cap">产品界面 · 演示数据</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════ 句子守护 ════════════ -->
+  <section class="sec pad" id="guard">
+    <div class="wrap">
+      <div class="sec-top rv">
+        <div>
+          <span class="sec-eyebrow">句子守护 · 全程把关</span>
+          <h2>考过了再上岗，<span class="hl warm"><span>上岗后每一步查得到</span></span>。</h2>
+        </div>
+        <p class="sub">上线前考，运行中看，出了错改。</p>
+      </div>
+      <div class="g3">
+        <div class="gstep rv"><small>上线前</small><h3>拿企业自己的历史数据出题考试</h3><p>准确率测出来再上。每次改动之后再测一遍。</p></div>
+        <div class="gstep rv rv-d1"><small>运行中</small><h3>每一步怎么判的都能点开</h3><p>全程留记录，关键动作由人确认。金融、政务客户验收时直接查这条。</p></div>
+        <div class="gstep rv rv-d2"><small>改错</small><h3>规则按版本发布，改错了能退回</h3><p>答错的题变成新考题，改过的规则再考一遍才上线。</p></div>
+      </div>
+      <div class="gshot rv">
+        <img src="../assets/product-shots/shouhu-center.png" alt="句子守护测试中心" width="2880" height="1800" loading="lazy" decoding="async" />
+        <div class="cap">产品界面 · 演示数据</div>
+      </div>
+      <a class="more" href="shouhu.html">了解句子守护 →</a>
+    </div>
+  </section>
+
+  <!-- ════════════ 越用越好 ════════════ -->
+  <section class="sec pad" id="loop">
+    <div class="wrap">
+      <div class="sec-top rv">
+        <div>
+          <span class="sec-eyebrow">六个产品怎么配合</span>
+          <h2>每干完一件活，<span class="hl"><span>就多懂这家企业一点</span></span>。</h2>
+        </div>
+        <p class="sub">学到的东西存在句子懂行里，归企业自己。</p>
+      </div>
+      <div class="loop rv">
+        <div class="lp"><span class="n">01 · 干活</span><h3>AI 员工接手一件活</h3><p>简单的活 Mio Tag 在群里直接干，复杂的活交给用 Mio Builder 搭好的智能体。</p></div>
+        <div class="lp"><span class="n">02 · 纠正</span><h3>人点头，错了就改</h3><p>关键动作由人确认。判错的地方，人改一次。</p></div>
+        <div class="lp"><span class="n">03 · 记住</span><h3>改过的地方记进句子懂行</h3><p>记成这家企业的规则，全公司的 AI 员工共用。</p></div>
+        <div class="lp"><span class="n">04 · 下次做对</span><h3>同类的活照着办</h3><p>句子守护拿新数据再考一遍，考过了再接更复杂的活。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════ 企业会问的问题 ════════════ -->
+  <section class="sec pad" id="qa">
+    <div class="wrap">
+      <div class="sec-top rv">
+        <div>
+          <span class="sec-eyebrow">上 AI 员工之前</span>
+          <h2>企业会问的问题，<span class="hl warm"><span>各由哪个产品回答</span></span>。</h2>
+        </div>
+      </div>
+      <div class="qa rv">
+        <div class="qa-row"><div>客户问的</div><div>我们怎么做</div><div>靠哪个产品</div></div>
+        <div class="qa-row"><div class="q">结果稳不稳</div><div class="a">上线前拿企业自己的历史数据出题考试，准确率测出来再上；每次改动再测一遍</div><div class="p">句子守护</div></div>
+        <div class="qa-row"><div class="q">AI 会不会乱做</div><div class="a">规则写清边界，关键动作由人确认；规则按版本发布，改错了能退回</div><div class="p">句子守护</div></div>
+        <div class="qa-row"><div class="q">出了问题查得到吗</div><div class="a">每一步怎么判的都能点开，全程留记录</div><div class="p">句子守护</div></div>
+        <div class="qa-row"><div class="q">数据会不会出去</div><div class="a">支持私有化和一体机部署，数据不出企业；公司智脑可以部署在内网</div><div class="p">句子懂行</div></div>
+        <div class="qa-row"><div class="q">现有系统要不要换</div><div class="a">不换。给智能体一个授权账号，按权限读写企业现有的业务系统</div><div class="p">句子 CLI</div></div>
+        <div class="qa-row"><div class="q">缺的系统怎么办</div><div class="a">企业还没有的系统，搭一个补上，数据同样进公司智脑</div><div class="p">Mio Builder</div></div>
+        <div class="qa-row"><div class="q">员工要不要学新系统</div><div class="a">不用。自己的活在 Mio 里说一句，群里的活交给 Mio Tag</div><div class="p">Mio · Mio Tag</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════ 对话岗位 · 秒回 + 秒懂 ════════════ -->
+  <section class="sec pad" id="dialogue">
+    <div class="wrap">
+      <div class="sec-top rv">
+        <div>
+          <span class="sec-eyebrow">和客户对话的岗位</span>
+          <h2>销售、客服、导购，<span class="hl"><span>用句子秒回和句子秒懂</span></span>。</h2>
+        </div>
+        <p class="sub">这类岗位的活发生在和客户的会话里：接待、跟进、答疑、促单。</p>
+      </div>
+      <div class="duo">
+        <div class="prod rv">
+          <div class="prod-hd"><h3>句子秒回</h3><span class="role">会话工作台</span></div>
+          <p class="one">把多个聊天渠道的客户会话汇进一个工作台，AI 员工和人在同一个地方接待客户。</p>
+          <div class="prod-links"><a href="miaohui.html">了解句子秒回 →</a></div>
+        </div>
+        <div class="prod rv rv-d1">
+          <div class="prod-hd"><h3>句子秒懂</h3><span class="role">对话 Agent 搭建</span></div>
+          <p class="one">业务人员不写代码，也能把销售、客服的做法搭成对话 Agent。</p>
+          <div class="prod-links"><a href="miaodong.html">了解句子秒懂 →</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════ 终极 CTA ════════════ -->
+  <section class="cta" id="cta">
+    <div class="wrap cta-inner">
+      <div class="rv">
+        <h2>从一个岗位开始，<br/>部署第一位 <span class="acc">AI 员工</span>。</h2>
+        <p class="sub">简单岗位最快 1 天，从立项到员工上岗。</p>
+        <div class="cta-actions">
+          <button type="button" class="btn btn-blue btn-lg ar-host" onclick="openContact('产品总览·底部CTA','预约演示')">
+            预约演示
+            <span class="ar"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9h11M10 4l5 5-5 5"/></svg><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9h11M10 4l5 5-5 5"/></svg></span>
+          </button>
+        </div>
+      </div>
+      <div class="cta-stats">
+        <div class="cta-stat rv" style="--ac:#4338CA"><div class="csv">现有系统不用换</div><div class="csl">句子 CLI 按权限读写，缺的系统用 Mio Builder 补上</div></div>
+        <div class="cta-stat rv rv-d1" style="--ac:#14B8A6"><div class="csv">考过了再上岗</div><div class="csl">句子守护拿企业自己的历史数据出题</div></div>
+        <div class="cta-stat rv rv-d2" style="--ac:#6366F1"><div class="csv">可私有部署</div><div class="csl">公司智脑可以放在企业内网</div></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+<div id="site-footer"></div>
+<script>window.SITE_REL='../';window.PAGE_CTX={entity:'products',type:'product',title:'产品 · 六个产品基建'};</script>
+<script src="../assets/site.js?v=20261211"></script>
+</body>
+</html>
