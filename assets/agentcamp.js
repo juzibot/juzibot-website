@@ -79,6 +79,7 @@
         throw new Error('暂未确认提交结果，请稍后重试，已填内容会保留。');
       }
       form.classList.add('sent');
+      if (window.JZContactQr) window.JZContactQr.show(document.getElementById('acQr'));
       analytics('success');
       try { sessionStorage.removeItem(storageKey); } catch (_) {}
       form.reset();

@@ -2417,7 +2417,7 @@ function openModal(id){var el=document.getElementById(id);if(!el)return;el.class
 function closeModal(id){var el=document.getElementById(id);if(!el)return;el.classList.remove('open');document.body.style.overflow='';}
 document.querySelectorAll('.modal-overlay').forEach(function(o){o.addEventListener('click',function(e){if(e.target===o)closeModal(o.id);});});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('.modal-overlay.open').forEach(function(m){closeModal(m.id);});});
-function openContact(){openModal('contactModal');}
+function openContact(){openModal('contactModal');if(window.JZContactQr)window.JZContactQr.show(document.querySelector('#contactModal .qr-img'));}
 
 /* ── 顶栏滚动浮起 ── */
 (function(){
@@ -3512,6 +3512,7 @@ if(!sessionStorage.getItem('intro_shown')){
       img.className='chat-qr';img.src='assets/brand/qr-qiwei.png';
       img.alt='企业微信二维码';img.width=172;img.height=172;img.loading='lazy';
       b.appendChild(img);scrollDown();
+      if(window.JZContactQr)window.JZContactQr.show(img);
       if(window.JZAnalytics)window.JZAnalytics.trackQrExposure('首页·Hero对话',{qr_surface:'首页首屏对话二维码'});
       if(onDone)onDone();
     },reduce?80:760);
@@ -3739,6 +3740,7 @@ if(!sessionStorage.getItem('intro_shown')){
 </script>
 <!-- 全站对话层（AI-native 大改核心） -->
 <script src="assets/analytics.js?v=20260921" defer></script>
+<script src="assets/contact-qr.js?v=20261211" defer></script>
 <script>window.SITE_REL='';window.PAGE_CTX=null;</script>
 <script src="assets/askbar.js?v=20261018" defer></script>
 </body>
