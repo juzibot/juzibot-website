@@ -21,13 +21,12 @@
     '    <div class="nav-item">' +
     '      <button>产品 <span class="caret"></span></button>' +
     '      <div class="dropdown wide">' +
-    '        <a href="' + REL + 'products/mio.html"><div class="d-title">Mio · AI 办公搭子</div><div class="d-desc">每人一个 AI，一句话搞定七类活</div></a>' +
-    '        <a href="' + REL + 'products/miaodong.html"><div class="d-title">句子秒懂 · 大脑</div><div class="d-desc">业务人员不写代码也能搭 Agent</div></a>' +
-    '        <a href="' + REL + 'products/shouhu.html"><div class="d-title">句子守护 · 主管</div><div class="d-desc">Agent 上线前测过、上线后管着</div></a>' +
-    '        <a href="' + REL + 'products/dongxing.html"><div class="d-title">句子懂行 · 记忆</div><div class="d-desc">把资料和业务规则变成 AI 员工的记忆</div></a>' +
-    '        <a href="' + REL + 'products/miaohui.html"><div class="d-title">句子秒回 · 工作台</div><div class="d-desc">11 个 IM 通道汇成一个工作台</div></a>' +
-    '        <a href="' + REL + 'products/cli.html"><div class="d-title">句子 CLI · 手</div><div class="d-desc">操作一切人用软件的执行层</div></a>' +
-    '        <a href="' + REL + 'products/zhizao.html"><div class="d-title">句子制造 · 地基</div><div class="d-desc">补齐客户数字化基建，一客一环境</div></a>' +
+    '        <a href="' + REL + 'products/mio.html"><div class="d-title">Mio</div><div class="d-desc">AI 办公搭子，每人一个，把活干完</div></a>' +
+    '        <a href="' + REL + 'products/mio-tag.html"><div class="d-title">Mio Tag</div><div class="d-desc">工作群里的 AI 同事，接手群里的活</div></a>' +
+    '        <a href="' + REL + 'products/mio-builder.html"><div class="d-title">Mio Builder</div><div class="d-desc">智能体运行时，说一句话搭出智能体</div></a>' +
+    '        <a href="' + REL + 'products/cli.html"><div class="d-title">句子 CLI</div><div class="d-desc">给智能体一个授权账号，读写现有系统</div></a>' +
+    '        <a href="' + REL + 'products/dongxing.html"><div class="d-title">句子懂行</div><div class="d-desc">公司智脑，知识、规则、本体在一个库</div></a>' +
+    '        <a href="' + REL + 'products/shouhu.html"><div class="d-title">句子守护</div><div class="d-desc">从上线前到每天运行，全程把关</div></a>' +
     '      </div>' +
     '    </div>' +
     '    <div class="nav-item">' +
@@ -65,16 +64,15 @@
     '    <div class="footer-grid">' +
     '      <div class="brand-block">' +
     '        <div class="brand"><img class="brand-logo" src="' + REL + 'logo.png" alt="句子互动" width="29" height="29" decoding="async" /> 句子互动 <small>JuziBot</small></div>' +
-    '        <p>为企业部署 AI 员工。<br/>1000+ 家中国企业在用 · 覆盖 5 大高合规行业。</p>' +
+    '        <p>为企业部署会持续进化的 AI 员工。<br/>1000+ 家中国企业在用 · 覆盖 5 大高合规行业。</p>' +
     '      </div>' +
-    '      <div><h6>产品 · 7 个</h6><ul>' +
-    '        <li><a href="' + REL + 'products/mio.html">Mio · AI 办公搭子</a></li>' +
-    '        <li><a href="' + REL + 'products/miaohui.html">句子秒回 · 工作台</a></li>' +
-    '        <li><a href="' + REL + 'products/miaodong.html">句子秒懂 · 大脑</a></li>' +
-    '        <li><a href="' + REL + 'products/shouhu.html">句子守护 · 主管</a></li>' +
-    '        <li><a href="' + REL + 'products/dongxing.html">句子懂行 · 记忆</a></li>' +
-    '        <li><a href="' + REL + 'products/cli.html">句子 CLI · 手</a></li>' +
-    '        <li><a href="' + REL + 'products/zhizao.html">句子制造 · 地基</a></li>' +
+    '      <div><h6>六个产品基建</h6><ul>' +
+    '        <li><a href="' + REL + 'products/mio.html">Mio</a></li>' +
+    '        <li><a href="' + REL + 'products/mio-tag.html">Mio Tag</a></li>' +
+    '        <li><a href="' + REL + 'products/mio-builder.html">Mio Builder</a></li>' +
+    '        <li><a href="' + REL + 'products/cli.html">句子 CLI</a></li>' +
+    '        <li><a href="' + REL + 'products/dongxing.html">句子懂行</a></li>' +
+    '        <li><a href="' + REL + 'products/shouhu.html">句子守护</a></li>' +
     '      </ul></div>' +
     '      <div><h6>AI 员工</h6><ul>' +
     '        <li><a href="' + REL + 'workforce/sales.html">AI 销售</a></li>' +
@@ -102,7 +100,7 @@
     '    </div>' +
     '    <div class="footer-bottom">' +
     '      <div>Copyright © 2019 北京句子互动科技有限公司　京ICP备19049435号-1　京公网安备 11010802033527号</div>' +
-    '      <div>为企业部署 AI 员工</div>' +
+    '      <div>为企业部署会持续进化的 AI 员工</div>' +
     '    </div>' +
     '  </div>' +
     '</footer>';
@@ -126,7 +124,7 @@
     wire();
     // DataFinder 埋点层：先于 askbar 加载，保证对话问题和 CTA 都能被记录。
     if (!window.JZAnalytics && !document.querySelector('script[data-jz-analytics]')) {
-      var a = document.createElement('script'); a.src = REL + 'assets/analytics.js?v=20260921'; a.defer = true; a.setAttribute('data-jz-analytics', '1'); document.body.appendChild(a);
+      var a = document.createElement('script'); a.src = REL + 'assets/analytics.js?v=20261216'; a.defer = true; a.setAttribute('data-jz-analytics', '1'); document.body.appendChild(a);
     }
     // 联系二维码：卫瓴智能码
     if (!window.JZContactQr && !document.querySelector('script[data-jz-qr]')) {
@@ -134,7 +132,7 @@
     }
     // 全站对话层：加载 askbar.js（AI-native 大改核心）
     if (!window.__jzab && !document.querySelector('script[data-jzab]')) {
-      var s = document.createElement('script'); s.src = REL + 'assets/askbar.js?v=20261018'; s.defer = true; s.setAttribute('data-jzab', '1'); document.body.appendChild(s);
+      var s = document.createElement('script'); s.src = REL + 'assets/askbar.js?v=20261216'; s.defer = true; s.setAttribute('data-jzab', '1'); document.body.appendChild(s);
     }
   }
 

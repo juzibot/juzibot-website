@@ -3,256 +3,145 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-<title>句子 CLI · AI 员工的手 | 句子互动</title>
-<meta name="description" content="句子 CLI 是 AI 员工的手，操作一切人用软件的执行层。有 API 走 API，没 API 就像人一样点界面；老系统不用改造，也能接进上层。" />
+<title>句子 CLI · 给智能体一个授权账号 | 句子互动</title>
+<meta name="description" content="句子 CLI 给智能体一个授权账号，按权限读写企业现有的业务系统。有接口的走接口，没有接口的经企业授权也能接。客户的系统不用改，AI 就能直接用。" />
 <link rel="icon" href="../logo.png" />
+<link rel="canonical" href="https://juzibot.com/products/cli.html" />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
 <link rel="stylesheet" href="../assets/site.css?v=20260921" />
-<style>
-  /* scoped · 仅用 site.css 既有变量，承接首页配色，不引入异色 */
-  /* —— 产品页头：沿用 .hero 的浅色径向底，承接面包屑 + KPI —— */
-  .ph{position:relative;overflow:hidden;padding:clamp(104px,13vh,150px) var(--gut) clamp(48px,6vw,76px);
-    background:radial-gradient(1100px 540px at 82% 4%,var(--blue-100),transparent 60%),
-               radial-gradient(680px 480px at 4% 10%,var(--orange-lt),transparent 56%),
-               linear-gradient(180deg,var(--blue-50),#fff 78%)}
-  .ph .wrap{position:relative}
-  .crumbs{display:flex;align-items:center;gap:9px;font-size:13px;color:var(--ink-3);margin-bottom:clamp(16px,2.4vw,24px);flex-wrap:wrap}
-  .crumbs a{color:var(--ink-2)}
-  .crumbs a:hover{color:var(--blue)}
-  .crumbs .sep{color:var(--line)}
-  .crumbs .here{color:var(--ink-2);font-weight:650}
-  .ph-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:clamp(34px,5vw,72px);align-items:center}
-  .ph h1{font-size:clamp(34px,5vw,64px);font-weight:850;letter-spacing:-.04em;line-height:1.12;
-    max-width:20ch;word-break:keep-all;text-wrap:balance;margin-bottom:clamp(14px,2vw,24px)}
-  .ph h1 .accent{color:var(--blue)}
-  .ph-lede{font-size:clamp(16px,1.4vw,18.5px);color:var(--ink-2);max-width:50ch;line-height:1.7}
-  .ph-lede strong{color:var(--ink);font-weight:700}
-  .ph-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:clamp(20px,2.6vw,30px)}
-  .ph-pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:clamp(22px,2.8vw,32px)}
-  .ph-pill{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:650;color:var(--ink-2);
-    background:#fff;border:1px solid var(--line);padding:8px 15px;border-radius:999px;box-shadow:var(--shadow-soft)}
-  .ph-pill .dot{width:7px;height:7px;border-radius:50%;background:var(--green);flex-shrink:0}
-  @media(max-width:980px){
-    .ph-grid{grid-template-columns:1fr;gap:clamp(40px,7vw,56px)}
-    .ph-art{order:2}
-  }
-  /* —— 页头右侧：模拟 CLI 在真实界面上「点屏代操作」的终端窗口 —— */
-  .ph-art{min-width:0}
-  .term{position:relative;border-radius:18px;overflow:hidden;font-family:var(--mono);
-    background:#15121a;border:1px solid #2b2632;
-    box-shadow:0 1px 2px rgba(25,23,28,.3),0 44px 84px rgba(40,10,25,.30),inset 0 1px 0 rgba(255,255,255,.04)}
-  .term .win{display:flex;align-items:center;gap:12px;padding:13px 18px;border-bottom:1px solid #262130;
-    background:linear-gradient(180deg,#1d1925,#15121a)}
-  .term .win .d{width:11px;height:11px;border-radius:50%;background:#3a3442}
-  .term .win .d.r{background:#FF5F57}.term .win .d.y{background:#FEBC2E}.term .win .d.g{background:#28C840}
-  .term .win .t{margin-left:6px;font-family:var(--mono);font-size:12.5px;letter-spacing:.04em;color:#8b8494}
-  .term .win .live{margin-left:auto;display:inline-flex;align-items:center;gap:7px;font-size:11px;font-weight:750;letter-spacing:.14em;
-    color:#6f6878}
-  .term .win .live i{width:7px;height:7px;border-radius:50%;background:#27E08A;box-shadow:0 0 10px #27E08A;
-    animation:tpulse 1.7s infinite}
-  @keyframes tpulse{0%,100%{opacity:.5}50%{opacity:1}}
-  .term-body{padding:clamp(18px,2.4vw,30px) clamp(16px,2.6vw,32px);font-family:var(--mono);font-size:14px;line-height:1.7;
-    color:#cfc9d6;background:radial-gradient(120% 80% at 100% 0,rgba(67,56,202,.07),transparent 60%)}
-  .term-line{display:flex;gap:9px;align-items:flex-start;margin-bottom:14px}
-  .term-line .pr{color:#4ADE80;font-weight:700;flex:0 0 auto}
-  .term-line .cmd{color:#e9e5ef}
-  .term-step{display:flex;align-items:center;gap:12px;padding:9px 12px;border-radius:9px;
-    transition:background .25s var(--ease)}
-  .term-step:hover{background:rgba(255,255,255,.03)}
-  .term-step .ico{width:26px;height:26px;border-radius:8px;display:grid;place-items:center;font-size:12px;
-    color:#fff;flex:0 0 auto;background:var(--blue)}
-  .term-step:nth-child(3) .ico{background:var(--orange-deep)}
-  .term-step:nth-child(4) .ico{background:#27E08A}
-  .term-step:nth-child(5) .ico{background:#A78BFA}
-  .term-step .tx{font-family:var(--sans);font-size:14px;font-weight:650;color:#e9e5ef}
-  .term-step .ok{margin-left:auto;font-family:var(--mono);font-size:11.5px;font-weight:700;color:#4ADE80;flex:0 0 auto}
-  .term-done{margin-top:16px;padding-top:16px;border-top:1px dashed #2b2632;
-    font-family:var(--sans);font-size:13.5px;color:#8b8494}
-  .term-done b{color:#e9e5ef;font-weight:750}
-  /* —— 能力卡（4 块）—— */
-  .capgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(14px,1.6vw,20px)}
-  @media(max-width:760px){.capgrid{grid-template-columns:1fr}}
-  /* —— 结果数据带 —— */
-  .kpiband{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,1.6vw,20px)}
-  .kpicard{position:relative;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
-    padding:clamp(26px,2.8vw,34px) clamp(22px,2.2vw,28px);--ac:var(--blue);
-    transition:transform .35s var(--ease),box-shadow .35s var(--ease),border-color .35s}
-  .kpicard::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--ac);
-    transform:scaleY(0);transform-origin:bottom;transition:transform .45s var(--ease)}
-  .kpicard:hover{transform:translateY(-4px);border-color:transparent;
-    box-shadow:0 18px 44px -18px color-mix(in srgb,var(--ac) 50%,transparent)}
-  .kpicard:hover::before{transform:scaleY(1)}
-  .kpicard:nth-child(1){--ac:var(--blue)}.kpicard:nth-child(2){--ac:var(--orange-deep)}
-  .kpicard:nth-child(3){--ac:var(--green)}.kpicard:nth-child(4){--ac:var(--purple)}
-  .kpicard .v{font-size:clamp(20px,2.2vw,28px);font-weight:850;letter-spacing:-.02em;line-height:1.15;color:var(--ac)}
-  .kpicard .l{font-size:13.5px;color:var(--ink-2);margin-top:10px;line-height:1.5}
-  @media(max-width:760px){.kpiband{grid-template-columns:1fr 1fr}}
-  /* —— 移动端适配:窄屏防溢出 / 多列塌 1 列 / 收字号间距 / 触控≥44px —— */
-  @media(max-width:900px){
-    /* 终端窗口:命令行与步骤行防 nowrap 撑破 */
-    .term-line{flex-wrap:wrap}
-    .term-line .cmd{min-width:0;overflow-wrap:anywhere;word-break:break-word}
-    .term-step{flex-wrap:wrap}
-    .term-step .tx{min-width:0;overflow-wrap:anywhere}
-  }
-  @media(max-width:640px){
-    /* 数据带 4→1 列 */
-    .kpiband{grid-template-columns:1fr}
-    .kpicard{padding:22px 20px}
-    .kpicard .v br{display:none}
-    .kpicard .v{font-size:clamp(19px,5.4vw,24px)}
-    /* 页头:标题/导语收一档,触控区充足 */
-    .ph h1{font-size:clamp(30px,8vw,40px)}
-    .ph-lede{font-size:15.5px}
-    .ph-cta .btn-lg{flex:1 1 100%;justify-content:center;min-height:48px}
-    .ph-pill{min-height:34px}
-    /* 终端窗口:边距收紧 + 文本防溢出 */
-    .term-body{padding:16px 15px;font-size:12.5px;line-height:1.7;overflow-wrap:anywhere}
-    .term-step .tx{font-size:13px}
-    .term .win .t{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
-    /* CTA 数据卡:数字字号收,防溢出 */
-    .cta-stat{padding:18px 20px}
-    .cta-stat .csv{font-size:21px;overflow-wrap:anywhere}
-  }
-</style>
+<link rel="stylesheet" href="../assets/product.css?v=20261216" />
 </head>
 <body>
 <div id="site-nav"></div>
 <main>
 
-  <!-- ════════════ 产品页头 · 面包屑 + 标题 + Pills + CLI 终端演示 ════════════ -->
   <header class="ph" id="top">
     <div class="wrap">
       <div class="crumbs">
         <a href="../index.html">首页</a><span class="sep">/</span>
-        <span class="here">产品</span><span class="sep">/</span>
+        <a href="../index.html#products">产品</a><span class="sep">/</span>
         <span class="here">句子 CLI</span>
       </div>
       <div class="ph-grid">
         <div class="ph-copy">
-          <span class="eyebrow"><span class="dot"></span>产品 · CLI · 手</span>
-          <h1>句子 CLI ·<br/><span class="accent">AI 员工的手</span></h1>
-          <p class="ph-lede">人在电脑上能操作的界面，CLI 都能代为操作。<strong>操作一切人用软件的执行层</strong>：有 API 走 API，没 API 就像人一样点界面，把活干完。</p>
+          <span class="eyebrow"><span class="dot"></span>产品 · 搭建与连接 · 句子 CLI</span>
+          <h1>句子 CLI ·<br/>给智能体一个<span class="accent">授权账号</span></h1>
+          <p class="ph-lede">按权限读写企业现有的业务系统。<strong>有接口的走接口，没有接口的经企业授权也能接。</strong>客户的系统不用改，AI 就能直接用。</p>
           <div class="ph-cta">
             <button type="button" class="btn btn-blue btn-lg ar-host" onclick="openContact('句子 CLI·页头','预约演示')">
               预约演示
               <span class="ar"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9h11M10 4l5 5-5 5"/></svg><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9h11M10 4l5 5-5 5"/></svg></span>
             </button>
-            <a href="#capabilities" class="btn btn-ghost btn-lg">看一双手能干什么</a>
-          </div>
-          <div class="ph-pills">
-            <span class="ph-pill"><span class="dot"></span>操作一切人用软件</span>
-            <span class="ph-pill"><span class="dot"></span>无 API 也能接</span>
-            <span class="ph-pill"><span class="dot"></span>老系统不用改造</span>
-            <span class="ph-pill"><span class="dot"></span>落到真实系统</span>
+            <a href="#how" class="btn btn-ghost btn-lg">看它怎么接</a>
           </div>
         </div>
-        <div class="ph-art">
-          <div class="term">
-            <div class="win">
-              <span class="d r"></span><span class="d y"></span><span class="d g"></span>
-              <span class="t">句子 CLI · 像人一样操作界面</span>
-              <span class="live"><i></i>RUN</span>
-            </div>
-            <div class="term-body">
-              <div class="term-line"><span class="pr">$</span><span class="cmd">juzi-cli run 跨系统搬运任务</span></div>
-              <div class="term-step"><span class="ico"><i class="fa-solid fa-arrow-pointer"></i></span><span class="tx">像人一样操作界面</span><span class="ok">done</span></div>
-              <div class="term-step"><span class="ico"><i class="fa-solid fa-right-left"></i></span><span class="tx">跨系统搬运</span><span class="ok">done</span></div>
-              <div class="term-step"><span class="ico"><i class="fa-solid fa-clock"></i></span><span class="tx">定时批处理</span><span class="ok">done</span></div>
-              <div class="term-step"><span class="ico"><i class="fa-solid fa-shield-halved"></i></span><span class="tx">真实沙盒隔离</span><span class="ok">safe</span></div>
-              <div class="term-done"><b>落到真实系统</b>：有 API 走 API，没 API 就像人一样点界面，把活干完。</div>
-            </div>
-          </div>
-        </div>
+        <div class="ph-art"><img class="pp-shot" src="../assets/product-shots/cli-v-systems.webp" alt="句子 CLI 接进企业现有的业务系统" width="1600" height="715" decoding="async" /><div class="pp-cap">示意图 · 数字为演示</div></div>
       </div>
     </div>
   </header>
 
-  <!-- ════════════ 为什么 AI 需要一双手 ════════════ -->
   <section class="sec pad" id="why">
     <div class="wrap">
       <div class="sec-top rv">
         <div>
-          <span class="sec-eyebrow">为什么 AI 需要一双手</span>
-          <h2>很多企业的核心系统，<span class="hl warm"><span>没 API、改不动</span></span>。</h2>
+          <span class="sec-eyebrow">为什么做句子 CLI</span>
+          <h2>客户的系统不用改，<br/><span class="hl"><span>AI 就能直接用</span></span>。</h2>
         </div>
-        <p class="sub">AI 接入客户业务时，常受阻于同一处：用了十几年的核心系统没有 API，无人敢动。模型再强，没有执行能力也无法完成任务。句子 CLI 为 AI 配上一双手，让它像人一样直接操作界面。</p>
+        <p class="sub">ERP、财务、仓储、招聘平台、短视频后台、办公软件。AI 员工要把活干完，得进到这些系统里查数、填表、建单。</p>
       </div>
-      <div class="ind-why rv" style="margin-top:0">
-        <div>
-          <h4>模型再强，没有执行能力也无法完成任务</h4>
-          <ul class="ap-feats" style="margin-top:18px">
-            <li>用了十几年的核心系统没有 API，无人敢动</li>
-            <li>AI 接入客户业务时，常受阻于同一处执行断点</li>
-            <li>句子 CLI 为 AI 配上一双手，让它像人一样直接操作界面</li>
-          </ul>
-        </div>
+      <div class="pp-cards c2">
+        <div class="pp-card rv"><small>有开放接口的</small><h3>走官方接口</h3><p>多数系统走这条。封装成智能体能直接调用的命令，一处接入，跨系统的动作排成一条流程。</p></div>
+        <div class="pp-card rv rv-d1"><small>没有接口的</small><h3>企业授权后也能接</h3><p>用了十几年、没人敢动的老系统也接得进来。接的是系统的功能本身，界面改版不会断。</p></div>
       </div>
     </div>
   </section>
 
-  <!-- ════════════ 核心能力 · 4 块 ════════════ -->
-  <section class="sec pad" id="capabilities">
+  <section class="sec pad" id="how">
     <div class="wrap">
       <div class="sec-top rv">
         <div>
-          <span class="sec-eyebrow">核心能力</span>
-          <h2>人在电脑上能操作的，<span class="hl"><span>CLI 都能代为操作</span></span>。</h2>
+          <span class="sec-eyebrow">接进去以后</span>
+          <h2>读得到数，<span class="hl warm"><span>写回去之前等人点头</span></span>。</h2>
         </div>
-        <p class="sub">无需 API 即可接入。CLI 直接驱动鼠标键盘、读取屏幕，像人一样操作任何软件界面，把活干完。</p>
       </div>
-      <div class="arch rv" style="padding:clamp(18px,2.4vw,28px)">
-        <div class="capgrid">
-          <div class="pcard c-blue rv">
-            <span class="ptag"><i class="fa-solid fa-arrow-pointer" style="margin-right:7px"></i>01 · 像人一样操作界面</span>
-            <h3>像人一样操作界面</h3>
-            <p>无需 API 即可接入。CLI 直接驱动鼠标键盘、读取屏幕，像人一样操作任何软件界面。</p>
-          </div>
-          <div class="pcard c-orange rv rv-d1">
-            <span class="ptag"><i class="fa-solid fa-right-left" style="margin-right:7px"></i>02 · 跨系统搬运</span>
-            <h3>跨系统搬运</h3>
-            <p>从一个系统取数、填入另一个系统，中间缺少接口的环节由 CLI 自动完成，无需人工来回复制粘贴。</p>
-          </div>
-          <div class="pcard c-green rv rv-d2">
-            <span class="ptag"><i class="fa-solid fa-clock" style="margin-right:7px"></i>03 · 定时批处理</span>
-            <h3>定时批处理</h3>
-            <p>对账、导表、批量录入等重复工作，配置一次即自动执行，无需人工值守。</p>
-          </div>
-          <div class="pcard c-purple rv rv-d1">
-            <span class="ptag"><i class="fa-solid fa-shield-halved" style="margin-right:7px"></i>04 · 真实沙盒隔离</span>
-            <h3>真实沙盒隔离</h3>
-            <p>每个任务在独立沙盒中运行，异常时自动恢复，不影响其他任务，也不触及客户的其他系统。</p>
-          </div>
+      <div class="pp-rows">
+        <div class="pp-row rv">
+          <div class="pp-row-tx"><span class="n">读</span><h3>各个系统里的数，一条命令查出来</h3><p>采购订单、待付款、低库存、候选人、私信、线索表。AI 员工按授权登录，查询、导出，把结果带回来接着干活。</p></div>
+          <div class="pp-row-art"><img class="pp-shot" src="../assets/product-shots/cli-v-systems.webp" alt="句子 CLI 接进 ERP、财务、仓储、招聘平台" width="1600" height="715" loading="lazy" decoding="async" /><div class="pp-cap">示意图 · 数字为演示</div></div>
+        </div>
+        <div class="pp-row rev rv">
+          <div class="pp-row-tx"><span class="n">写</span><h3>要写回系统的地方，停下来等人拍板</h3><p>付款、提交、审批这类动作，草稿先生成，负责人确认后再写入。</p></div>
+          <div class="pp-row-art"><img class="pp-shot" src="../assets/product-shots/cli-v-confirm.webp" alt="付款写回财务系统前等财务主管确认" width="1600" height="715" loading="lazy" decoding="async" /><div class="pp-cap">示意图 · 数字为演示</div></div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ════════════ 接入方式 · 数据带 ════════════ -->
-  <section class="sec pad" id="approach">
+  <section class="sec pad" id="rules">
     <div class="wrap">
       <div class="sec-top rv">
         <div>
-          <span class="sec-eyebrow">接入方式</span>
-          <h2>有 API 走 API，<span class="hl warm"><span>没 API 就像人一样点界面</span></span>。</h2>
+          <span class="sec-eyebrow">四条规矩</span>
+          <h2>给的是一个授权账号，<br/><span class="hl"><span>权限由企业定</span></span>。</h2>
         </div>
-        <p class="sub">老系统不用改造，也能接进上层。让 AI 落到真实系统，把活干完。</p>
+        <p class="sub">系统里的记录进句子懂行，和知识、规则放在一起。</p>
       </div>
-      <div class="kpiband rv">
-        <div class="kpicard"><div class="v">操作一切<br/>人用软件</div><div class="l">人在电脑上能操作的界面，CLI 都能代为操作</div></div>
-        <div class="kpicard"><div class="v">无 API<br/>也能接</div><div class="l">没 API 就像人一样点界面，把活干完</div></div>
-        <div class="kpicard"><div class="v">老系统<br/>不用改造</div><div class="l">十几年的核心系统无人敢动，也能接进上层</div></div>
-        <div class="kpicard"><div class="v">落到<br/>真实系统</div><div class="l">独立沙盒中运行，异常时自动恢复</div></div>
+      <div class="pp-cards c4">
+        <div class="pp-card rv"><small>01</small><h3>只碰授权范围</h3><p>企业给到哪，它用到哪。</p></div>
+        <div class="pp-card rv rv-d1"><small>02</small><h3>默认只读</h3><p>写入要单独开。</p></div>
+        <div class="pp-card rv rv-d2"><small>03</small><h3>动钱要人点头</h3><p>付款、改价、退款由人确认。</p></div>
+        <div class="pp-card rv"><small>04</small><h3>全程留痕</h3><p>每一步做了什么都查得到。</p></div>
       </div>
+      <div class="pp-note rv"><b>可私有部署：</b>连接这一层可以和句子懂行、Mio Builder 一起整套部署在企业内网。</div>
     </div>
   </section>
 
-  <!-- ════════════ 终极 CTA ════════════ -->
+  <section class="sec pad" id="infra">
+    <div class="wrap">
+      <div class="sec-top rv">
+        <div>
+          <span class="sec-eyebrow">六个产品基建</span>
+          <h2>句子 CLI 是 AI 员工<span class="hl"><span>进业务系统的那一步</span></span>。</h2>
+        </div>
+        <p class="sub">Mio Builder 搭出的智能体，通过句子 CLI 读写现有系统；企业还没有的系统，用 Mio Builder 搭一个补上。</p>
+      </div>
+      <div class="ix-wrap rv"><div class="ix" aria-label="六个产品基建">
+  <div class="ix-l">
+    <div class="ix-band a">
+      <div class="ix-lab"><b>干活</b><span>人直接用的入口</span></div>
+      <a class="ix-cell" href="mio.html"><h5>Mio<small>AI 办公搭子</small></h5><p>每人一个，把活干完，不只是回答问题</p></a>
+      <a class="ix-cell" href="mio-tag.html"><h5>Mio Tag<small>工作群里的 AI 同事</small></h5><p>接手群里的活，干完把经验存回句子懂行</p></a>
+    </div>
+    <div class="ix-gap"><span></span><div>↑ 取知识和规则</div><div>↓ 干完的经验存回</div></div>
+    <div class="ix-band b">
+      <div class="ix-lab"><b>搭建与连接</b><span>把岗位搭出来，把系统接上</span></div>
+      <a class="ix-cell" href="mio-builder.html"><h5>Mio Builder<small>智能体运行时</small></h5><p>说一句话搭出智能体，搭完就能跑</p></a>
+      <a class="ix-cell is-cur" href="cli.html"><h5>句子 CLI<small>连接</small></h5><p>给智能体一个授权账号，按权限读写现有业务系统</p></a>
+    </div>
+    <div class="ix-gap"><span></span><div>↑ 按本体取数</div><div>↓ 系统里的记录进库</div></div>
+    <div class="ix-band c">
+      <div class="ix-lab"><b>公司智脑</b><span>全公司一个库，可私有部署</span></div>
+      <a class="ix-cell" href="dongxing.html"><h5>句子懂行<small>知识 · 规则 · 本体</small></h5>
+        <p>制度、标准、经验和每天的工作记录进同一个库</p>
+        <div class="ix-chips"><i>知识库</i><i>规则</i><i>业务本体</i><i>记忆</i></div></a>
+    </div>
+  </div>
+  <a class="ix-guard" href="shouhu.html">
+    <div class="ix-guard-tt"><b>句子守护</b><span>从上线前到每天运行，全程把关</span></div>
+    <div class="ix-guard-st"><small>上线前</small><p>拿企业自己的历史数据出题考试</p></div>
+    <div class="ix-guard-st"><small>运行中</small><p>每一步怎么判的都能点开</p></div>
+    <div class="ix-guard-st"><small>改错</small><p>规则按版本发布，改错了能退回</p></div>
+  </a>
+  <div class="ix-foot"><b>越用越好：</b>上层每干完一件活，结果和人的确认存回句子懂行；下一件活从懂行取，句子守护拿新数据再测一遍。</div>
+</div></div>
+    </div>
+  </section>
+
   <section class="cta" id="cta">
     <div class="wrap cta-inner">
       <div class="rv">
-        <h2>让 AI 接进你那套<br/>改不动的 <span class="acc">老系统</span>。</h2>
-        <p class="sub">从一个 AI 角色起步，逐步扩展到多个 Agent。简单角色最快 1 天上岗，复杂角色 90 天。</p>
+        <h2>让 AI 员工接进<br/>你 <span class="acc">现有的系统</span>。</h2>
+        <p class="sub">简单岗位最快 1 天，从立项到员工上岗。</p>
         <div class="cta-actions">
           <button type="button" class="btn btn-blue btn-lg ar-host" onclick="openContact('句子 CLI·底部CTA','预约演示')">
             预约演示
@@ -260,17 +149,13 @@
           </button>
         </div>
       </div>
-      <div class="cta-stats">
-        <div class="cta-stat rv" style="--ac:#4338CA"><div class="csv">无 API 也能接</div><div class="csl">没 API 就像人一样点界面</div></div>
-        <div class="cta-stat rv rv-d1" style="--ac:#14B8A6"><div class="csv">老系统不用改造</div><div class="csl">也能接进上层，落到真实系统</div></div>
-        <div class="cta-stat rv rv-d2" style="--ac:#6366F1"><div class="csv">最快 1 天</div><div class="csl">简单角色上岗，复杂角色 90 天</div></div>
-      </div>
+      <div class="cta-stats"><div class="cta-stat rv" style="--ac:#4338CA"><div class="csv">现有系统不用换</div><div class="csl">有接口走接口，没有接口授权后也能接</div></div><div class="cta-stat rv rv-d1" style="--ac:#14B8A6"><div class="csv">默认只读</div><div class="csl">写回系统前等人确认</div></div><div class="cta-stat rv rv-d2" style="--ac:#6366F1"><div class="csv">全程留痕</div><div class="csl">每一步做了什么都查得到</div></div></div>
     </div>
   </section>
 
 </main>
 <div id="site-footer"></div>
-<script>window.SITE_REL='../';window.PAGE_CTX={entity:'cli',type:'product',title:'句子 CLI · 手'};</script>
-<script src="../assets/site.js?v=20261211"></script>
+<script>window.SITE_REL='../';window.PAGE_CTX={entity:'cli',type:'product',title:'句子 CLI'};</script>
+<script src="../assets/site.js?v=20261216"></script>
 </body>
 </html>
