@@ -1453,8 +1453,27 @@ html{overflow-x:clip}
   .sec-top{flex-direction:column;align-items:flex-start;gap:12px}
   .sec-top .sub{max-width:none;flex-shrink:1}
   .chat-input input{font-size:16px}
+  /* 12-17 佳芮「移动端好乱」：首屏按钮同宽并排、业务链改竖排不再断字、标题只在标点处折行 */
+  .eyebrow{font-size:12px;padding:6px 12px;gap:8px}
+  .hero-cta{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .hero-cta .btn{width:100%;min-width:0;justify-content:center;padding-left:8px;padding-right:8px;font-size:15px;white-space:nowrap}
+  .hero-chain{flex-direction:column;gap:6px;max-width:none}
+  .hero-chain .hc{display:flex;align-items:baseline;gap:12px;padding:10px 14px}
+  .hero-chain .hc b{flex:0 0 auto;font-size:15px}
+  .hero-chain .hc span{margin-top:0;font-size:12.5px}
+  .hero-chain > i{transform:rotate(90deg);line-height:1;font-size:12px;margin:-2px 0}
+  .hero h1,section h2,.cta h2{word-break:keep-all;overflow-wrap:anywhere}
 }
 </style>
+<script>
+/* keep-all 下 WebKit 不在中文逗号后折行：给大标题的标点后补零宽断点，手机上只在标点处换行 */
+document.addEventListener('DOMContentLoaded',function(){
+  document.querySelectorAll('.hero h1, section h2, .cta h2').forEach(function(h){
+    var w=document.createTreeWalker(h,NodeFilter.SHOW_TEXT),n;
+    while((n=w.nextNode())){if(/[，、：；「]/.test(n.nodeValue))n.nodeValue=n.nodeValue.replace(/([，、：；])(?!​)/g,'$1​').replace(/([^​])「/g,'$1​「').replace(/「(?!⁠)/g,'「⁠');}
+  });
+});
+</script>
 </head>
 <body>
 
@@ -2154,7 +2173,7 @@ html{overflow-x:clip}
   <div class="wrap">
     <div class="sec-head rv">
       <span class="sec-eyebrow">生来就是企业级</span>
-      <h2>企业上线 AI，先问的不是<span class="hl"><span>「能多聪明」</span></span>，而是「能不能放心交给它」。</h2>
+      <h2>企业上线 AI，先问的不是<span class="hl"><span>「能多聪明」</span></span>，而是<span style="white-space:nowrap">「能不能放心交给它」</span>。</h2>
       <p class="sub">TO B 要的是输出稳、行为查得到、企业管得住。Anthropic 在美国走这条路，我们在中国也干了这些年。</p>
     </div>
     <div class="pipeline" id="pipeline" aria-label="一个真问题，七项企业级能力给出答案">
