@@ -30,7 +30,7 @@
     hr:       { nm: 'AI HR', ds: '简历初筛 + AI 语音面试', ic: 'fa-user-tie', href: W('hr.html') },
     geo:      { nm: 'GEO 优化师', ds: 'GEO 让品牌被 AI 推荐·公域到私域', ic: 'fa-bullhorn', href: W('geo.html') },
     enterprise:{ nm: '企业级能力', ds: '和 Anthropic 同判断', ic: 'fa-building-shield', href: REL + 'enterprise.html' },
-    industries:{ nm: '客户与行业', ds: '5 大高合规行业落地', ic: 'fa-globe', href: REL + 'industries.html' },
+    industries:{ nm: '客户与行业', ds: '五个领域的落地案例和方案', ic: 'fa-globe', href: REL + 'industries.html' },
     fde:      { nm: 'FDE 交付', ds: '陪跑落地、交付结果', ic: 'fa-people-carry-box', href: REL + 'fde.html' },
     agentcamp:{ nm: 'AgentCamp', ds: '带数据来，两天做出一个能上岗的 AI 员工', ic: 'fa-bolt', href: REL + 'agentcamp.html' },
   };
