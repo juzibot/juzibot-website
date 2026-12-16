@@ -122,3 +122,60 @@
 }
 
 @media(max-width:640px){.ix-wrap{margin-top:26px;padding-top:6px}}
+
+/* —— RSI · 自我进化 —— */
+.rsi-shots{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2vw,28px);margin-top:clamp(28px,3.4vw,44px);align-items:start}
+.rsi-shots figure{margin:0;min-width:0}
+.rsi-shots figcaption{font-size:14.5px;line-height:1.7;color:var(--ink-2);margin-top:12px}
+.rsi-shots figcaption b{color:var(--ink)}
+.rsi-shots figcaption .pp-cap{display:block;margin-top:6px}
+.rsi-loops{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,1.6vw,20px);margin-top:clamp(20px,2.4vw,32px)}
+.rsi-loop{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(18px,2vw,26px);box-shadow:var(--shadow-soft);min-width:0}
+.rsi-loop small{display:block;font-family:var(--mono);font-size:11.5px;font-weight:700;letter-spacing:.1em;color:var(--orange-deep);margin-bottom:12px}
+.rsi-loop ol{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;counter-reset:r}
+.rsi-loop li{position:relative;background:var(--blue-50);border-radius:12px;padding:12px 12px 13px;font-size:13px;line-height:1.55;color:var(--ink-2);counter-increment:r}
+.rsi-loop li b{display:block;font-size:15.5px;font-weight:820;color:var(--ink);margin-bottom:4px}
+.rsi-loop li b::before{content:counter(r) " · ";color:var(--blue)}
+/* —— 业务：营销增长 → CRM → ERP —— */
+.biz{display:grid;grid-template-columns:1fr 1fr 1fr;gap:clamp(14px,1.6vw,22px);margin-top:clamp(28px,3.4vw,44px)}
+.biz-col{background:#fff;border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:var(--radius);padding:clamp(18px,2vw,26px);box-shadow:var(--shadow-soft);min-width:0}
+.biz-col.b2{border-top-color:var(--orange-deep)}
+.biz-col.b3{background:var(--ink);border-color:var(--ink);border-top-color:#818CF8}
+.biz-col small{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;color:var(--ink-3)}
+.biz-col h3{font-size:clamp(21px,2vw,26px);font-weight:850;letter-spacing:-.02em;margin-top:6px}
+.biz-col h3 em{font-style:normal;font-size:.72em;font-weight:750;color:var(--blue);margin-left:8px}
+.biz-col .path{font-size:14px;font-weight:750;color:var(--blue);margin-top:6px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.biz-col.b2 h3 em,.biz-col.b2 .path{color:var(--orange-deep)}
+.biz-col dl{display:grid;gap:0}
+.biz-col dt{font-size:15.5px;font-weight:800;color:var(--ink);margin-top:12px}
+.biz-col dt i{font-style:normal;font-size:11.5px;font-weight:750;color:var(--blue);background:var(--blue-50);border-radius:999px;padding:2px 9px;margin-left:8px;vertical-align:2px}
+.biz-col dd{font-size:13.5px;line-height:1.6;color:var(--ink-2);margin-top:3px;padding-bottom:12px;border-bottom:1px dashed var(--line)}
+.biz-col dd:last-child{border-bottom:0;padding-bottom:0}
+.biz-col.b3 small{color:#94A3B8}.biz-col.b3 h3{color:#fff}.biz-col.b3 h3 em,.biz-col.b3 .path{color:#5EEAD4}
+.biz-col.b3 .path{border-bottom-color:#334155}.biz-col.b3 dt{color:#fff}.biz-col.b3 dd{color:#CBD5E1;border-bottom-color:#334155}
+/* —— 20 个案例 —— */
+.cases{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(10px,1.1vw,16px);margin-top:clamp(28px,3.4vw,44px)}
+.case-col{display:flex;flex-direction:column;gap:10px;min-width:0;--c:var(--blue)}
+.case-col.k2{--c:#C2702B}.case-col.k3{--c:#2563EB}.case-col.k4{--c:#0F766E}.case-col.k5{--c:#7C3AED}
+.case-hd{background:var(--c);color:#fff;border-radius:var(--radius-sm);padding:12px 14px}
+.case-hd b{display:block;font-size:17px;font-weight:850;letter-spacing:-.01em}
+.case-hd span{display:block;font-size:11.5px;opacity:.86;margin-top:3px}
+.case{flex:1;background:#fff;border:1px solid var(--line);border-left:3px solid var(--c);border-radius:12px;padding:11px 13px;box-shadow:var(--shadow-soft)}
+.case small{display:block;font-size:11.5px;color:var(--ink-3)}
+.case b{display:block;font-size:15.5px;font-weight:820;color:var(--ink);margin-top:2px;letter-spacing:-.01em}
+.case p{font-size:12.8px;line-height:1.55;color:var(--ink-2);margin-top:3px}
+.cases-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 20px;margin-top:16px;font-size:13px;color:var(--ink-3)}
+.cases-foot a{font-size:14px;font-weight:700;color:var(--blue);margin-left:auto}
+.cases-foot span{display:none}
+@media(max-width:1080px){
+  .cases{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:minmax(230px,1fr);overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding-bottom:10px;margin-right:calc(var(--gut) * -1);padding-right:var(--gut)}
+  .case-col{scroll-snap-align:start}
+  .cases-foot span{display:inline}
+}
+@media(max-width:900px){
+  .rsi-shots,.rsi-loops,.biz{grid-template-columns:1fr}
+}
+@media(max-width:640px){
+  .rsi-loop ol{grid-template-columns:1fr 1fr}
+  .cases{grid-auto-columns:76%}
+}

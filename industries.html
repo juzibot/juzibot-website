@@ -3,100 +3,128 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-<title>客户与行业 · 电商 / 金融 / 政务 / 互联网 / 教育 已部署 | 句子互动</title>
-<meta name="description" content="句子互动 AI 员工已在消费品电商、金融、政务·司法、泛互联网、在线教育 5 个行业头部公司部署。如果你在这些行业，我们已经在这些行业跑了 多年。" />
+<title>客户与行业 · 能源制造业 / 消费品零售 / 金融 / 司法政务 / 企业职能 | 句子互动</title>
+<meta name="description" content="句子互动的 AI 员工在能源制造业、消费品零售、金融、司法政务、企业职能五个领域上岗，从营销增长做到 CRM、ERP：ERP 财务清账、设备管理、物料管理、品牌心智、经销商管理、电商私域运营、AI 社工、普法调解、合同初审、批量诉讼文书。" />
 <link rel="icon" href="logo.png" />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
 <meta property="og:type" content="website" />
-<meta property="og:title" content="客户与行业 · 电商 / 金融 / 政务 / 互联网 / 教育 已部署 | 句子互动" />
-<meta property="og:description" content="句子互动 AI 员工已在消费品电商、金融、政务·司法、泛互联网、在线教育 5 个行业头部公司部署。" />
+<meta property="og:title" content="客户与行业 · 能源制造业 / 消费品零售 / 金融 / 司法政务 / 企业职能 | 句子互动" />
+<meta property="og:description" content="句子互动的 AI 员工在能源制造业、消费品零售、金融、司法政务、企业职能五个领域上岗，从营销增长做到 CRM、ERP。" />
 <link rel="stylesheet" href="assets/site.css?v=20260921" />
+<link rel="stylesheet" href="assets/product.css?v=20261216b" />
 <style>
-  /* scoped：仅补 site.css 未覆盖的轻量结构（面包屑 / hero pills / 行业版式 / 客户墙 / 场景清单 / 案例图）
-     全部沿用 site.css 的 CSS 变量与节奏，无新配色、无新字号体系 —— 与 enterprise.html 同色同令牌 */
+  /* scoped：页头 .ph、卡片 .pp-* 来自 assets/product.css；这里只放本页专用结构，全部用 site.css 的变量 */
   html{scroll-padding-top:96px}
-  .crumbs{display:flex;align-items:center;gap:9px;font-size:13px;color:var(--ink-3);margin-bottom:18px}
-  .crumbs a{color:var(--ink-2)}
-  .crumbs a:hover{color:var(--blue)}
-  .crumbs .sep{color:var(--line)}
-  .crumbs .here{color:var(--ink);font-weight:700}
+  section[id],div[id].ind-cwall{scroll-margin-top:96px}
 
-  .ind-hero h1{font-size:clamp(34px,5vw,64px);font-weight:850;letter-spacing:-.035em;line-height:1.12;
-    text-wrap:balance;max-width:20ch;word-break:keep-all;margin:6px 0 clamp(16px,2vw,22px)}
-  .ind-hero .lede{font-size:clamp(16px,1.4vw,19px);color:var(--ink-2);line-height:1.7;max-width:54ch}
-  .ind-hero .lede strong{color:var(--ink);font-weight:700}
-  .ep-pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:clamp(20px,2.6vw,28px)}
-  .ep-pill{display:inline-flex;align-items:center;gap:9px;font-size:13px;font-weight:600;color:var(--ink-2);
-    background:#fff;border:1px solid var(--line);padding:8px 15px;border-radius:999px;box-shadow:var(--shadow-soft)}
-  .ep-pill .dot{width:7px;height:7px;border-radius:50%;background:var(--green);flex-shrink:0}
+  /* —— 页头右侧：五个领域的目录 —— */
+  .ind-idx{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-soft);padding:8px}
+  .ind-idx a{display:grid;grid-template-columns:30px minmax(0,1fr) 16px;gap:12px;align-items:center;min-height:44px;
+    padding:13px 14px;border-radius:12px;color:inherit;transition:background .25s var(--ease)}
+  .ind-idx a + a{border-top:1px solid var(--line);border-top-left-radius:0;border-top-right-radius:0}
+  .ind-idx a:hover{background:var(--blue-50)}
+  .ind-idx .n{font-family:var(--mono);font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--blue)}
+  .ind-idx b{display:block;font-size:17px;font-weight:820;letter-spacing:-.01em;color:var(--ink);line-height:1.3}
+  .ind-idx span.d{display:block;font-size:13px;color:var(--ink-2);line-height:1.5;margin-top:3px}
+  .ind-idx svg{width:16px;height:16px;color:var(--ink-3)}
+  .ind-idx a:hover svg{color:var(--blue)}
 
-  /* ---- 行业小节：双栏（叙述 + 客户墙） ---- */
-  .ind-split{display:grid;grid-template-columns:1fr minmax(0,540px);gap:clamp(28px,4vw,52px);align-items:start}
-  .ind-badge{display:inline-flex;align-items:center;gap:10px;padding:7px 15px;border-radius:999px;
-    font-size:13px;font-weight:700;margin-bottom:18px;
-    background:color-mix(in srgb,var(--ac,#4338CA) 12%,#fff);color:var(--ac,#4338CA);
-    border:1px solid color-mix(in srgb,var(--ac,#4338CA) 26%,#fff)}
-  .ind-badge i{font-size:14px}
-  .ind-split h2{font-size:clamp(26px,3.2vw,38px);font-weight:840;letter-spacing:-.025em;line-height:1.2;margin:0 0 16px}
-  .ind-lede{font-size:16px;color:var(--ink-2);line-height:1.72;margin:0 0 26px;max-width:58ch}
-  .ind-lede strong{color:var(--ink);font-weight:750}
-  .ind-cap{font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
-    color:var(--ink-3);margin-bottom:14px}
-  .ind-lead-line{font-size:15px;font-weight:750;color:var(--ac,#4338CA);margin:0 0 14px}
-  .ind-scn{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:11px}
-  .ind-scn li{position:relative;padding-left:24px;font-size:14.5px;line-height:1.6;color:var(--ink)}
-  .ind-scn li::before{content:"";position:absolute;left:0;top:11px;width:14px;height:2px;border-radius:2px;background:var(--ac,#4338CA)}
-  section[id]{scroll-margin-top:96px}
+  .sec-top > div{flex:1;min-width:0}
+  .mbr{display:none}
+  .ind-sc p,.ind-prod span,.ind-step p,.ind-value p,.sec-top .sub,.ph-lede{text-wrap:pretty}
 
-  /* 客户墙 / 落地清单面板 */
-  .ind-panel{padding-top:6px}
-  .ind-panel .ip-cap{font-family:var(--mono);font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
-    color:var(--ac,#4338CA);margin-bottom:16px}
+  /* —— 业务主线三段 —— */
+  .ind-line{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.6vw,20px);margin-top:clamp(28px,3.4vw,44px)}
+  .ind-step{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(20px,2.2vw,28px);box-shadow:var(--shadow-soft);min-width:0}
+  .ind-step .n{font-family:var(--mono);font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--blue)}
+  .ind-step h3{font-size:clamp(19px,1.8vw,23px);font-weight:830;letter-spacing:-.02em;line-height:1.3;margin-top:8px}
+  .ind-step .chain{font-size:14px;font-weight:700;color:var(--ink);margin-top:12px;line-height:1.6}
+  .ind-step p{font-size:14.5px;line-height:1.7;color:var(--ink-2);margin-top:6px}
+  .ind-step + .ind-step::before{content:"";position:absolute;left:calc(-1 * clamp(14px,1.6vw,20px) / 2 - 5px);top:50%;
+    width:9px;height:9px;border-top:2px solid var(--blue);border-right:2px solid var(--blue);transform:translateY(-50%) rotate(45deg)}
+
+  /* —— 行业节 —— */
+  .ind-sec .sec-eyebrow{color:var(--ac,var(--blue))}
+  .ind-sc{display:flex;flex-direction:column}
+  .ind-sc small{color:var(--ac,var(--blue));letter-spacing:.04em;font-family:inherit;font-size:13px}
+  .ind-sc p{margin-bottom:18px}
+  .ind-res{margin-top:auto;padding-top:14px;border-top:1px dashed var(--line);display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;
+    font-size:14px;line-height:1.55;color:var(--ink-2)}
+  .ind-res.num{text-wrap:balance;font-size:15.5px;font-weight:800;color:var(--ink);letter-spacing:-.005em}
+  .ind-res .st{font-style:normal;font-size:12.5px;font-weight:750;color:var(--ac,var(--blue));white-space:nowrap;
+    background:color-mix(in srgb,var(--ac,#4338CA) 10%,#fff);border:1px solid color-mix(in srgb,var(--ac,#4338CA) 28%,#fff);
+    border-radius:999px;padding:3px 11px}
+  .ind-res.scope i{font-style:normal;font-size:13px;font-weight:650;color:var(--ink);background:var(--blue-50);
+    border:1px solid var(--line);border-radius:8px;padding:3px 10px;white-space:nowrap}
+
+  .ind-base{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,540px);gap:clamp(28px,4vw,52px);
+    margin-top:clamp(30px,3.6vw,48px);align-items:start}
+  .ind-base.mid{align-items:center;grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr)}
+  .ind-base:not(.mid){align-items:stretch}
+  .ind-base:not(.mid) .ind-panel{display:flex;flex-direction:column}
+  .ind-base:not(.mid) .logo-grid{flex:1;grid-auto-rows:minmax(66px,1fr)}
+  .ind-base:not(.mid) .logo-grid .lc{min-height:0;padding:6px 10px}
+  .ind-base:not(.mid) .logo-grid .lc img,.ind-base:not(.mid) .logo-grid .lc img.brand{height:52px;max-height:52px}
+  .ind-cap{font-family:var(--mono);font-size:11.5px;font-weight:700;letter-spacing:.1em;color:var(--ink-3);margin-bottom:12px}
+  .ind-cap2{margin-top:24px}
+  .ind-prod{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+  .ind-prod li{display:grid;grid-template-columns:108px minmax(0,1fr);gap:14px;align-items:baseline;padding:12px 0;border-bottom:1px solid var(--line)}
+  .ind-prod a{font-size:15px;font-weight:800;color:var(--blue);letter-spacing:-.01em;white-space:nowrap}
+  .ind-prod a:hover{text-decoration:underline}
+  .ind-prod span{font-size:14.5px;line-height:1.65;color:var(--ink-2)}
+  .ind-roles{display:flex;flex-wrap:wrap;gap:8px}
+  .ind-role{display:inline-flex;align-items:center;min-height:36px;padding:6px 14px;border-radius:999px;font-size:13.5px;font-weight:700;
+    color:var(--ink);background:#fff;border:1px solid var(--line)}
+  a.ind-role{color:var(--blue);border-color:var(--blue-200);background:var(--blue-50)}
+  a.ind-role::after{content:"→";margin-left:6px;font-weight:600}
+  a.ind-role:hover{border-color:var(--blue)}
+  .ind-fig{margin:0;min-width:0}
+
+  /* —— 客户墙（沿用原有素材） —— */
+  .ind-panel{min-width:0}
+  .ind-panel .ip-cap{font-family:var(--mono);font-size:11.5px;font-weight:700;letter-spacing:.1em;color:var(--ink-3);margin-bottom:12px}
   .logo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
   .logo-grid .lc{border:1px solid var(--line);border-radius:10px;background:#fff;display:flex;align-items:center;
     justify-content:center;padding:8px 10px;min-height:86px;transition:border-color .25s var(--ease),box-shadow .25s var(--ease),transform .25s var(--ease)}
   .logo-grid .lc:hover{border-color:var(--blue-200);box-shadow:0 8px 20px rgba(67,56,202,.12);transform:translateY(-2px)}
-  .logo-grid .lc img{display:block;width:100%;height:64px;max-width:100%;max-height:64px;object-fit:contain}
-  .logo-grid .lc img.brand{width:100%;height:64px;max-width:100%;max-height:64px;object-fit:contain}
+  .logo-grid .lc img,.logo-grid .lc img.brand{display:block;width:100%;height:64px;max-width:100%;max-height:64px;object-fit:contain}
   #gov .logo-grid .lc img{height:60px;max-height:60px}
-  /* 行业案例实拍图（金融 / 政务） */
-  .ind-shot{margin-top:14px;border:1px solid var(--line);border-radius:var(--radius-sm);overflow:hidden;
-    box-shadow:var(--shadow-soft);background:#fff}
-  .ind-shot img{width:100%;height:auto;display:block}
+  .ind-cwalls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,52px);margin-top:clamp(28px,3.4vw,44px)}
+  .ind-cwall h3{font-size:clamp(19px,1.8vw,23px);font-weight:830;letter-spacing:-.02em;margin-bottom:14px}
 
-  /* ---- 客户拿到什么 3 卡（复用 why-card 视觉语言，标题色随 --ac） ---- */
+  /* —— 怎么搭出来的 3 卡（沿用 why-card） —— */
+  .ind-value{margin-top:clamp(28px,3.4vw,44px)}
   .ind-value h4{font-size:18px;font-weight:820;letter-spacing:-.01em;margin:0 0 12px;color:var(--ink)}
-  .ind-value .vcap{font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
-    color:var(--ac,#4338CA);margin-bottom:12px}
-  .ind-value p{font-size:14px;color:var(--ink-2);line-height:1.72;margin:0}
+  .ind-value .vcap{font-family:var(--mono);font-size:11.5px;font-weight:700;letter-spacing:.1em;color:var(--ac,#4338CA);margin-bottom:12px}
+  .ind-value p{font-size:14.5px;color:var(--ink-2);line-height:1.72;margin:0}
+  .ind-value p a{color:var(--blue);font-weight:700}
 
-  @media(max-width:880px){
-    .ind-split{grid-template-columns:1fr;gap:32px}
-    .why-grid{grid-template-columns:1fr}
+  @media(max-width:980px){
+    .ind-base,.ind-base.mid{grid-template-columns:1fr;gap:30px}
+    .ind-base.mid{align-items:start}
   }
-  /* ---- 移动端：窄屏塌缩 / 收字号间距 / 触控区 ≥44px / 防溢出 ---- */
+  @media(max-width:880px){
+    .why-grid{grid-template-columns:1fr}
+    .ind-line{grid-template-columns:1fr}
+    .ind-step + .ind-step::before{left:50%;top:calc(-1 * clamp(14px,1.6vw,20px) / 2 - 5px);transform:translateX(-50%) rotate(135deg)}
+    .ind-cwalls{grid-template-columns:1fr}
+  }
   @media(max-width:640px){
-    /* 面包屑：触控区 ≥44px，允许换行不溢出 */
-    .crumbs{flex-wrap:wrap;gap:6px;margin-bottom:14px}
     .crumbs a{min-height:44px;display:inline-flex;align-items:center}
-    /* hero pills：触控区 ≥44px */
-    .ep-pills{gap:8px;margin-top:20px}
-    .ep-pill{min-height:44px;padding:8px 14px}
-    /* 行业小节：双栏已塌成 1 列，收间距与字号 */
-    .ind-split{gap:26px}
-    .ind-badge{min-height:44px;margin-bottom:14px}
-    .ind-lede{font-size:15px;margin:0 0 20px}
-    .ind-scn li{font-size:14px}
-    .ind-panel{padding-top:4px}
+    .ind-idx a{padding:11px 10px;gap:10px;grid-template-columns:26px minmax(0,1fr)}
+    .ind-idx svg{display:none}
+    .ind-idx span.d{font-size:12.5px}
+    .ind-fig{display:none}
+    .mbr{display:inline}
+    .ind-idx b{font-size:16px}
+    .ind-prod li{grid-template-columns:1fr;gap:2px;padding:11px 0}
+    .ind-prod a{min-height:30px;display:inline-flex;align-items:center}
+    .ind-role{min-height:44px}
     .logo-grid{gap:8px}
-    /* logo / 街道格：触控区 ≥44px */
     .logo-grid .lc{min-height:44px;padding:8px 10px}
     .logo-grid .lc img,.logo-grid .lc img.brand{height:40px;max-height:40px}
-    /* 案例实拍图：已 width:100% / height:auto，再保险防溢出 */
-    .ind-shot img{max-width:100%}
-    /* 价值卡（单列）：收字号 */
     .ind-value h4{font-size:17px}
-    .ind-value p{font-size:13.5px}
   }
   @media(max-width:520px){
     .logo-grid{grid-template-columns:repeat(2,1fr)}
@@ -108,52 +136,177 @@
 <main>
 
   <!-- ════════ 页头 · 客户与行业 ════════ -->
-  <section class="sec pad ind-hero" style="padding-top:clamp(112px,15vh,168px)">
+  <header class="ph" id="top">
     <div class="wrap">
-      <div class="rv">
-        <nav class="crumbs" aria-label="面包屑">
-          <a href="index.html">首页</a><span class="sep">/</span><span class="here">客户与行业</span>
-        </nav>
-        <span class="sec-eyebrow">WHO USES JUZIBOT</span>
-        <h1>你的行业里，<span class="hl"><span>已经有人在用了</span></span>。</h1>
-        <p class="lede">如果你在<strong>消费品电商、金融、政务·司法、泛互联网、在线教育</strong>这 5 个行业里，你的同行已经在用句子互动的 AI 员工。这些行业的难点我们已经和他们一起趟过，你不必从零开始。</p>
-        <div class="ep-pills">
-          <span class="ep-pill"><span class="dot"></span>1000+ 大型企业客户</span>
-          <span class="ep-pill"><span class="dot"></span>5 个行业头部公司在用</span>
-          <span class="ep-pill"><span class="dot"></span>开通即可上岗</span>
-          <span class="ep-pill"><span class="dot"></span>同行已在用</span>
+      <nav class="crumbs rv" aria-label="面包屑">
+        <a href="index.html">首页</a><span class="sep">/</span><span class="here">客户与行业</span>
+      </nav>
+      <div class="ph-grid">
+        <div class="ph-copy rv">
+          <span class="sec-eyebrow">客户与行业</span>
+          <h1>五个领域，从营销增长<span class="hl"><span>做到 CRM、ERP</span></span>。</h1>
+          <p class="ph-lede">句子互动的 AI 员工在<strong>能源制造业、消费品零售、金融、司法政务、企业职能</strong>五个领域上岗。最早接手的是获客、接待、转化、复购，后来客户把销售管理和财务、采购、库存、设备也交了过来。每个领域列四个场景，有结果的放数字，还在方案和验证阶段的照实标出。</p>
         </div>
+        <nav class="ph-art ind-idx rv rv-d1" aria-label="五个领域">
+          <a href="#energy"><span class="n">01</span><span><b>能源制造业</b><span class="d">清账 · 设备 · 物料 · 标书审核</span></span><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9h11M10 4l5 5-5 5"/></svg></a>
+          <a href="#ecommerce"><span class="n">02</span><span><b>消费品零售</b><span class="d">品牌心智 · 经销商 · 电商私域 · 矩阵账号</span></span><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9h11M10 4l5 5-5 5"/></svg></a>
+          <a href="#finance"><span class="n">03</span><span><b>金融</b><span class="d">信用卡 · 个贷普惠 · 对公 · 权益商城</span></span><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9h11M10 4l5 5-5 5"/></svg></a>
+          <a href="#gov"><span class="n">04</span><span><b>司法政务</b><span class="d">AI 社工 · 普法调解 · 青年政策 · 警务</span></span><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9h11M10 4l5 5-5 5"/></svg></a>
+          <a href="#functions"><span class="n">05</span><span><b>企业职能</b><span class="d">招聘 · 合同初审 · 诉讼文书 · 后勤</span></span><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9h11M10 4l5 5-5 5"/></svg></a>
+        </nav>
       </div>
     </div>
-  </section>
+  </header>
 
-  <!-- ════════ 5 个行业 · 引子 ════════ -->
-  <section class="sec pad">
+  <!-- ════════ 业务主线 ════════ -->
+  <section class="sec pad" id="line">
     <div class="wrap">
-      <div class="sec-head rv">
-        <span class="sec-eyebrow">5 个行业</span>
-        <h2>多年扎根这 5 个<span class="hl"><span>高合规高垂直行业</span></span></h2>
-        <p class="sub">我们没有做广覆盖的通用平台，而是在每个行业里积累了头部客户的做法和经验。</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ════════ 行业 01 · 消费品电商 ════════ -->
-  <section class="sec pad" id="ecommerce" style="--ac:#0D9488">
-    <div class="wrap">
-      <div class="ind-split rv">
+      <div class="sec-top rv">
         <div>
-          <span class="ind-badge"><i class="fa-solid fa-bag-shopping"></i>几百家品牌已上线</span>
-          <h2>消费品电商</h2>
-          <p class="ind-lede">从美妆个护到母婴零食，从国货新锐到国际大牌，主流头部消费品牌的私域导购运营，AI 在背后接管长尾客户。</p>
-          <div class="ind-cap">典型场景</div>
-          <p class="ind-lead-line">· 老客唤起：商品到货 + 新品种草按偏好推</p>
-          <ul class="ind-scn">
-            <li>私域导购：人工招呼不过来的长尾客户由 AI 接管</li>
-            <li>会员运营：生日礼、积分到期、等级升降按规则执行</li>
-            <li>购物车救援：加购未付款客户分层召回</li>
-            <li>门店协同：线下导购把客户加私域，AI 接管后续运营</li>
+          <span class="sec-eyebrow">业务主线</span>
+          <h2>从营销增长到 CRM、ERP，<br><span class="hl"><span>逐步做深客户业务</span></span></h2>
+        </div>
+        <p class="sub">多数客户从一个对话岗位开始。用顺了，再把内部的活一段段交过来。</p>
+      </div>
+      <div class="ind-line">
+        <article class="ind-step rv">
+          <span class="n">01</span>
+          <h3>营销增长</h3>
+          <div class="chain">获客 → 接待 → 转化 → 复购</div>
+          <p>品牌心智、经销商管理、电商私域复购都在这一段。</p>
+        </article>
+        <article class="ind-step rv rv-d1">
+          <span class="n">02</span>
+          <h3>销售管理 · CRM</h3>
+          <div class="chain">客户记录 → 商机推进 → 发现问题</div>
+          <p>每次沟通记进客户记录，商机推到哪一步、卡在哪里看得见。</p>
+        </article>
+        <article class="ind-step rv rv-d2">
+          <span class="n">03</span>
+          <h3>经营管理 · ERP</h3>
+          <div class="chain">财务 · 采购 · 库存 · 设备</div>
+          <p>清账、物料、设备工单接在现有系统上做，系统一套不换。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════ 01 · 能源制造业 ════════ -->
+  <section class="sec pad ind-sec" id="energy" style="--ac:#4338CA">
+    <div class="wrap">
+      <div class="sec-top rv">
+        <div>
+          <span class="sec-eyebrow">01 · 能源制造业</span>
+          <h2>系统不换，AI 员工接上去<br><span class="hl"><span>清账、管设备、管物料</span></span></h2>
+        </div>
+        <p class="sub">钢铁、能源、工程企业的 ERP、设备管理、物料系统已经用了很多年。AI 员工按权限读写这些系统，每条建议由人确认后才生效。</p>
+      </div>
+      <div class="pp-cards c2">
+        <article class="pp-card ind-sc rv">
+          <small>某能源央企</small>
+          <h3>ERP 财务月结清账</h3>
+          <p>财务说一句「这个月要清的账」，AI 找账、先对一遍，能清的列成清单。清不了的写明错在哪张单据、哪个字段、该找谁。提交前由财务确认。</p>
+          <div class="ind-res num">15 万行真实数据，效率约 7.5 倍</div>
+        </article>
+        <article class="pp-card ind-sc rv rv-d1">
+          <small>某钢铁企业</small>
+          <h3>工厂设备管理</h3>
+          <p>从报警、隐患到工单、完工、履历，每个环节配一个智能体。报警定级、工单预填、完工核验先出草稿，设备负责人和验收人只做确认。</p>
+          <div class="ind-res"><i class="st">方案阶段</i><span>点检、工单、备件接进同一套</span></div>
+        </article>
+        <article class="pp-card ind-sc rv">
+          <small>某能源央企</small>
+          <h3>物料管理</h3>
+          <p>同一个物料，各系统的叫法和编码都不一样，库存看不全，还会重复请购。AI 把这些叫法认成同一个，拿不准的列出来请业务专家选。</p>
+          <div class="ind-res"><i class="st">验证中</i><span>同一物料各系统叫法不同，认成同一个</span></div>
+        </article>
+        <article class="pp-card ind-sc rv rv-d1">
+          <small>某招投标服务公司</small>
+          <h3>标书合规审核</h3>
+          <p>上传一份标书，AI 按客户自己的审核规则逐项查，交回合规和格式两部分结论，每条有原文引用和修改建议。规则变了，改规则文件就行。</p>
+          <div class="ind-res num">26 项结论，12 条发现零误报</div>
+        </article>
+      </div>
+      <div class="ind-base mid">
+        <div class="ind-use rv">
+          <div class="ind-cap">用到的产品基建</div>
+          <ul class="ind-prod">
+              <li><a href="products/dongxing.html">句子懂行</a><span>表结构、业务规则、物料的各种叫法整理成一个库，每个结论带出处。</span></li>
+              <li><a href="products/cli.html">句子 CLI</a><span>给智能体一个授权账号，按权限读写 ERP、设备管理、物料系统。</span></li>
+              <li><a href="products/mio.html">Mio</a><span>财务、设备处说一句话，它查数、对账、出清单。</span></li>
+              <li><a href="products/mio-tag.html">Mio Tag</a><span>在班组群、工作群里接活，到点催办。</span></li>
+              <li><a href="products/mio-builder.html">Mio Builder</a><span>这些 AI 员工是用 Mio Builder 搭出来的。企业还没有的系统，用它搭一个补上。</span></li>
           </ul>
+          <div class="ind-cap ind-cap2">对应的 AI 员工</div>
+          <div class="ind-roles">
+              <span class="ind-role">AI 财务清账</span>
+              <span class="ind-role">AI 设备管理</span>
+              <span class="ind-role">AI 物料管理</span>
+              <span class="ind-role">AI 标书审核</span>
+          </div>
+        </div>
+        <figure class="ind-fig rv rv-d1">
+          <img class="pp-shot" src="assets/product-shots/cli-v-confirm.webp" alt="句子 CLI 接入采购、财务、仓储等系统的示意图，写回系统前由人确认" width="1600" height="715" loading="lazy">
+          <figcaption class="pp-cap">示意图 · 智能体按权限读写各业务系统，写回之前停下来等人确认</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════ 02 · 消费品零售 ════════ -->
+  <section class="sec pad ind-sec" id="ecommerce" style="--ac:#0D9488">
+    <div class="wrap">
+      <div class="sec-top rv">
+        <div>
+          <span class="sec-eyebrow">02 · 消费品零售</span>
+          <h2>让 AI 说对品牌，<br><span class="hl"><span>来问的顾客直接下单</span></span>，<br class="mbr">经销商有人管</h2>
+        </div>
+        <p class="sub">消费品客单价不高，顾客不需要长聊。AI 营销把品牌讲对、把来问的人接住、直接发购买链接，再按标签做复购。品牌方内部，它接手经销商管理。</p>
+      </div>
+      <div class="pp-cards c2">
+        <article class="pp-card ind-sc rv">
+          <small>某酒类品牌</small>
+          <h3>品牌心智管理</h3>
+          <p>每天按消费者的问法去问各个 AI 平台，记下提没提到这个品牌、说得对不对、引用了谁。说错的用有出处的语料纠正，声量每周汇成一张表。</p>
+          <div class="ind-res scope"><i>AI 答案体检</i><i>补语料</i><i>量声量</i></div>
+        </article>
+        <article class="pp-card ind-sc rv rv-d1">
+          <small>消费品通用</small>
+          <h3>经销商管理</h3>
+          <p>一位 AI 经销商管理员接手五件事。经销商在群里发表格、拍张照就行，不用装系统。订货、ERP、访销这些系统只读不改。</p>
+          <div class="ind-res scope"><i>发政策</i><i>收库存</i><i>盯异常</i><i>核费用</i><i>服务经销商</i></div>
+        </article>
+        <article class="pp-card ind-sc rv">
+          <small>某头部电商客户</small>
+          <h3>电商私域运营</h3>
+          <p>顾客问商品、订单、物流，AI 先答，合适就直接发购买链接。之后按标签群发，做会员复购。赔付、改价由人确认。</p>
+          <div class="ind-res num">AI 承接 86% 的线上咨询，2023 年起运行</div>
+        </article>
+        <article class="pp-card ind-sc rv rv-d1">
+          <small>某高端月子中心品牌</small>
+          <h3>小红书、抖音矩阵账号</h3>
+          <p>多个账号的评论和私信统一接住，AI 全天接待。顾客开口以后，问清需求，引导留下联系方式。</p>
+          <div class="ind-res num">进线到留资 17.6%</div>
+        </article>
+      </div>
+      <div class="ind-base">
+        <div class="ind-use rv">
+          <div class="ind-cap">用到的产品基建</div>
+          <ul class="ind-prod">
+              <li><a href="products/dongxing.html">句子懂行</a><span>品牌口径、产品事实、渠道政策原文存成一份，所有回答从这里取。</span></li>
+              <li><a href="products/mio.html">Mio</a><span>算数、查原因、出声量周报和渠道库存表。</span></li>
+              <li><a href="products/mio-tag.html">Mio Tag</a><span>在经销商群和管理群里发政策、收数、催回执、报异常。</span></li>
+              <li><a href="products/cli.html">句子 CLI</a><span>给智能体一个授权账号，按权限读订货、ERP、访销数据。</span></li>
+              <li><a href="products/shouhu.html">句子守护</a><span>上线前拿过去的对话出题考，考过再上。</span></li>
+          </ul>
+          <div class="ind-cap ind-cap2">对应的 AI 员工</div>
+          <div class="ind-roles">
+              <span class="ind-role">AI 营销</span>
+              <a class="ind-role" href="workforce/geo.html">GEO 优化师</a>
+              <a class="ind-role" href="workforce/marketing.html">AI 导购</a>
+              <a class="ind-role" href="workforce/service.html">AI 客服</a>
+              <span class="ind-role">AI 经销商管理员</span>
+          </div>
         </div>
         <aside class="ind-panel rv rv-d1">
           <div class="ip-cap">部分客户</div>
@@ -179,22 +332,56 @@
     </div>
   </section>
 
-  <!-- ════════ 行业 03 · 金融 ════════ -->
-  <section class="sec pad" id="finance" style="--ac:#14B8A6">
+  <!-- ════════ 03 · 金融 ════════ -->
+  <section class="sec pad ind-sec" id="finance" style="--ac:#14B8A6">
     <div class="wrap">
-      <div class="ind-split rv">
+      <div class="sec-top rv">
         <div>
-          <span class="ind-badge"><i class="fa-solid fa-building-columns"></i>银证保多家头部机构</span>
-          <h2>金融</h2>
-          <p class="ind-lede">银行、证券、保险。金融对 AI 的管控最严格。我们将合规边界提前固化，配合 多年积累的风控话术库，金融客户才愿意放手使用。</p>
-          <div class="ind-cap">典型场景</div>
-          <p class="ind-lead-line">· 产品咨询：理财、保险、信贷条款解读</p>
-          <ul class="ind-scn">
-            <li>风险揭示：合规话术自动播报，不漏不偏</li>
-            <li>材料指南：开户、贷款、理赔等流程引导</li>
-            <li>交叉销售：基于客户画像推荐合规产品</li>
-            <li>KYC 辅助：客户基础信息收集 + 反洗钱预筛</li>
+          <span class="sec-eyebrow">03 · 金融</span>
+          <h2>银行零售和对公业务，<br><span class="hl"><span>只按合规口径</span></span>答疑、辅导</h2>
+        </div>
+        <p class="sub">金融对 AI 说什么管得最严。产品条款、风险揭示、不能说的话先存进句子懂行，AI 员工只按这份口径回答，上线前由句子守护出题考。</p>
+      </div>
+      <div class="pp-cards c2">
+        <article class="pp-card ind-sc rv">
+          <small>银行零售</small>
+          <h3>信用卡全周期</h3>
+          <p>从申请到用卡，一位 AI 员工跟到底。申请时辅导填写，下卡后提醒激活，之后讲权益、答账单问题。</p>
+          <div class="ind-res scope"><i>申请辅导</i><i>激活</i><i>权益</i><i>账单服务</i></div>
+        </article>
+        <article class="pp-card ind-sc rv rv-d1">
+          <small>银行零售</small>
+          <h3>个贷与普惠进件</h3>
+          <p>先问清客户的贷款需求。材料交上来，AI 先查一遍缺什么、错什么。之后客户随时能问办到了哪一步。</p>
+          <div class="ind-res scope"><i>需求采集</i><i>材料预检</i><i>进度答疑</i></div>
+        </article>
+        <article class="pp-card ind-sc rv">
+          <small>银行对公</small>
+          <h3>对公与交易银行</h3>
+          <p>企业客户办开户、代发、结算、跨境业务，流程长、材料多。AI 按业务规则一步步辅导，要备的材料一次说清。</p>
+          <div class="ind-res scope"><i>开户</i><i>代发</i><i>结算</i><i>跨境业务辅导</i></div>
+        </article>
+        <article class="pp-card ind-sc rv rv-d1">
+          <small>某国有大型银行</small>
+          <h3>会员与权益商城</h3>
+          <p>积分商城里的权益和商品，按每位客户的情况分别推荐，每个人看到的专区不一样。</p>
+          <div class="ind-res num">专区点击率 2.6% → 7.3%，下单转化提升 6 倍</div>
+        </article>
+      </div>
+      <div class="ind-base">
+        <div class="ind-use rv">
+          <div class="ind-cap">用到的产品基建</div>
+          <ul class="ind-prod">
+              <li><a href="products/dongxing.html">句子懂行</a><span>产品条款、风险揭示、业务规则存成一个库，答案带出处、带版本。</span></li>
+              <li><a href="products/shouhu.html">句子守护</a><span>上线前出题考，考过再上。上线后每天盯，答错的变成新考题。</span></li>
+              <li><a href="products/cli.html">句子 CLI</a><span>给智能体一个授权账号，按权限读写现有业务系统。</span></li>
+              <li><a href="products/mio-builder.html">Mio Builder</a><span>这些 AI 员工是用 Mio Builder 搭出来的。</span></li>
           </ul>
+          <div class="ind-cap ind-cap2">对应的 AI 员工</div>
+          <div class="ind-roles">
+              <a class="ind-role" href="workforce/finance.html">AI 理财顾问</a>
+              <a class="ind-role" href="workforce/service.html">AI 客服</a>
+          </div>
         </div>
         <aside class="ind-panel rv rv-d1">
           <div class="ip-cap">部分客户</div>
@@ -220,22 +407,56 @@
     </div>
   </section>
 
-  <!-- ════════ 行业 04 · 政务 · 司法 ════════ -->
-  <section class="sec pad" id="gov" style="--ac:#6366F1">
+  <!-- ════════ 04 · 司法政务 ════════ -->
+  <section class="sec pad ind-sec" id="gov" style="--ac:#6366F1">
     <div class="wrap">
-      <div class="ind-split rv">
+      <div class="sec-top rv">
         <div>
-          <span class="ind-badge"><i class="fa-solid fa-scale-balanced"></i>AI 社工 / AI 调解员稳步落地</span>
-          <h2>政务 · 司法</h2>
-          <p class="ind-lede">政务对合规的要求最高，AI 一句话出错都可能引发舆情。我们的 AI 社工和 AI 普法调解员已在多地政务体系中落地，覆盖社区服务、矛盾调解、普法咨询等核心场景。</p>
-          <div class="ind-cap">典型场景</div>
-          <p class="ind-lead-line">· 普法咨询：依据法规库答疑</p>
-          <ul class="ind-scn">
-            <li>矛盾调解：先共情再分类，按调解流程引导</li>
-            <li>社区服务：办事指南、政策解读、邻里纠纷预处理</li>
-            <li>民意收集：群众反馈结构化整理</li>
-            <li>工单流转：超出 AI 能力自动登记给真人调解员</li>
+          <span class="sec-eyebrow">04 · 司法政务</span>
+          <h2>居民的咨询、纠纷和求助，<br><span class="hl"><span>下班以后也有回应</span></span></h2>
+        </div>
+        <p class="sub">社区群里的消息不分上下班。AI 先回应，需要人判断的转给社工和调解员，每件事都留记录。</p>
+      </div>
+      <div class="pp-cards c2">
+        <article class="pp-card ind-sc rv">
+          <small>海淀多个街镇</small>
+          <h3>AI 社工</h3>
+          <p>居民在群里报修、问政策，AI 按本社区的知识库回答。火情、电梯困人这类消息会被挑出来，转进值班群，通知到该到场的人。</p>
+          <div class="ind-res num">投诉率降 45%，社工事务量减 60%</div>
+        </article>
+        <article class="pp-card ind-sc rv rv-d1">
+          <small>海淀区某司法所</small>
+          <h3>数智普法调解员</h3>
+          <p>群里起了纠纷，AI 先安抚情绪，把双方请进小群，引法条和类似案例给出调解建议。事后逐一回访。</p>
+          <div class="ind-res num">居民咨询 4,320+ 次</div>
+        </article>
+        <article class="pp-card ind-sc rv">
+          <small>海淀青年 AI 助手</small>
+          <h3>青年政策服务</h3>
+          <p>青年在公众号里问政策、问办事流程，AI 按政策原文回答。每个月的提问自动分类汇总，问得多的问题排在前面。</p>
+          <div class="ind-res num">一个月 962 位用户，58% 的提问在工作时间外</div>
+        </article>
+        <article class="pp-card ind-sc rv rv-d1">
+          <small>社区警务</small>
+          <h3>AI 民警</h3>
+          <p>居民有警务方面的问题，随时在线上问，AI 民警按知识库回答。反诈提醒直接发到居民手里。</p>
+          <div class="ind-res scope"><i>社区警务答疑</i><i>反诈提醒</i></div>
+        </article>
+      </div>
+      <div class="ind-base">
+        <div class="ind-use rv">
+          <div class="ind-cap">用到的产品基建</div>
+          <ul class="ind-prod">
+              <li><a href="products/dongxing.html">句子懂行</a><span>社区知识、政策原文、法条和调解案例存成一个库，回答带出处。</span></li>
+              <li><a href="products/mio.html">Mio</a><span>把一个月的居民提问拉出来，自动统计、分类、挑案例。</span></li>
+              <li><a href="products/shouhu.html">句子守护</a><span>上线前出题考，上线后每天盯，答错的有人跟。</span></li>
+              <li><a href="products/mio-builder.html">Mio Builder</a><span>这些 AI 员工是用 Mio Builder 搭出来的。</span></li>
           </ul>
+          <div class="ind-cap ind-cap2">对应的 AI 员工</div>
+          <div class="ind-roles">
+              <a class="ind-role" href="workforce/government.html">AI 社工 / 调解员</a>
+              <span class="ind-role">AI 民警</span>
+          </div>
         </div>
         <aside class="ind-panel rv rv-d1">
           <div class="ip-cap">部分客户</div>
@@ -261,66 +482,79 @@
     </div>
   </section>
 
-  <!-- ════════ 行业 05 · 泛互联网 ════════ -->
-  <section class="sec pad" id="internet" style="--ac:#0D9488">
+  <!-- ════════ 05 · 企业职能 ════════ -->
+  <section class="sec pad ind-sec" id="functions" style="--ac:#0D9488">
     <div class="wrap">
-      <div class="ind-split rv">
+      <div class="sec-top rv">
         <div>
-          <span class="ind-badge"><i class="fa-solid fa-globe"></i>多家平台型公司部署</span>
-          <h2>泛互联网</h2>
-          <p class="ind-lede">电商平台、内容平台、生活服务平台的客服、运营、销售已在使用 AI 员工，承接持续增长的客户量。</p>
-          <div class="ind-cap">典型场景</div>
-          <p class="ind-lead-line">· 客服：售前售后全流程接管</p>
-          <ul class="ind-scn">
-            <li>内容运营：批量化内容生产 + 多平台分发</li>
-            <li>增长营销：用户分层 + 拉新留存策略执行</li>
-            <li>订单跟进：物流查询、签收确认、售后处理</li>
-            <li>BD 协同：商家入驻、培训、激励 SOP</li>
-          </ul>
+          <span class="sec-eyebrow">05 · 企业职能</span>
+          <h2>招聘、法务、后勤，<br>重复的环节交给 AI，<span class="hl"><span>人做判断</span></span></h2>
         </div>
-        <aside class="ind-panel rv rv-d1">
-          <div class="ip-cap">部分客户</div>
-          <div class="logo-grid">
-            <div class="lc"><img class="brand" src="assets/brand/logos/internet-0-0.png?v=20260730i" alt="自如" loading="lazy"></div>
-            <div class="lc"><img class="brand" src="assets/brand/logos/internet-0-1.png?v=20260730i" alt="飞书" loading="lazy"></div>
-            <div class="lc"><img class="brand" src="assets/brand/logos/internet-0-2.png?v=20260730i" alt="网易" loading="lazy"></div>
-            <div class="lc"><img class="brand" src="assets/brand/logos/internet-0-3.png?v=20260730i" alt="58到家" loading="lazy"></div>
-            <div class="lc"><img class="brand" src="assets/brand/logos/internet-0-4.png?v=20260730i" alt="京东物流" loading="lazy"></div>
-            <div class="lc"><img class="brand" src="assets/brand/logos/internet-0-5.png?v=20260730i" alt="瓜子二手车" loading="lazy"></div>
-            <div class="lc"><img class="brand" src="assets/brand/logos/internet-0-6.png?v=20260730i" alt="百度" loading="lazy"></div>
-            <div class="lc"><img class="brand" src="assets/brand/logos/internet-1-0.png?v=20260730i" alt="什么值得买" loading="lazy"></div>
-            <div class="lc"><img class="brand" src="assets/brand/logos/internet-1-1.png?v=20260730i" alt="Elementwin 元兵科技" loading="lazy"></div>
-            <div class="lc"><img class="brand" src="assets/brand/logos/internet-1-2.png?v=20260730i" alt="火山引擎" loading="lazy"></div>
-            <div class="lc"><img class="brand" src="assets/brand/logos/internet-1-3.png?v=20260730i" alt="腾讯营销" loading="lazy"></div>
-            <div class="lc"><img class="brand" src="assets/brand/logos/internet-1-4.png?v=20260730i" alt="转转" loading="lazy"></div>
-            <div class="lc"><img class="brand" src="assets/brand/logos/internet-1-5.png?v=20260730i" alt="曹操出行" loading="lazy"></div>
-            <div class="lc"><img class="brand" src="assets/brand/logos/internet-1-6.png?v=20260730i" alt="谷歌广告" loading="lazy"></div>
-            <div class="lc"><img class="brand" src="assets/brand/logos/internet-1-7.png?v=20260730i" alt="北京智源" loading="lazy"></div>
+        <p class="sub">企业内部的岗位，活多是审、核、催、整理。AI 员工先出初稿和清单，定不定由 HR、律师和主管决定。</p>
+      </div>
+      <div class="pp-cards c2">
+        <article class="pp-card ind-sc rv">
+          <small>人力</small>
+          <h3>AI 招聘专员</h3>
+          <p>取简历、初筛、邀约、答疑、约时间、整理面试文稿、写面评，都由 AI 承接。人只做两件事：确定面试人选，正式面试。</p>
+          <div class="ind-res num">20 项人工事项缩到 2 项</div>
+        </article>
+        <article class="pp-card ind-sc rv rv-d1">
+          <small>法务</small>
+          <h3>法务 AI 员工 · 合同初审</h3>
+          <p>公司的合同先交给它审一遍，要注意的条款列成清单交给法务。签不签、怎么改，由法务决定。</p>
+          <div class="ind-res num">人工 1 天 → 约 2 分钟</div>
+        </article>
+        <article class="pp-card ind-sc rv">
+          <small>某互联网平台法务部</small>
+          <h3>批量诉讼文书</h3>
+          <p>同一类案件成批进来。导入后，AI 提取案件信息，把图片、视频、协议整理成证据并编目，再写出文书初稿。通过还是打回，由律师逐项决定。</p>
+          <div class="ind-res"><i class="st">方案阶段</i><span>十类文书 AI 成稿，律师确认</span></div>
+        </article>
+        <article class="pp-card ind-sc rv rv-d1">
+          <small>头部企业后勤运营</small>
+          <h3>AI 后勤管家</h3>
+          <p>巡检从人工抽查改成 AI 逐次核对。每次作业都能查到是哪个站点、哪一次、哪个人。</p>
+          <div class="ind-res num">巡检覆盖率提升 100%，人工抽查投入下降 90%</div>
+        </article>
+      </div>
+      <div class="ind-base mid">
+        <div class="ind-use rv">
+          <div class="ind-cap">用到的产品基建</div>
+          <ul class="ind-prod">
+              <li><a href="products/dongxing.html">句子懂行</a><span>审核规则、文书要求、岗位标准存成一个库，改一条出一个新版本。</span></li>
+              <li><a href="products/mio.html">Mio</a><span>每人一个 AI 办公搭子，审文档、出报告、做核对。</span></li>
+              <li><a href="products/mio-tag.html">Mio Tag</a><span>在工作群里接活、派活，到点催办。</span></li>
+              <li><a href="products/mio-builder.html">Mio Builder</a><span>这些 AI 员工是用 Mio Builder 搭出来的。企业还没有的系统，用它搭一个补上。</span></li>
+          </ul>
+          <div class="ind-cap ind-cap2">对应的 AI 员工</div>
+          <div class="ind-roles">
+              <a class="ind-role" href="workforce/hr.html">AI HR</a>
+              <span class="ind-role">AI 法务</span>
+              <span class="ind-role">AI 后勤管家</span>
           </div>
-        </aside>
+        </div>
+        <figure class="ind-fig rv rv-d1">
+          <img class="pp-shot" src="assets/product-shots/dongxing-v-conflict.webp" alt="句子懂行把两份说法不一致的资料列成待办、由人选定的示意图" width="1600" height="715" loading="lazy">
+          <figcaption class="pp-cap">示意图 · 两份资料说法不一致，句子懂行列成待办，由人选定以哪条为准</figcaption>
+        </figure>
       </div>
     </div>
   </section>
 
-  <!-- ════════ 行业 05 · 在线教育 ════════ -->
-  <section class="sec pad" id="education" style="--ac:#4338CA">
+  <!-- ════════ 更多客户 · 在线教育 / 泛互联网（原有客户墙保留） ════════ -->
+  <section class="sec pad" id="more">
     <div class="wrap">
-      <div class="ind-split rv">
+      <div class="sec-top rv">
         <div>
-          <span class="ind-badge"><i class="fa-solid fa-graduation-cap"></i>几百家头部公司已覆盖</span>
-          <h2>在线教育</h2>
-          <p class="ind-lede">从大班课、小班课到 1 对 1，从招生、续费到 NPS，几乎所有头部在线教育公司都在用句子互动。AI 把「低转高」的招生与续费链路跑通：招生漏斗、续费提醒、督学服务、退课处理，每一环都有 AI 在岗。</p>
-          <div class="ind-cap">典型场景</div>
-          <p class="ind-lead-line">· 学员建联：自动欢迎语 + 体验课邀约</p>
-          <ul class="ind-scn">
-            <li>招生漏斗：直播搬家 → 私域承接 → 体验课 → 正价转化</li>
-            <li>续费提醒：到期前 N 天分层 SOP，持续跟进老客户</li>
-            <li>督学服务：作业提醒、出勤跟进、家长群运营</li>
-            <li>退课/投诉处理：合规话术 + 真人介入节奏</li>
-          </ul>
+          <span class="sec-eyebrow">更多客户</span>
+          <h2>销售和客服这两个岗位，<br><span class="hl"><span>从这些客户做起</span></span></h2>
         </div>
-        <aside class="ind-panel rv rv-d1">
-          <div class="ip-cap">部分客户</div>
+        <p class="sub">在线教育是最早跑通的行业。互联网平台的客服、运营、销售也在用 AI 员工。</p>
+      </div>
+      <div class="ind-cwalls">
+        <div class="ind-cwall ind-panel rv" id="education">
+          <h3>在线教育</h3>
           <div class="logo-grid">
             <div class="lc"><img class="brand" src="assets/brand/logos/edu-0-0.png?v=20260730i" alt="得到" loading="lazy"></div>
             <div class="lc"><img class="brand" src="assets/brand/logos/edu-0-1.png?v=20260730i" alt="好未来" loading="lazy"></div>
@@ -338,34 +572,56 @@
             <div class="lc"><img class="brand" src="assets/brand/logos/edu-1-6.png?v=20260730i" alt="喜马拉雅" loading="lazy"></div>
             <div class="lc"><img class="brand" src="assets/brand/logos/edu-1-7.png?v=20260730i" alt="简知科技" loading="lazy"></div>
           </div>
-        </aside>
+        </div>
+        <div class="ind-cwall ind-panel rv rv-d1" id="internet">
+          <h3>泛互联网</h3>
+          <div class="logo-grid">
+            <div class="lc"><img class="brand" src="assets/brand/logos/internet-0-0.png?v=20260730i" alt="自如" loading="lazy"></div>
+            <div class="lc"><img class="brand" src="assets/brand/logos/internet-0-1.png?v=20260730i" alt="飞书" loading="lazy"></div>
+            <div class="lc"><img class="brand" src="assets/brand/logos/internet-0-2.png?v=20260730i" alt="网易" loading="lazy"></div>
+            <div class="lc"><img class="brand" src="assets/brand/logos/internet-0-3.png?v=20260730i" alt="58到家" loading="lazy"></div>
+            <div class="lc"><img class="brand" src="assets/brand/logos/internet-0-4.png?v=20260730i" alt="京东物流" loading="lazy"></div>
+            <div class="lc"><img class="brand" src="assets/brand/logos/internet-0-5.png?v=20260730i" alt="瓜子二手车" loading="lazy"></div>
+            <div class="lc"><img class="brand" src="assets/brand/logos/internet-0-6.png?v=20260730i" alt="百度" loading="lazy"></div>
+            <div class="lc"><img class="brand" src="assets/brand/logos/internet-1-0.png?v=20260730i" alt="什么值得买" loading="lazy"></div>
+            <div class="lc"><img class="brand" src="assets/brand/logos/internet-1-1.png?v=20260730i" alt="Elementwin 元兵科技" loading="lazy"></div>
+            <div class="lc"><img class="brand" src="assets/brand/logos/internet-1-2.png?v=20260730i" alt="火山引擎" loading="lazy"></div>
+            <div class="lc"><img class="brand" src="assets/brand/logos/internet-1-3.png?v=20260730i" alt="腾讯营销" loading="lazy"></div>
+            <div class="lc"><img class="brand" src="assets/brand/logos/internet-1-4.png?v=20260730i" alt="转转" loading="lazy"></div>
+            <div class="lc"><img class="brand" src="assets/brand/logos/internet-1-5.png?v=20260730i" alt="曹操出行" loading="lazy"></div>
+            <div class="lc"><img class="brand" src="assets/brand/logos/internet-1-6.png?v=20260730i" alt="谷歌广告" loading="lazy"></div>
+            <div class="lc"><img class="brand" src="assets/brand/logos/internet-1-7.png?v=20260730i" alt="北京智源" loading="lazy"></div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- ════════ 为什么在这 5 个行业能直接用 ════════ -->
-  <section class="sec pad">
+  <!-- ════════ 怎么搭出来的 ════════ -->
+  <section class="sec pad" id="how">
     <div class="wrap">
-      <div class="sec-head rv">
-        <span class="sec-eyebrow">为什么在这 5 个行业能直接用</span>
-        <h2>这 5 个行业的难点，我们已逐一<span class="hl"><span>沉淀出成熟做法</span></span></h2>
-        <p class="sub">通用平台能搭出大致框架，但要把行业里的具体场景真正跑通，靠的是对这个行业足够深的理解和积累。</p>
+      <div class="sec-top rv">
+        <div>
+          <span class="sec-eyebrow">怎么搭出来的</span>
+          <h2>每个领域的 AI 员工，<br>都用<span class="hl"><span>六个产品基建</span></span>搭出来</h2>
+        </div>
+        <p class="sub">换一个行业，换的是资料、规则和要接的系统。准备、搭建、守护这三步不变。</p>
       </div>
       <div class="why-grid ind-value">
-        <article class="why-card rv" style="--ac:#0D9488">
-          <div class="vcap">客户拿到什么</div>
-          <h4>行业话术和 SOP 已内置</h4>
-          <p>在线教育的报名漏斗、电商的私域召回、金融的合规话术、政务的调解流程，均已内置，无需从零训练 AI，开通即可使用。</p>
+        <article class="why-card rv" style="--ac:#4338CA">
+          <div class="vcap">01 · 准备</div>
+          <h4>理资料，接系统</h4>
+          <p>资料和规则整理进<a href="products/dongxing.html">句子懂行</a>，说法不一致的挑出来让人选。<a href="products/cli.html">句子 CLI</a> 给智能体一个授权账号，按权限读写现有业务系统。</p>
         </article>
-        <article class="why-card rv rv-d1" style="--ac:#4338CA">
-          <div class="vcap">客户拿到什么</div>
-          <h4>行业经验已沉淀</h4>
-          <p>你所在行业的头部公司已使用多年：哪些场景容易出错、合规边界如何把握、客户对哪些话术敏感，我们都清楚，帮你省下大量试错成本。</p>
+        <article class="why-card rv rv-d1" style="--ac:#0D9488">
+          <div class="vcap">02 · 搭建</div>
+          <h4>用 Mio Builder 搭出来</h4>
+          <p>AI 员工是用 <a href="products/mio-builder.html">Mio Builder</a> 搭出来的。企业还没有的系统，用它搭一个补上。搭好以后，在 <a href="products/mio.html">Mio</a> 里用，或者把 <a href="products/mio-tag.html">Mio Tag</a> 拉进工作群。</p>
         </article>
-        <article class="why-card rv rv-d2" style="--ac:#14B8A6">
-          <div class="vcap">客户拿到什么</div>
-          <h4>你的反馈直接进入产品</h4>
-          <p>每个客户的真实业务结果都会反馈回 Agent。你现场遇到的问题，会进入下一版产品修复。</p>
+        <article class="why-card rv rv-d2" style="--ac:#6366F1">
+          <div class="vcap">03 · 守护</div>
+          <h4>考过再上，每天盯</h4>
+          <p><a href="products/shouhu.html">句子守护</a>在上线前出题考，考过再上。上线后每天盯，答错的变成新考题，改完再考。</p>
         </article>
       </div>
     </div>
@@ -376,7 +632,7 @@
     <div class="wrap cta-inner">
       <div class="rv">
         <h2>把 AI 员工<br/>部署到你的<span class="acc">行业</span>。</h2>
-        <p class="sub">从一个 AI 角色起步，逐步扩展到多个 Agent。简单角色最快 1 天上岗，复杂角色 90 天。</p>
+        <p class="sub">从一个 AI 角色起步，逐步扩展到多个 Agent。简单岗位最快 1 天，从立项到员工上岗。</p>
         <div class="cta-actions">
           <button type="button" class="btn btn-blue btn-lg ar-host" onclick="openContact('客户与行业·底部CTA·预约演示')">
             预约演示
@@ -385,9 +641,9 @@
         </div>
       </div>
       <div class="cta-stats">
-        <div class="cta-stat rv" style="--ac:#4338CA"><div class="csv">1000+</div><div class="csl">大型企业客户</div></div>
-        <div class="cta-stat rv rv-d1" style="--ac:#14B8A6"><div class="csv">5 个</div><div class="csl">行业头部公司在用</div></div>
-        <div class="cta-stat rv rv-d2" style="--ac:#6366F1"><div class="csv">同行已在用</div><div class="csl">开通即可上岗</div></div>
+        <div class="cta-stat rv" style="--ac:#4338CA"><div class="csv">1000+</div><div class="csl">落地案例</div></div>
+        <div class="cta-stat rv rv-d1" style="--ac:#14B8A6"><div class="csv">5 个</div><div class="csl">重点领域</div></div>
+        <div class="cta-stat rv rv-d2" style="--ac:#6366F1"><div class="csv">6 个</div><div class="csl">产品基建</div></div>
       </div>
     </div>
   </section>
@@ -395,6 +651,6 @@
 </main>
 <div id="site-footer"></div>
 <script>window.SITE_REL='';window.PAGE_CTX={entity:'industries',type:'page',title:'客户与行业'};</script>
-<script src="assets/site.js?v=20261216"></script>
+<script src="assets/site.js?v=20261216b"></script>
 </body>
 </html>

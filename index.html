@@ -7,7 +7,7 @@
 <meta name="description" content="句子互动为企业部署会持续进化的 AI 员工：六个产品基建加一支 FDE 团队，AI 员工接手公司运行的各个环节，边干边学，越干越懂这家企业。1000+ 大型企业客户。" />
 <meta name="facebook-domain-verification" content="mdzexyil6q7yndj65vpyusmvque7t9" />
 <link rel="icon" href="logo.png" />
-<link rel="stylesheet" href="assets/product.css?v=20261216" />
+<link rel="stylesheet" href="assets/product.css?v=20261216b" />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="句子互动 · 为企业部署会持续进化的 AI 员工" />
@@ -181,8 +181,17 @@
   .eyebrow .dot{width:8px;height:8px;border-radius:50%;background:var(--green);position:relative;flex-shrink:0}
   .eyebrow .dot::after{content:"";position:absolute;inset:0;border-radius:50%;background:var(--green);animation:ping 1.8s var(--ease) infinite}
   @keyframes ping{0%{transform:scale(1);opacity:.7}70%,100%{transform:scale(3);opacity:0}}
-  .hero h1{font-size:clamp(40px,6vw,78px);font-weight:850;letter-spacing:-.04em;line-height:1.12;
-    max-width:14ch;text-wrap:balance;margin-bottom:clamp(14px,2.2vw,26px)}
+  .hero h1{font-size:clamp(33px,4.45vw,60px);font-weight:850;letter-spacing:-.04em;line-height:1.16;
+    margin-bottom:clamp(14px,2.2vw,24px)}
+  .hero h1 .accent{white-space:nowrap}
+  /* 业务链：营销增长 → CRM → ERP */
+  .hero-chain{color:inherit;display:flex;align-items:stretch;gap:10px;margin-top:clamp(20px,2.8vw,32px);max-width:600px}
+  .hero-chain .hc{flex:1 1 0;min-width:0;background:rgba(255,255,255,.82);border:1px solid var(--line);border-radius:14px;padding:11px 13px;box-shadow:var(--shadow-soft)}
+  .hero-chain .hc b{display:block;font-size:16px;font-weight:850;letter-spacing:-.01em;color:var(--blue)}
+  .hero-chain .hc:nth-of-type(2) b{color:var(--orange-deep)}
+  .hero-chain .hc span{display:block;font-size:12px;line-height:1.5;color:var(--ink-2);margin-top:3px}
+  .hero-chain > i{align-self:center;font-style:normal;color:var(--ink-3);font-size:14px;flex:0 0 auto}
+  @media(max-width:520px){.hero-chain{gap:5px}.hero-chain .hc{padding:9px 9px}.hero-chain .hc b{font-size:14px}.hero-chain .hc span{font-size:11px}.hero-chain > i{font-size:11px}}
   .hero h1 .accent{color:var(--blue)}
   .hero-sub{font-size:clamp(16px,1.4vw,19px);color:var(--ink-2);max-width:46ch;line-height:1.66}
   .hero-sub strong{color:var(--ink);font-weight:700}
@@ -1501,11 +1510,11 @@ html{overflow-x:clip}
   <div class="hero-ghost" aria-hidden="true">AI 员工</div>
   <div class="wrap">
     <div class="hero-copy">
-      <span class="eyebrow"><span class="dot"></span>1000+ 企业部署 · 覆盖 5 大高合规行业</span>
-      <h1>为企业部署<br/><span class="accent">会持续进化的<br/>AI 员工</span></h1>
+      <span class="eyebrow"><span class="dot"></span>企业级 Agent Infra 科技公司 · 1000+ 头部企业</span>
+      <h1>为企业部署<br/><span class="accent">会持续进化的 AI 员工</span></h1>
       <p class="hero-sub">
-        句子互动用六个产品基建和一支 FDE 团队，把 AI 员工部署进企业的销售、客服、财务和运营。
-        <strong>AI 员工边干边学，越干越懂这家企业</strong>。
+        自主研发智能体引擎，为千余家头部企业部署<strong>能承担实际业务的 AI 员工</strong>。
+        覆盖能源、钢铁、制造、消费品、金融、政务、跨境出海，<strong>从营销增长做到 CRM、ERP</strong>。
       </p>
       <div class="hero-cta">
         <button type="button" class="btn btn-blue btn-lg ar-host" onclick="openContact('首页·Hero','预约演示')">
@@ -1514,65 +1523,100 @@ html{overflow-x:clip}
         </button>
         <a href="#products" class="btn btn-ghost btn-lg" data-track-name="看六个产品基建" data-track-source="首页·Hero" data-track-area="首屏">看六个产品基建</a>
       </div>
-      <div class="hero-kpis">
-        <div class="hero-kpi"><div class="v cu" data-count="1000" data-suffix="+">1000+</div><div class="l">大型企业客户</div></div>
-        <div class="hero-kpi"><div class="v cu" data-count="3" data-suffix=" 倍">3 倍</div><div class="l">人效 vs 人工</div></div>
-        <div class="hero-kpi"><div class="v cu" data-count="24" data-suffix="×7">24×7</div><div class="l">不间断在岗</div></div>
-        <div class="hero-kpi"><div class="v cu" data-count="10" data-suffix="+">10+</div><div class="l">主流 IM 渠道</div></div>
-      </div>
+      <a class="hero-chain" href="#biz" aria-label="AI 员工覆盖的业务：营销增长、销售管理 CRM、经营管理 ERP">
+        <div class="hc"><b>营销增长</b><span>获客 · 接待 · 转化 · 复购</span></div>
+        <i aria-hidden="true">→</i>
+        <div class="hc"><b>销售管理 CRM</b><span>客户记录 · 商机推进</span></div>
+        <i aria-hidden="true">→</i>
+        <div class="hc"><b>经营管理 ERP</b><span>财务 · 采购 · 库存 · 设备</span></div>
+      </a>
     </div>
 
     <div class="hero-art">
       <div class="hero-art-inner">
-        <div class="hero-seg" id="heroSeg" data-view="mio" role="tablist" aria-label="切换 Hero 演示视图">
+        <div class="hero-seg" id="heroSeg" data-view="tag" role="tablist" aria-label="切换 Hero 演示视图">
           <span class="seg-thumb" aria-hidden="true"></span>
-          <button type="button" class="seg-btn active" role="tab" aria-selected="true" data-view="mio">Mio 办公搭子</button>
+          <button type="button" class="seg-btn active" role="tab" aria-selected="true" data-view="tag">Mio Tag</button>
+          <button type="button" class="seg-btn" role="tab" aria-selected="false" tabindex="-1" data-view="bd">Mio Builder</button>
           <button type="button" class="seg-btn" role="tab" aria-selected="false" tabindex="-1" data-view="dx">句子懂行</button>
-          <button type="button" class="seg-btn" role="tab" aria-selected="false" tabindex="-1" data-view="chat">AI 对话</button>
         </div>
 
         <div class="art-stage">
-          <!-- 视图一 · Mio 干活面板：一句话布置 → 自己拆步骤 → 交回成果（内容为脱敏示例，三个任务轮播） -->
-          <div class="art-view view-mio is-active" data-view="mio">
-            <div class="mio-panel" id="mioPanel">
+          <!-- 视图一 · Mio Tag：群里派活 → 它自己办 → 交回群里（示意，四件活轮播） -->
+          <div class="art-view view-tag is-active" data-view="tag">
+            <div class="mio-panel" id="tagPanel">
               <div class="chat-hd">
-                <span class="c-av"><img src="assets/brand/mio-cat-logo.png" alt="Mio" width="38" height="38" decoding="async" /></span>
+                <span class="c-av"><img src="assets/brand/mio-cat-logo.png" alt="Mio Tag" width="38" height="38" decoding="async" /></span>
                 <div class="c-meta">
-                  <div class="c-nm">Mio · AI 办公搭子</div>
-                  <div class="c-st"><i></i><span id="mioStatus">已交回 · 等你验收</span></div>
+                  <div class="c-nm">Mio Tag · 工作群里的 AI 同事</div>
+                  <div class="c-st"><i></i><span id="tagStatus">已办完 · 交回群里</span></div>
                 </div>
-                <a class="mio-more" href="products/mio.html" data-track-name="了解 Mio" data-track-source="首页·Hero" data-track-area="首屏">了解 Mio →</a>
+                <a class="mio-more" href="products/mio-tag.html" data-track-name="了解 Mio Tag" data-track-source="首页·Hero" data-track-area="首屏">了解 Mio Tag →</a>
               </div>
               <div class="mio-body">
                 <div class="mio-task">
-                  <span class="mio-lbl">一句话布置</span>
-                  <div class="bubble" id="mioTask">“把上周的渠道数据做成周报，周一早上发我。”</div>
+                  <span class="mio-lbl" id="tagLbl">客户项目群 · 客户交流会刚结束</span>
+                  <div class="bubble" id="tagTask">“@Mio Tag 会开完了，整理一下。”</div>
                 </div>
                 <div class="mio-steps">
-                  <span class="mio-lbl">Mio 自己拆步骤</span>
-                  <ol id="mioSteps">
-                    <li class="done"><i class="tk"></i><span>读数据库 · 3 张表，12,436 条线索</span></li>
-                    <li class="done"><i class="tk"></i><span>写代码重算环比，核对口径</span></li>
-                    <li class="done"><i class="tk"></i><span>写周报，配 2 张图表</span></li>
-                    <li class="done"><i class="tk"></i><span>排版成 Word，定好每周一 9:00 发</span></li>
+                  <span class="mio-lbl">Mio Tag 自己办</span>
+                  <ol id="tagSteps">
+                    <li class="done"><i class="tk"></i><span>读录音转写，写沟通备忘录</span></li><li class="done"><i class="tk"></i><span>线索表里加一行，阶段记成「线索」</span></li><li class="done"><i class="tk"></i><span>遗留问题列成 7 条待办</span></li><li class="done"><i class="tk"></i><span>待办一条条做出来，销售确认再外发</span></li>
                   </ol>
                 </div>
                 <div class="mio-out">
-                  <span class="mio-lbl">交回的成果</span>
-                  <div class="mio-slot"><div class="mio-file in" id="mioFile">
-                    <span class="tile w">W</span>
-                    <div class="fcol"><div class="fn">渠道业务周报-第37周.docx</div><div class="fm">3 页 · 2 张图表 · 每个数带出处</div></div>
-                    <span class="ok"><i class="fa-solid fa-check"></i>已交回</span>
+                  <span class="mio-lbl">交回群里</span>
+                  <div class="mio-slot"><div class="mio-file in" id="tagFile">
+                    <span class="tile d"><i class="fa-solid fa-file-lines"></i></span>
+                    <div class="fcol"><div class="fn">沟通备忘录 + 7 条待办</div><div class="fm">3 分 25 秒写完 · 已存回句子懂行</div></div>
+                    <span class="ok"><i class="fa-solid fa-check"></i>已办完</span>
                   </div></div>
                 </div>
               </div>
-              <div class="mio-foot" id="mioKinds" aria-label="Mio 能干的七类活">
-                <span class="on">写方案</span><span>做 PPT</span><span>理数据</span><span>查资料</span><span>问数</span><span>搭看板</span><span>盯指标</span>
+              <div class="mio-foot" id="tagKinds">
+                <span>群里接活</span><span>文档里改稿</span><span class="on">会后纪要</span><span>到点催办</span><span class="on">存回智脑</span><span>自我进化</span>
               </div>
             </div>
           </div>
 
-          <!-- 视图二 · 懂行记忆面板：一条资料从进来、归档、人审到被 AI 员工取用（内容为脱敏示例，文档和业务规则两条线轮播） -->
+          <!-- 视图二 · Mio Builder：说需求 → 搭 → 在运行时里跑（示意，三件事轮播） -->
+          <div class="art-view view-bd" data-view="bd" aria-hidden="true">
+            <div class="mio-panel" id="bdPanel">
+              <div class="chat-hd">
+                <span class="c-av"><i class="fa-solid fa-cubes"></i></span>
+                <div class="c-meta">
+                  <div class="c-nm">Mio Builder · 智能体运行时</div>
+                  <div class="c-st"><i></i><span id="bdStatus">已上线 · 在这里运行</span></div>
+                </div>
+                <a class="mio-more" href="products/mio-builder.html" data-track-name="了解 Mio Builder" data-track-source="首页·Hero" data-track-area="首屏">了解 Mio Builder →</a>
+              </div>
+              <div class="mio-body">
+                <div class="mio-task">
+                  <span class="mio-lbl" id="bdLbl">一句话说需求</span>
+                  <div class="bubble" id="bdTask">“做一个售后工单台：客服内部用，客户用手机验证码提单。”</div>
+                </div>
+                <div class="mio-steps">
+                  <span class="mio-lbl">Mio Builder 来搭</span>
+                  <ol id="bdSteps">
+                    <li class="done"><i class="tk"></i><span>先问清四件事，几秒出首屏</span></li><li class="done"><i class="tk"></i><span>建表、写页面、接登录和审批</span></li><li class="done"><i class="tk"></i><span>自测报告每条通过</span></li><li class="done"><i class="tk"></i><span>过发布检查，管理员点头，上线</span></li>
+                  </ol>
+                </div>
+                <div class="mio-out">
+                  <span class="mio-lbl">搭完就在这里跑</span>
+                  <div class="mio-slot"><div class="mio-file in" id="bdFile">
+                    <span class="tile d"><i class="fa-solid fa-window-maximize"></i></span>
+                    <div class="fcol"><div class="fn">售后工单台 · 已上线</div><div class="fm">独立数据库 · 改坏了能退回任意一版</div></div>
+                    <span class="ok"><i class="fa-solid fa-check"></i>已上线</span>
+                  </div></div>
+                </div>
+              </div>
+              <div class="mio-foot" id="bdKinds">
+                <span class="on">数据库</span><span class="on">登录权限</span><span>密钥</span><span class="on">发布检查</span><span class="on">版本回滚</span><span>监控日志</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 视图三 · 句子懂行：自己发现冲突、自己定义规则、自己发现知识缺口（示意，三条线轮播） -->
           <div class="art-view view-dx" data-view="dx" aria-hidden="true">
             <div class="dx-panel" id="dxPanel">
               <div class="chat-hd">
@@ -1585,7 +1629,7 @@ html{overflow-x:clip}
               </div>
               <div class="dx-body">
                 <section class="dx-card dx-in" id="dxIn">
-                  <div class="dx-hd"><b>进 · 建</b><span>资料进来，懂行自己归档</span><em class="show" id="dxCount">6 个段落 · 5 条问答 · v2</em></div>
+                  <div class="dx-hd"><b>进</b><span id="dxInHd">资料进来，懂行自己归档</span><em class="show" id="dxCount">6 个段落 · 5 条问答 · v2</em></div>
                   <div class="dx-file">
                     <span class="tile" id="dxTile">W</span>
                     <div class="fcol"><div class="fn" id="dxFn">售后保修政策 2026.docx</div><div class="fm" id="dxNote">上传时交代：「旧版作废，以这份为准」</div></div>
@@ -1595,10 +1639,10 @@ html{overflow-x:clip}
                   </ol>
                 </section>
                 <section class="dx-card dx-audit on" id="dxAudit">
-                  <div class="dx-hd"><b>审</b><span>人只做选择题</span><em class="show" id="dxAuditSt">已处理</em></div>
-                  <div class="dx-ph">归档时顺手比对，说法不一致的列到这里</div>
+                  <div class="dx-hd"><b>找</b><span>懂行自己找出来，人只做选择题</span><em class="show" id="dxAuditSt">已处理</em></div>
+                  <div class="dx-ph">冲突、规则建议、知识缺口，都列到这里</div>
                   <div class="dx-ct">
-                    <div class="dx-topic" id="dxTopic">内容冲突 · 耗材是否保修</div>
+                    <div class="dx-topic" id="dxTopic">内容冲突 · 两份资料说法不一致</div>
                     <div class="dx-opt pick" id="dxOptA"><span>保修期内，耗材可免费更换一次</span><i>以这条为准</i></div>
                     <div class="dx-opt drop" id="dxOptB"><span>滤芯等耗材不计入保修范围</span><i>以这条为准</i></div>
                   </div>
@@ -1613,39 +1657,12 @@ html{overflow-x:clip}
                   </div>
                 </section>
               </div>
-              <div class="mio-foot dx-foot" id="dxDoors" aria-label="三个入口直接取">
-                <em>三个入口直接取</em><span>Mio 对话</span><span>Mio Tag</span><span class="on">AI 员工</span>
+              <div class="mio-foot dx-foot" id="dxDoors" aria-label="懂行自己做的三件事">
+                <em>它自己做</em><span class="on">发现冲突</span><span>定义规则</span><span>发现知识缺口</span>
               </div>
             </div>
           </div>
 
-          <!-- 视图三 · AI 客服对话 -->
-          <div class="art-view view-chat" data-view="chat" aria-hidden="true">
-            <div class="chat-panel">
-              <div class="chat-hd">
-                <span class="c-av"><img src="logo.png" alt="句子互动" /></span>
-                <div class="c-meta">
-                  <div class="c-nm">小句 · AI 客服 <small>JuziBot</small></div>
-                  <div class="c-st"><i></i>在线 · 平均响应 0.8s</div>
-                </div>
-              </div>
-
-              <div class="chat-body" id="chatBody" data-lenis-prevent>
-                <div class="msg bot">
-                  <span class="m-av"><img src="logo.png" alt="句子互动" /></span>
-                  <div class="m-col">
-                    <div class="m-who">小句 · AI 客服</div>
-                    <div class="bubble">你好，我是小句，句子互动的 AI 客服 👋<br/>关于「AI 员工怎么落地」的任何问题都可以问我。</div>
-                  </div>
-                </div>
-              </div>
-
-              <form class="chat-input" id="chatForm" autocomplete="off">
-                <input id="chatText" type="text" placeholder="输入你的问题，回车发送…" aria-label="输入你的问题" />
-                <button type="submit" class="c-send">发送</button>
-              </form>
-            </div>
-          </div>
 
         </div>
       </div>
@@ -1831,6 +1848,49 @@ html{overflow-x:clip}
   </div>
 </section>
 
+<!-- ════════════ RSI · 自我进化 ════════════ -->
+<section class="sec pad" id="rsi">
+  <div class="wrap">
+    <div class="sec-top rv">
+      <div>
+        <span class="sec-eyebrow">RSI · 自我学习 · 自我进化</span>
+        <h2>部署上去只是开始，<br/><span class="hl"><span>AI 员工自己越干越好</span></span>。</h2>
+      </div>
+      <p class="sub">RSI 是递归自我改进。每干完一件活，结果和人的纠正存回句子懂行，下一件活照新的做。整套产品基建都按这个思路做。</p>
+    </div>
+      <div class="rsi-shots">
+        <figure class="rv">
+          <img class="pp-shot" src="assets/product-shots/rsi-review.webp" alt="AI 员工的成长页：凌晨回看了 14 件工作，沉淀 5 条经验，新写了 1 个技能" width="1600" height="985" loading="lazy" decoding="async" />
+          <figcaption><b>每天夜里自己复盘。</b>白天被打回、被纠正的事，夜里写成经验和技能，第二天所有人用到的都是新的。<span class="pp-cap">产品界面 · 演示数据</span></figcaption>
+        </figure>
+        <figure class="rv rv-d1">
+          <img class="pp-shot" src="assets/product-shots/rsi-memory.webp" alt="Mio Tag 的记忆：做法、规矩、同事、客户四类" width="1144" height="704" loading="lazy" decoding="async" />
+          <figcaption><b>学到的东西看得见。</b>做法、规矩、同事的习惯、客户的情况，分类记在句子懂行里，哪条是谁改的都查得到。<span class="pp-cap">产品界面 · 人名和客户名已隐去</span></figcaption>
+        </figure>
+      </div>
+      <div class="rsi-loops">
+        <div class="rsi-loop rv">
+          <small>第一圈 · 干的活越来越准</small>
+          <ol>
+            <li><b>干活</b>AI 员工从句子懂行取知识和规则</li>
+            <li><b>人纠正</b>错了就改，点踩自动生成工单</li>
+            <li><b>记住</b>改过的地方记进句子懂行，按版本发布</li>
+            <li><b>再考</b>句子守护拿新数据出题，考过才发布</li>
+          </ol>
+        </div>
+        <div class="rsi-loop rv rv-d1">
+          <small>第二圈 · 搭 AI 员工越来越快</small>
+          <ol>
+            <li><b>做成</b>FDE 在一家企业做成一个岗位</li>
+            <li><b>留下</b>做法存成技能，留在产品里</li>
+            <li><b>复用</b>同类岗位的下一家直接用</li>
+            <li><b>更快</b>下一个 AI 员工搭得更快</li>
+          </ol>
+        </div>
+      </div>
+  </div>
+</section>
+
 <!-- ════════════ FDE · 我们怎么交付 ════════════ -->
 <section class="sec pad" id="howwework">
   <div class="wrap">
@@ -1900,74 +1960,102 @@ html{overflow-x:clip}
   <div class="gal" id="gallery"></div>
 </section>
 
-<!-- ════════════ 行业 ════════════ -->
+<!-- ════════════ 业务 · 从营销增长到 CRM、ERP ════════════ -->
+<section class="sec pad" id="biz">
+  <div class="wrap">
+    <div class="sec-top rv">
+      <div>
+        <span class="sec-eyebrow">业务</span>
+        <h2>从营销增长到 CRM、ERP，<br/><span class="hl warm"><span>逐步做深客户业务</span></span>。</h2>
+      </div>
+      <p class="sub">从服务客户到管理销售，再到经营管理。围绕相邻环节，持续增加 AI 员工。</p>
+    </div>
+    <div class="biz">
+      <div class="biz-col b1 rv">
+        <small>01 · 一线业务执行</small>
+        <h3>营销增长</h3>
+        <div class="path">获客 → 接待 → 转化 → 复购</div>
+        <dl>
+          <dt>品牌心智</dt><dd>看 AI 怎么说这个品牌，补语料、出内容、量声量</dd>
+          <dt>经销商管理</dt><dd>发政策、收库存、盯异常、核费用、服务经销商</dd>
+          <dt>电商私域复购</dt><dd>推品、周期升单、老带新、复盘</dd>
+          <dt>往相邻环节扩</dt><dd>内容与 GEO、活动复盘、运营分析</dd>
+        </dl>
+      </div>
+      <div class="biz-col b2 rv rv-d1">
+        <small>02 · 销售团队管理</small>
+        <h3>销售管理<em>CRM</em></h3>
+        <div class="path">客户记录 → 商机推进 → 发现问题</div>
+        <dl>
+          <dt>原来的痛点</dt><dd>销售不爱填，主管靠周会问，问题月底才暴露</dd>
+          <dt>客户记录<i>销售省事</i></dt><dd>会议、聊天、邮件自动记成记录，销售不用填</dd>
+          <dt>商机推进<i>主管能管</i></dt><dd>到点提醒下一步，谁卡在哪一步一眼看到</dd>
+          <dt>发现问题<i>老板看得清</i></dt><dd>没进展的商机排最前，线索、回款按天更新</dd>
+        </dl>
+      </div>
+      <div class="biz-col b3 rv rv-d2">
+        <small>03 · 跨部门经营管理</small>
+        <h3>经营管理<em>ERP</em></h3>
+        <div class="path">财务 · 采购 · 库存 · 设备</div>
+        <dl>
+          <dt>先接现有 ERP</dt><dd>做查询和分析；上千张表建成业务本体</dd>
+          <dt>财务</dt><dd>月结清账、财务核对，15 万行真实数据上跑通</dd>
+          <dt>采购</dt><dd>从采购到发票过账，在验证</dd>
+          <dt>库存 · 设备</dt><dd>物料编码、设备管理。有重建需求，再建业务应用</dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════ 20 个案例 ════════════ -->
 <section class="sec pad" id="industries">
   <div class="wrap">
     <div class="sec-top rv">
       <div>
-        <span class="sec-eyebrow">客户 · 1000+ 家</span>
-        <h2><span class="hl"><span>5 个高合规高垂直行业</span></span>，多年扎根。</h2>
+        <span class="sec-eyebrow">结果 · 1000+ 企业客户</span>
+        <h2>1000+ 落地案例里，<br/><span class="hl"><span>先看这 20 个</span></span>。</h2>
       </div>
-      <p class="sub">每一年的客户列表，都比上一年长。</p>
+      <p class="sub">五个领域各 4 个。客户名按约定不公开；有数的来自客户生产环境或项目记录，没写数的是在做的场景。</p>
     </div>
-    <div class="ind-flow rv" aria-label="句子互动 AI 员工平台覆盖 5 个高合规高垂直行业">
-      <div class="ind-hub">
-        <span class="hub-ic"><i class="fa-solid fa-share-nodes" aria-hidden="true"></i></span>
-        <div>
-          <div class="hub-t">句子互动 · AI 员工平台</div>
-          <div class="hub-s">一套平台，按行业内置合规边界与 SOP</div>
-        </div>
-        <span class="hub-pill">部署到 5 大行业</span>
+    <div class="cases">
+      <div class="case-col k1 rv">
+        <div class="case-hd"><b>能源制造业</b><span>财务 / 设备 / 物料 / 合规</span></div>
+        <div class="case"><small>某能源央企</small><b>ERP 财务月结清账</b><p>15 万行真实数据，效率约 7.5 倍</p></div>
+        <div class="case"><small>某钢铁企业</small><b>工厂设备管理</b><p>点检、工单、备件接进同一套，方案阶段</p></div>
+        <div class="case"><small>某能源央企</small><b>物料管理</b><p>同一物料各系统叫法不同，认成同一个，验证中</p></div>
+        <div class="case"><small>某招投标服务公司</small><b>标书合规审核</b><p>26 项结论，12 条发现零误报</p></div>
       </div>
-      <svg class="ind-fanlines" viewBox="0 0 1000 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-        <defs>
-          <linearGradient id="indgrad" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="#6366F1"/>
-            <stop offset="1" stop-color="#4338CA"/>
-          </linearGradient>
-        </defs>
-        <path class="wire" d="M500,0 C500,46 100,32 100,80"/>
-        <path class="flux" d="M500,0 C500,46 100,32 100,80"/>
-        <path class="wire" d="M500,0 C500,46 300,38 300,80"/>
-        <path class="flux" d="M500,0 C500,46 300,38 300,80"/>
-        <path class="wire" d="M500,0 C500,40 500,40 500,80"/>
-        <path class="flux" d="M500,0 C500,40 500,40 500,80"/>
-        <path class="wire" d="M500,0 C500,46 700,38 700,80"/>
-        <path class="flux" d="M500,0 C500,46 700,38 700,80"/>
-        <path class="wire" d="M500,0 C500,46 900,32 900,80"/>
-        <path class="flux" d="M500,0 C500,46 900,32 900,80"/>
-      </svg>
-      <div class="ind-nodes">
-        <div class="ind-node i1">
-          <a class="ind-main" href="industries.html#education" aria-label="在线教育 · 查看客户案例"><span class="ind-go" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13L13 5M6.5 5H13v6.5"/></svg></span><div class="ind-icon"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></div><h5>在线教育</h5><div class="ind-desc">头部公司广泛覆盖</div></a>
-          <a class="ind-wall" href="#trust" data-ind="edu" aria-label="在顶部客户墙查看 在线教育 标杆客户"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="2.5" width="5" height="5" rx="1"/><rect x="10.5" y="2.5" width="5" height="5" rx="1"/><rect x="2.5" y="10.5" width="5" height="5" rx="1"/><rect x="10.5" y="10.5" width="5" height="5" rx="1"/></svg>看客户墙</a>
-        </div>
-        <div class="ind-node i2">
-          <a class="ind-main" href="industries.html#ecommerce" aria-label="消费品电商 · 查看客户案例"><span class="ind-go" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13L13 5M6.5 5H13v6.5"/></svg></span><div class="ind-icon"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i></div><h5>消费品电商</h5><div class="ind-desc">头部品牌私域已上线</div></a>
-          <a class="ind-wall" href="#trust" data-ind="consumer" aria-label="在顶部客户墙查看 消费品电商 标杆客户"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="2.5" width="5" height="5" rx="1"/><rect x="10.5" y="2.5" width="5" height="5" rx="1"/><rect x="2.5" y="10.5" width="5" height="5" rx="1"/><rect x="10.5" y="10.5" width="5" height="5" rx="1"/></svg>看客户墙</a>
-        </div>
-        <div class="ind-node i3">
-          <a class="ind-main" href="industries.html#finance" aria-label="金融 · 查看客户案例"><span class="ind-go" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13L13 5M6.5 5H13v6.5"/></svg></span><div class="ind-icon"><i class="fa-solid fa-building-columns" aria-hidden="true"></i></div><h5>金融</h5><div class="ind-desc">银行 / 证券 / 保险头部机构</div></a>
-          <a class="ind-wall" href="#trust" data-ind="finance" aria-label="在顶部客户墙查看 金融 标杆客户"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="2.5" width="5" height="5" rx="1"/><rect x="10.5" y="2.5" width="5" height="5" rx="1"/><rect x="2.5" y="10.5" width="5" height="5" rx="1"/><rect x="10.5" y="10.5" width="5" height="5" rx="1"/></svg>看客户墙</a>
-        </div>
-        <div class="ind-node i4">
-          <a class="ind-main" href="industries.html#gov" aria-label="政务 · 司法 · 查看客户案例"><span class="ind-go" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13L13 5M6.5 5H13v6.5"/></svg></span><div class="ind-icon"><i class="fa-solid fa-scale-balanced" aria-hidden="true"></i></div><h5>政务 · 司法</h5><div class="ind-desc">AI 社工 / AI 普法调解员稳步推进</div></a>
-          <a class="ind-wall" href="#trust" data-ind="gov" aria-label="在顶部客户墙查看 政务 · 司法 标杆客户"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="2.5" width="5" height="5" rx="1"/><rect x="10.5" y="2.5" width="5" height="5" rx="1"/><rect x="2.5" y="10.5" width="5" height="5" rx="1"/><rect x="10.5" y="10.5" width="5" height="5" rx="1"/></svg>看客户墙</a>
-        </div>
-        <div class="ind-node i5">
-          <a class="ind-main" href="industries.html#internet" aria-label="泛互联网 · 查看客户案例"><span class="ind-go" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13L13 5M6.5 5H13v6.5"/></svg></span><div class="ind-icon"><i class="fa-solid fa-globe" aria-hidden="true"></i></div><h5>泛互联网</h5><div class="ind-desc">平台型公司部署</div></a>
-          <a class="ind-wall" href="#trust" data-ind="internet" aria-label="在顶部客户墙查看 泛互联网 标杆客户"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="2.5" width="5" height="5" rx="1"/><rect x="10.5" y="2.5" width="5" height="5" rx="1"/><rect x="2.5" y="10.5" width="5" height="5" rx="1"/><rect x="10.5" y="10.5" width="5" height="5" rx="1"/></svg>看客户墙</a>
-        </div>
+      <div class="case-col k2 rv rv-d1">
+        <div class="case-hd"><b>消费品零售</b><span>心智 / 渠道 / 私域 / 获客</span></div>
+        <div class="case"><small>某酒类品牌</small><b>品牌心智管理</b><p>每天看 AI 怎么说这个品牌，补语料、量声量</p></div>
+        <div class="case"><small>消费品通用</small><b>经销商管理</b><p>发政策、收库存、盯异常、核费用、服务经销商</p></div>
+        <div class="case"><small>某头部电商客户</small><b>电商私域运营</b><p>AI 承接 86% 的线上咨询，2023 年起运行</p></div>
+        <div class="case"><small>某高端月子中心品牌</small><b>小红书、抖音矩阵账号</b><p>评论私信统一接住，进线到留资 17.6%</p></div>
+      </div>
+      <div class="case-col k3 rv rv-d2">
+        <div class="case-hd"><b>金融</b><span>银行零售与对公</span></div>
+        <div class="case"><small>银行 · 零售</small><b>信用卡全周期</b><p>申请辅导、激活、权益、账单服务</p></div>
+        <div class="case"><small>银行 · 零售</small><b>个贷与普惠进件</b><p>需求采集、材料预检、进度答疑</p></div>
+        <div class="case"><small>银行 · 对公</small><b>对公与交易银行</b><p>开户、代发、结算、跨境业务辅导</p></div>
+        <div class="case"><small>某国有大型银行</small><b>会员与权益商城</b><p>专区点击率 2.6% → 7.3%，下单转化提升 6 倍</p></div>
+      </div>
+      <div class="case-col k4 rv">
+        <div class="case-hd"><b>司法政务</b><span>治理 / 调解 / 警务</span></div>
+        <div class="case"><small>海淀多个街镇</small><b>AI 社工</b><p>投诉率降 45%，社工事务量减 60%</p></div>
+        <div class="case"><small>海淀区某司法所</small><b>数智普法调解员</b><p>居民咨询 4,320+ 次</p></div>
+        <div class="case"><small>海淀青年 AI 助手</small><b>青年政策服务</b><p>一个月 962 位用户，58% 的提问在工作时间外</p></div>
+        <div class="case"><small>社区警务</small><b>AI 民警</b><p>社区警务答疑、反诈提醒</p></div>
+      </div>
+      <div class="case-col k5 rv rv-d1">
+        <div class="case-hd"><b>企业职能</b><span>人力 / 法务 / 后勤</span></div>
+        <div class="case"><small>招聘</small><b>AI 招聘专员</b><p>20 项人工事项缩到 2 项</p></div>
+        <div class="case"><small>法务</small><b>合同初审</b><p>人工 1 天 → 约 2 分钟</p></div>
+        <div class="case"><small>某互联网平台法务部</small><b>批量诉讼文书</b><p>方案阶段：十类文书 AI 成稿，律师确认</p></div>
+        <div class="case"><small>头部企业后勤运营</small><b>AI 后勤管家</b><p>巡检覆盖率提升 100%，人工抽查投入下降 90%</p></div>
       </div>
     </div>
-    <div class="ind-why rv">
-      <h4>为什么在这 5 个行业，AI 出结果更快？</h4>
-      <ul>
-        <li>这些行业合规严、流程深，我们按行业把合规边界和 SOP 都内置好了，开通就能用。</li>
-        <li>多年沉淀的私域话术和业务数据，开通就带，你不用从零积累。</li>
-        <li>每个行业都有头部客户验证过的打法，新客户进来直接复用。</li>
-      </ul>
-    </div>
+    <div class="cases-foot rv"><span>左右滑动看五个领域</span><a href="industries.html" data-track-name="看各行业的解决方案" data-track-source="首页·案例" data-track-area="案例">看各行业的解决方案 →</a></div>
   </div>
 </section>
 
@@ -2287,7 +2375,7 @@ html{overflow-x:clip}
           <img class="brand-logo" src="logo.png" alt="句子互动" width="29" height="29" decoding="async" />
           句子互动 <small>JuziBot</small>
         </div>
-        <p>为企业部署会持续进化的 AI 员工。<br/>1000+ 家中国企业在用 · 覆盖 5 大高合规行业。</p>
+        <p>为企业部署会持续进化的 AI 员工。<br/>1000+ 企业客户 · 从营销增长做到 CRM、ERP。</p>
       </div>
       <div>
         <h6>六个产品基建</h6>
@@ -2315,11 +2403,11 @@ html{overflow-x:clip}
       <div>
         <h6>行业</h6>
         <ul>
-          <li><a href="industries.html#education">在线教育</a></li>
-          <li><a href="industries.html#ecommerce">消费品电商</a></li>
+          <li><a href="industries.html#energy">能源制造业</a></li>
+          <li><a href="industries.html#ecommerce">消费品零售</a></li>
           <li><a href="industries.html#finance">金融</a></li>
-          <li><a href="industries.html#gov">政务 · 司法</a></li>
-          <li><a href="industries.html#internet">泛互联网</a></li>
+          <li><a href="industries.html#gov">司法政务</a></li>
+          <li><a href="industries.html#functions">企业职能</a></li>
         </ul>
       </div>
       <div>
@@ -3239,7 +3327,7 @@ if(!sessionStorage.getItem('intro_shown')){
   }
 })();
 
-/* ── Hero 视图切换：Mio 办公搭子 ⟷ 句子懂行 ⟷ AI 对话 ── */
+/* ── Hero 视图切换：Mio Tag ⟷ Mio Builder ⟷ 句子懂行 ── */
 (function(){
   var seg=document.getElementById('heroSeg');if(!seg)return;
   var inner=seg.parentElement;
@@ -3275,55 +3363,48 @@ if(!sessionStorage.getItem('intro_shown')){
   if(document.fonts&&document.fonts.ready)document.fonts.ready.then(moveThumb);
 })();
 
-/* ── Hero Mio 面板（纯前端示意）：三个任务轮播，每个任务 打字布置 → 逐步打勾 → 交回成果 ── */
+/* ── Hero 干活面板（纯前端示意）：Mio Tag、Mio Builder 共用。每件活 打字派活 → 逐步打勾 → 交回 ── */
 (function(){
-  var panel=document.getElementById('mioPanel');if(!panel)return;
-  var taskEl=document.getElementById('mioTask'),stepsEl=document.getElementById('mioSteps'),
-      fileEl=document.getElementById('mioFile'),statusEl=document.getElementById('mioStatus'),
-      kinds=[].slice.call(document.querySelectorAll('#mioKinds span'));
-  if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;   /* 减少动效：停在第一个任务的完成态 */
-  var SCENES=[
-    {kinds:['写方案'],task:'把上周的渠道数据做成周报，周一早上发我。',
-     steps:['读数据库 · 3 张表，12,436 条线索','写代码重算环比，核对口径','写周报，配 2 张图表','排版成 Word，定好每周一 9:00 发'],
-     tile:'w',ic:'W',fn:'渠道业务周报-第37周.docx',fm:'3 页 · 2 张图表 · 每个数带出处'},
-    {kinds:['理数据'],task:'把这三张门店报表合并清洗，出一张对比表。',
-     steps:['读 3 个 Excel，对齐门店编号','清掉重复行和空值','按门店汇总，算出同比','交回对比表，附清洗说明'],
-     tile:'x',ic:'X',fn:'门店经营对比.xlsx',fm:'3 张表合成 1 张 · 清洗说明在第 2 个工作表'},
-    {kinds:['问数','搭看板','盯指标'],task:'各渠道转化率做成看板盯着，有异动提醒我。',
-     steps:['读订单库和线索库','算各渠道转化率，画分天趋势','搭成看板，时间范围自己选','每天 9:00 对比近 30 天基线'],
-     tile:'d',ic:'<i class="fa-solid fa-table-columns"></i>',fn:'各渠道转化率 · 数据看板',fm:'异动提醒已开 · 明细点得进去'}
-  ];
-  var idx=0;
-  function visible(){return !document.hidden&&panel.offsetParent!==null;}
-  function after(ms,fn){setTimeout(function wait(){if(visible())fn();else setTimeout(wait,600);},ms);}
-  function play(){
-    var sc=SCENES[idx],lis;
-    fileEl.classList.remove('in');
-    statusEl.textContent='收到任务';
-    stepsEl.innerHTML=sc.steps.map(function(t){return '<li><i class="tk"></i><span>'+t+'</span></li>';}).join('');
-    lis=[].slice.call(stepsEl.children);
-    kinds.forEach(function(k){k.classList.toggle('on',sc.kinds.indexOf(k.textContent)>-1);});
-    var i=0;taskEl.innerHTML='“<span class="caret"></span>';
-    (function type(){
-      i++;taskEl.innerHTML='“'+sc.task.slice(0,i)+(i<sc.task.length?'<span class="caret"></span>':'”');
-      if(i<sc.task.length)after(38,type);else after(420,function(){step(0);});
-    })();
-    function step(n){
-      if(n>=lis.length){
-        fileEl.querySelector('.tile').className='tile '+sc.tile;fileEl.querySelector('.tile').innerHTML=sc.ic;
-        fileEl.querySelector('.fn').textContent=sc.fn;fileEl.querySelector('.fm').textContent=sc.fm;
-        fileEl.classList.add('in');statusEl.textContent='已交回 · 等你验收';
-        idx=(idx+1)%SCENES.length;after(3600,play);return;
+  function boot(pre,SCENES,T){
+    var panel=document.getElementById(pre+'Panel');if(!panel)return;
+    function $(k){return document.getElementById(pre+k);}
+    var taskEl=$('Task'),lblEl=$('Lbl'),stepsEl=$('Steps'),fileEl=$('File'),statusEl=$('Status'),
+        kinds=[].slice.call(document.querySelectorAll('#'+pre+'Kinds span'));
+    if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;   /* 减少动效：停在第一件活的完成态 */
+    var idx=1;
+    function visible(){return !document.hidden&&panel.offsetParent!==null;}
+    function after(ms,fn){setTimeout(function wait(){if(visible())fn();else setTimeout(wait,600);},ms);}
+    function play(){
+      var sc=SCENES[idx],lis;
+      fileEl.classList.remove('in');
+      statusEl.textContent=T.got;lblEl.textContent=sc.lbl;
+      stepsEl.innerHTML=sc.steps.map(function(t){return '<li><i class="tk"></i><span>'+t+'</span></li>';}).join('');
+      lis=[].slice.call(stepsEl.children);
+      kinds.forEach(function(k){k.classList.toggle('on',sc.kinds.indexOf(k.textContent)>-1);});
+      var i=0;taskEl.innerHTML='“<span class="caret"></span>';
+      (function type(){
+        i++;taskEl.innerHTML='“'+sc.task.slice(0,i)+(i<sc.task.length?'<span class="caret"></span>':'”');
+        if(i<sc.task.length)after(38,type);else after(420,function(){step(0);});
+      })();
+      function step(n){
+        if(n>=lis.length){
+          fileEl.querySelector('.tile').innerHTML=sc.ic;
+          fileEl.querySelector('.fn').textContent=sc.fn;fileEl.querySelector('.fm').textContent=sc.fm;
+          fileEl.classList.add('in');statusEl.textContent=T.done;
+          idx=(idx+1)%SCENES.length;after(3600,play);return;
+        }
+        lis[n].className='run';statusEl.textContent=T.run+' · 第 '+(n+1)+' 步 / 共 '+lis.length+' 步';
+        after(880,function(){lis[n].className='done';step(n+1);});
       }
-      lis[n].className='run';statusEl.textContent='在干活 · 第 '+(n+1)+' 步 / 共 '+lis.length+' 步';
-      after(880,function(){lis[n].className='done';step(n+1);});
     }
+    /* 首屏先停在完成态给人看清楚，再开始轮播 */
+    after(3200,play);
   }
-  /* 首屏先停在完成态给人看清楚，再开始轮播 */
-  idx=1;after(3200,play);
+  boot('tag',[{"kinds": ["会后纪要", "存回智脑"], "lbl": "客户项目群 · 客户交流会刚结束", "task": "@Mio Tag 会开完了，整理一下。", "steps": ["读录音转写，写沟通备忘录", "线索表里加一行，阶段记成「线索」", "遗留问题列成 7 条待办", "待办一条条做出来，销售确认再外发"], "ic": "<i class=\"fa-solid fa-file-lines\"></i>", "fn": "沟通备忘录 + 7 条待办", "fm": "3 分 25 秒写完 · 已存回句子懂行"}, {"kinds": ["群里接活"], "lbl": "项目内部群", "task": "@Mio Tag 下周约个讨论会，我、销售负责人、老板，过一遍拜访材料。", "steps": ["查三个人的日历空档", "订好会议室", "发出日程邀请", "回到话题里说一声"], "ic": "<i class=\"fa-solid fa-calendar-check\"></i>", "fn": "周三 13:30 · 三个人都有空", "fm": "日程邀请已发 · 一件事一个任务号"}, {"kinds": ["到点催办"], "lbl": "项目咨询群", "task": "@Mio Tag 这三件事帮我盯着，周五前要结果。", "steps": ["先翻聊天记录，已经办了的不催", "到点在群里 @ 负责人", "对方回了就停", "进度记到看板上"], "ic": "<i class=\"fa-solid fa-list-check\"></i>", "fn": "3 件里 2 件已办完", "fm": "剩 1 件周五前再提醒 · 周末不催"}, {"kinds": ["文档里改稿", "存回智脑"], "lbl": "文档评论里", "task": "@Mio Tag 把这一段做成一页演示页，不要太复杂。", "steps": ["读圈出来的这一段", "从句子懂行取公司的说法和案例", "做出演示页", "评论里回，正文里改"], "ic": "<i class=\"fa-solid fa-file-powerpoint\"></i>", "fn": "演示页已放进文档", "fm": "说法和案例取自句子懂行"}, {"kinds": ["自我进化", "存回智脑"], "lbl": "每天夜里 · 没人派活的时候", "task": "今天哪些活被打回、被纠正了？自己复盘一遍。", "steps": ["回看白天的 14 件工作", "总结出 5 条经验", "写进记忆：人、口径、做法", "新写 1 个技能"], "ic": "<i class=\"fa-solid fa-arrows-rotate\"></i>", "fn": "第二天所有人用到的都是新的", "fm": "用时 7 分 8 秒 · 经验存进句子懂行"}],{got:'收到 · 在群里接活',run:'在办',done:'已办完 · 交回群里'});
+  boot('bd',[{"kinds": ["数据库", "登录权限", "发布检查", "版本回滚"], "lbl": "一句话说需求", "task": "做一个售后工单台：客服内部用，客户用手机验证码提单。", "steps": ["先问清四件事，几秒出首屏", "建表、写页面、接登录和审批", "自测报告每条通过", "过发布检查，管理员点头，上线"], "ic": "<i class=\"fa-solid fa-window-maximize\"></i>", "fn": "售后工单台 · 已上线", "fm": "独立数据库 · 改坏了能退回任意一版"}, {"kinds": ["密钥", "监控日志", "发布检查"], "lbl": "一句话说需求", "task": "搭一个 AI 对账员：每天把银行流水和应收对一遍。", "steps": ["写岗位说明，从句子懂行取对账规则", "通过句子 CLI 读财务系统", "句子守护拿历史数据出题考试", "考过了，发布上岗"], "ic": "<i class=\"fa-solid fa-user-check\"></i>", "fn": "AI 对账员 · 已上岗", "fm": "每一步怎么判的都能点开"}, {"kinds": ["数据库", "登录权限", "监控日志"], "lbl": "一句话说需求", "task": "门店巡检还没有系统，补一个，店长在手机上打卡。", "steps": ["问清谁用、数据从哪来、谁点头", "出首屏，店长手机上点得动", "建表，接企业账号登录", "上线，数据进句子懂行"], "ic": "<i class=\"fa-solid fa-mobile-screen\"></i>", "fn": "门店巡检打卡 · 已上线", "fm": "巡检数据 Mio 直接能问"}],{got:'收到需求',run:'在搭',done:'已上线 · 在这里运行'});
 })();
 
-/* ── Hero 懂行面板（纯前端示意）：文档、业务规则两条线轮播，每条线 归档打勾 → 冲突选一条 → 被取用 ── */
+/* ── Hero 懂行面板（纯前端示意）：冲突、规则建议、知识缺口三条线轮播，每条线 进来 → 懂行自己找出来、人选一条 → 被取用 ── */
 (function(){
   var panel=document.getElementById('dxPanel');if(!panel)return;
   function $(id){return document.getElementById(id);}
@@ -3334,14 +3415,18 @@ if(!sessionStorage.getItem('intro_shown')){
       doors=[].slice.call(document.querySelectorAll('#dxDoors span'));
   if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;   /* 减少动效：停在第一条线的完成态 */
   var SCENES=[
-    {tile:'',ic:'W',fn:'售后保修政策 2026.docx',note:'上传时交代：「旧版作废，以这份为准」',
+    {tile:'',ic:'W',fn:'售后保修政策 2026.docx',note:'上传时交代：「旧版作废，以这份为准」',inHd:'资料进来，懂行自己归档',
      steps:['读内容','认表头','定文件夹','拆段落','上架'],count:'6 个段落 · 5 条问答 · v2',
-     topic:'内容冲突 · 耗材是否保修',a:'保修期内，耗材可免费更换一次',b:'滤芯等耗材不计入保修范围',pick:'a',
-     who:'AI 客服',q:'滤芯坏了能免费换吗？',ans:'保修期内可以免费换一次。',src:'出处 · 售后保修政策 2026.docx · v2',door:'AI 员工'},
-    {tile:'d',ic:'<i class="fa-solid fa-database"></i>',fn:'采购到付款 · 表结构和流程说明',note:'FDE 和业务专家先建这一条链路',
+     topic:'内容冲突 · 两份资料说法不一致',a:'保修期内，耗材可免费更换一次',b:'滤芯等耗材不计入保修范围',pick:'a',done:'已选定 · 另一条不再被检索到',
+     who:'AI 客服',q:'滤芯坏了能免费换吗？',ans:'保修期内可以免费换一次。',src:'出处 · 售后保修政策 2026.docx · v2',door:'发现冲突'},
+    {tile:'d',ic:'<i class="fa-solid fa-database"></i>',fn:'采购到付款 · 表结构和流程说明',note:'业务系统的表按接口同步进来',inHd:'表和流程说明进来，懂行读出规则',
      steps:['读表','连关系','读规则','生成初稿'],count:'7 个对象 · 规则库 v2',
-     topic:'内容冲突 · 计划交货时间',a:'物料主数据写 14 天',b:'采购信息记录写 10 天',pick:'b',
-     who:'Mio',q:'这个物料的再订货点怎么算？',ans:'安全库存 + 日均消耗 × 交货天数，交货按 10 天。',src:'出处 · 规则 R-03 · 计划流程说明 · v2',door:'Mio 对话'}
+     topic:'懂行规则建议 · 再订货点怎么算',a:'采纳：安全库存 + 日均消耗 × 交货天数',b:'先不采纳，仍由计划员手算',pick:'a',done:'已采纳 · 写进规则库，留版本',
+     who:'Mio',q:'这个物料的再订货点是多少？',ans:'按规则算是 1,240 件，交货按 10 天。',src:'出处 · 规则 R-03 · 计划流程说明 · v2',door:'定义规则'},
+    {tile:'d',ic:'<i class="fa-solid fa-circle-question"></i>',fn:'「旧机器以旧换新能折多少」',note:'AI 客服答不上，问题回到懂行',inHd:'答不上的问题，懂行自己记下来',
+     steps:['记下问题','数被问次数','查库里有没有','列成待办'],count:'被问 23 次 · 库里没有',
+     topic:'知识缺口 · 选一种处理',a:'补一份资料：以旧换新政策.docx',b:'设成不回答，转人工',pick:'a',done:'已补上 · 下次能答',
+     who:'AI 客服',q:'旧机器能折多少钱？',ans:'按机型折 200 到 800 元，到店核验后抵扣。',src:'出处 · 以旧换新政策.docx · v1',door:'发现知识缺口'}
   ];
   var idx=1;
   function visible(){return !document.hidden&&panel.offsetParent!==null;}
@@ -3351,26 +3436,26 @@ if(!sessionStorage.getItem('intro_shown')){
     var sc=SCENES[idx],lis;
     audit.classList.remove('on');use.classList.remove('on','ans');count.classList.remove('show');auditSt.className='';
     doors.forEach(function(d){d.classList.remove('on');});
-    tile.className='tile'+(sc.tile?' '+sc.tile:'');tile.innerHTML=sc.ic;fn.textContent=sc.fn;note.textContent=sc.note;
+    tile.className='tile'+(sc.tile?' '+sc.tile:'');tile.innerHTML=sc.ic;fn.textContent=sc.fn;note.textContent=sc.note;document.getElementById('dxInHd').textContent=sc.inHd;
     stepsEl.innerHTML=sc.steps.map(function(t){return '<li><i class="tk"></i><span>'+t+'</span></li>';}).join('');
     lis=[].slice.call(stepsEl.children);live(inCard);
     after(500,function(){step(0);});
     function step(n){
       if(n>=lis.length){
-        count.textContent=sc.count;count.classList.add('show');statusEl.textContent='已上架 · 归档记录查得到';
+        count.textContent=sc.count;count.classList.add('show');statusEl.textContent='已记录 · 接着自己找问题';
         after(700,review);return;
       }
-      lis[n].className='run';statusEl.textContent='归档中 · 第 '+(n+1)+' 步 / 共 '+lis.length+' 步';
+      lis[n].className='run';statusEl.textContent='处理中 · 第 '+(n+1)+' 步 / 共 '+lis.length+' 步';
       after(640,function(){lis[n].className='done';step(n+1);});
     }
     function review(){
       topic.textContent=sc.topic;optA.className='dx-opt';optB.className='dx-opt';
       optA.querySelector('span').textContent=sc.a;optB.querySelector('span').textContent=sc.b;
       auditSt.textContent='待处理';auditSt.className='show todo';
-      audit.classList.add('on');live(audit);statusEl.textContent='1 条待办 · 等人选一条为准';
+      audit.classList.add('on');live(audit);statusEl.textContent='1 条待办 · 等人选一条';doors.forEach(function(d){d.classList.toggle('on',d.textContent===sc.door);});
       after(1700,function(){
         (sc.pick==='a'?optA:optB).className='dx-opt pick';(sc.pick==='a'?optB:optA).className='dx-opt drop';
-        auditSt.textContent='已处理';auditSt.className='show';statusEl.textContent='已选定 · 另一条不再被检索到';
+        auditSt.textContent='已处理';auditSt.className='show';statusEl.textContent=sc.done;
         after(1000,fetchIt);
       });
     }
@@ -3602,7 +3687,8 @@ if(!sessionStorage.getItem('intro_shown')){
     {id:'products', label:'产品基建'},
     {id:'howwework',label:'交付'},
     {id:'workforce',label:'AI 员工'},
-    {id:'industries',label:'行业'},
+    {id:'biz',label:'业务'},
+    {id:'industries',label:'案例'},
     {id:'factory',  label:'流水线'},
     {id:'enterprise',label:'企业级'},
     {id:'moat',     label:'harness'},

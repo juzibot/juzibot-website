@@ -64,7 +64,7 @@
     '    <div class="footer-grid">' +
     '      <div class="brand-block">' +
     '        <div class="brand"><img class="brand-logo" src="' + REL + 'logo.png" alt="句子互动" width="29" height="29" decoding="async" /> 句子互动 <small>JuziBot</small></div>' +
-    '        <p>为企业部署会持续进化的 AI 员工。<br/>1000+ 家中国企业在用 · 覆盖 5 大高合规行业。</p>' +
+    '        <p>为企业部署会持续进化的 AI 员工。<br/>1000+ 企业客户 · 从营销增长做到 CRM、ERP。</p>' +
     '      </div>' +
     '      <div><h6>六个产品基建</h6><ul>' +
     '        <li><a href="' + REL + 'products/mio.html">Mio</a></li>' +
@@ -84,11 +84,11 @@
     '        <li><a href="' + REL + 'workforce/geo.html">GEO 优化师</a></li>' +
     '      </ul></div>' +
     '      <div><h6>行业</h6><ul>' +
-    '        <li><a href="' + REL + 'industries.html#education">在线教育</a></li>' +
-    '        <li><a href="' + REL + 'industries.html#ecommerce">消费品电商</a></li>' +
+    '        <li><a href="' + REL + 'industries.html#energy">能源制造业</a></li>' +
+    '        <li><a href="' + REL + 'industries.html#ecommerce">消费品零售</a></li>' +
     '        <li><a href="' + REL + 'industries.html#finance">金融</a></li>' +
-    '        <li><a href="' + REL + 'industries.html#gov">政务 · 司法</a></li>' +
-    '        <li><a href="' + REL + 'industries.html#internet">泛互联网</a></li>' +
+    '        <li><a href="' + REL + 'industries.html#gov">司法政务</a></li>' +
+    '        <li><a href="' + REL + 'industries.html#functions">企业职能</a></li>' +
     '      </ul></div>' +
     '      <div><h6>公司</h6><ul>' +
     '        <li><a href="' + REL + 'fde.html">FDE 交付结果</a></li>' +
