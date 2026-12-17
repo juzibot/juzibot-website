@@ -34,7 +34,7 @@
     '      <div class="dropdown wide">' +
     '        <a href="' + REL + 'workforce/sales.html"><div class="d-title">AI 销售</div><div class="d-desc">直播搬家、私域承接、漏斗跟进，首单成交全程接管</div></a>' +
     '        <a href="' + REL + 'workforce/marketing.html"><div class="d-title">AI 导购</div><div class="d-desc">头部零售品牌的私域导购运营，长尾客户也覆盖</div></a>' +
-    '        <a href="' + REL + 'workforce/service.html"><div class="d-title">AI 客服</div><div class="d-desc">从售前到售后都接得住 · 5 年 BadCase 积累</div></a>' +
+    '        <a href="' + REL + 'workforce/service.html"><div class="d-title">AI 客服</div><div class="d-desc">从售前到售后都接得住，处理不了的转人工</div></a>' +
     '        <a href="' + REL + 'workforce/government.html"><div class="d-title">AI 社工 / 调解员</div><div class="d-desc">政务高合规要求 + 全程可追溯 · 已稳步落地</div></a>' +
     '        <a href="' + REL + 'workforce/finance.html"><div class="d-title">AI 理财顾问</div><div class="d-desc">银行 / 证券 / 保险头部机构落地 · 多年风控话术</div></a>' +
     '        <a href="' + REL + 'workforce/hr.html"><div class="d-title">AI HR</div><div class="d-desc">简历初筛 + AI 语音面试，HR 只看 Top 20%</div></a>' +
@@ -124,7 +124,7 @@
     wire();
     // DataFinder 埋点层：先于 askbar 加载，保证对话问题和 CTA 都能被记录。
     if (!window.JZAnalytics && !document.querySelector('script[data-jz-analytics]')) {
-      var a = document.createElement('script'); a.src = REL + 'assets/analytics.js?v=20261216'; a.defer = true; a.setAttribute('data-jz-analytics', '1'); document.body.appendChild(a);
+      var a = document.createElement('script'); a.src = REL + 'assets/analytics.js?v=20261217'; a.defer = true; a.setAttribute('data-jz-analytics', '1'); document.body.appendChild(a);
     }
     // 联系二维码：卫瓴智能码
     if (!window.JZContactQr && !document.querySelector('script[data-jz-qr]')) {
@@ -132,7 +132,7 @@
     }
     // 全站对话层：加载 askbar.js（AI-native 大改核心）
     if (!window.__jzab && !document.querySelector('script[data-jzab]')) {
-      var s = document.createElement('script'); s.src = REL + 'assets/askbar.js?v=20261216b'; s.defer = true; s.setAttribute('data-jzab', '1'); document.body.appendChild(s);
+      var s = document.createElement('script'); s.src = REL + 'assets/askbar.js?v=20261217'; s.defer = true; s.setAttribute('data-jzab', '1'); document.body.appendChild(s);
     }
   }
 

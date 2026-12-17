@@ -78,15 +78,15 @@
   };
 
   var HOME_SCREENS = [
-    { id: 'why-now', index: 1, name: '为什么是现在' },
-    { id: 'paradigm', index: 2, name: '范式转变' },
+    { id: 'why-now', index: 1, name: '企业用 AI 卡在哪' },
+    { id: 'paradigm', index: 2, name: '不一样在哪' },
     { id: 'products', index: 3, name: '六个产品基建' },
     { id: 'howwework', index: 4, name: '我们怎么工作' },
     { id: 'workforce', index: 5, name: 'AI 员工' },
-    { id: 'industries', index: 6, name: '客户与行业' },
-    { id: 'factory', index: 7, name: '交付工厂' },
+    { id: 'industries', index: 6, name: '案例' },
+    { id: 'factory', index: 7, name: 'AI 员工怎么上岗' },
     { id: 'enterprise', index: 8, name: '企业级能力' },
-    { id: 'moat', index: 9, name: '护城河' },
+    { id: 'moat', index: 9, name: '自研智能体引擎' },
     { id: 'cta', index: 10, name: '联系我们' }
   ];
 

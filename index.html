@@ -506,7 +506,7 @@
   .why-card:nth-child(3) .num{color:var(--green)}
   .why-card h3{font-size:clamp(20px,1.7vw,24px);font-weight:820;letter-spacing:-.02em;line-height:1.3;margin-bottom:14px}
   .why-card p{font-size:14.5px;line-height:1.75;color:var(--ink-2)}
-  /* 突出第 03 张「关键一环」卡片 —— 这正是句子互动要补的那一环 */
+  /* 突出第 03 张卡片 */
   .why-card--key{background:linear-gradient(165deg,var(--green-lt) 0%,#fff 60%);border-color:rgba(45,212,191,.34);
     box-shadow:0 0 0 1.5px rgba(45,212,191,.42),0 24px 54px -22px rgba(45,212,191,.55),0 1px 2px rgba(14,20,48,.04)}
   .why-card--key:hover{border-color:transparent;
@@ -1193,7 +1193,7 @@
     .pl-fde .fde-txt em{background:none;-webkit-text-fill-color:#fff;color:#fff}
   }
 
-  /* ============ harness 工程 ============ */
+  /* ============ 自研智能体引擎 ============ */
   .moat{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,1.4vw,20px)}
   .mcard{position:relative}
   .mcard.m1,.mcard.m6{--mc:var(--blue)}.mcard.m2{--mc:var(--orange)}.mcard.m3{--mc:var(--green)}
@@ -1500,7 +1500,7 @@ document.addEventListener('DOMContentLoaded',function(){
       <div class="dropdown wide">
         <a href="workforce/sales.html"><div class="d-title">AI 销售</div><div class="d-desc">直播搬家、私域承接、漏斗跟进，首单成交全程接管</div></a>
         <a href="workforce/marketing.html"><div class="d-title">AI 导购</div><div class="d-desc">头部零售品牌的私域导购运营，长尾客户也覆盖</div></a>
-        <a href="workforce/service.html"><div class="d-title">AI 客服</div><div class="d-desc">从售前到售后都接得住 · 5 年 BadCase 积累</div></a>
+        <a href="workforce/service.html"><div class="d-title">AI 客服</div><div class="d-desc">从售前到售后都接得住，处理不了的转人工</div></a>
         <a href="workforce/government.html"><div class="d-title">AI 社工 / 调解员</div><div class="d-desc">政务高合规要求 + 全程可追溯 · 已稳步落地</div></a>
         <a href="workforce/finance.html"><div class="d-title">AI 理财顾问</div><div class="d-desc">银行 / 证券 / 保险头部机构落地 · 多年风控话术</div></a>
         <a href="workforce/hr.html"><div class="d-title">AI HR</div><div class="d-desc">简历初筛 + AI 语音面试，HR 只看 Top 20%</div></a>
@@ -1716,33 +1716,33 @@ document.addEventListener('DOMContentLoaded',function(){
   <div class="wrap">
     <div class="sec-top rv">
       <div>
-        <span class="sec-eyebrow">落地难题</span>
-        <h2>技术已经成熟，企业也准备就绪，<br/>中间却缺了<span class="hl"><span>关键一环</span></span>。</h2>
+        <span class="sec-eyebrow">企业用 AI 卡在哪</span>
+        <h2>每人配了一个 AI，个人变快了，<br/><span class="hl"><span>公司没有变快</span></span>。</h2>
       </div>
     </div>
     <div class="why-grid">
       <div class="why-card rv">
         <div class="num">01</div>
-        <h3>技术不再是瓶颈</h3>
-        <p>模型能调用工具、查系统、按流程把任务做完。能力到位了，瓶颈不在模型。</p>
+        <h3>人和人之间没接上</h3>
+        <p>每个人各用各的 AI。问过的问题、纠正过的做法留在各自的对话框里，换一个人要从头再教一遍。</p>
       </div>
       <div class="why-card rv rv-d1">
         <div class="num">02</div>
-        <h3>企业不缺需求</h3>
-        <p>客户要的不是试用，是 AI 上岗后能算账的结果：多成交的订单、少流失的客户。预算和决心都在。</p>
+        <h3>AI 和业务之间没接上</h3>
+        <p>AI 进不了现有的业务系统，也不知道这家企业的规则。它能出主意、写初稿，活还是人在干。</p>
       </div>
       <div class="why-card why-card--key rv rv-d2">
-        <div class="num">03<span class="why-tag">关键一环</span></div>
-        <h3>缺的是中间这一环</h3>
-        <p>模型厂商不懂行业 SOP 和私域数据，企业又没有把模型接进 IM、对接老系统、过合规的工程力。结果停在 demo。</p>
+        <div class="num">03<span class="why-tag">最容易漏</span></div>
+        <h3>今天和明天之间没接上</h3>
+        <p>今天纠正过的错，明天换个场景还会再犯。经验没有存下来，AI 用了一年，和第一天一样。</p>
       </div>
     </div>
-    <!-- 句子互动 = 关键一环：随滚动落位，补上技术与企业之间的缺口，结果才跑得通 -->
-    <div class="why-bridge rv" aria-label="技术与企业之间，由句子互动补上中间这一环，结果才跑得通">
+    <!-- 句子互动补上中间一段：个人用上 AI → 全公司共用、接进业务 → 组织学会 -->
+    <div class="why-bridge rv" aria-label="从个人用上 AI，到组织学会，中间由句子互动接上">
       <div class="wb-stage">
         <div class="wb-bank l">
           <span class="wb-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="6.5" width="7" height="7" rx="1.4"/><path d="M10 2.6v2.2M10 15.2v2.2M2.6 10h2.2M15.2 10h2.2M4.6 4.6l1.6 1.6M13.8 13.8l1.6 1.6M15.4 4.6l-1.6 1.6M6.2 13.8l-1.6 1.6"/></svg></span>
-          <b>技术成熟</b><i>模型能力到位</i>
+          <b>个人用上了 AI</b><i>每人一个对话框</i>
         </div>
         <div class="wb-span">
           <span class="wb-base"></span>
@@ -1750,11 +1750,11 @@ document.addEventListener('DOMContentLoaded',function(){
           <span class="wb-seg r"></span>
           <span class="wb-fill"></span>
           <span class="wb-spark"></span>
-          <span class="wb-piece"><b>句子互动</b><i>关键一环</i></span>
+          <span class="wb-piece"><b>句子互动</b><i>全公司共用 · 接进业务</i></span>
         </div>
         <div class="wb-bank r">
           <span class="wb-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17h14"/><path d="M5.5 17V5l5-2.4V17"/><path d="M10.5 17V8l5 2.1V17"/><path d="M7.7 7v0M7.7 9.7v0M7.7 12.4v0"/></svg></span>
-          <b>企业就绪</b><i>预算与决心都在</i>
+          <b>组织学会了</b><i>越干越懂这家企业</i>
         </div>
       </div>
     </div>
@@ -1766,23 +1766,23 @@ document.addEventListener('DOMContentLoaded',function(){
   <div class="wrap">
     <div class="sec-top rv">
       <div>
-        <span class="sec-eyebrow">你买到的是什么</span>
-        <h2>客户买的不是工具，<span class="hl warm"><span>是干完的活</span></span>。</h2>
+        <span class="sec-eyebrow">不一样在哪</span>
+        <h2>和传统软件、实施的做法，<br/><span class="hl warm"><span>五件事上都不一样</span></span>。</h2>
       </div>
-      <p class="sub">买工具，员工用不用、用得好不好，企业自己承担。句子互动直接帮企业把结果交付出来。</p>
+      <p class="sub">从哪进、AI 怎么来、交付什么、怎么变好、自己用不用，各比一遍。</p>
     </div>
     <div class="ft rv">
       <div class="ft-bar">
         <span class="ft-grid"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="2" width="12" height="12" rx="2.5"/><path d="M2 6.2h12M6.2 6.2V14"/></svg></span>
-        <span class="ft-name">买软件 vs 买句子互动</span>
+        <span class="ft-name">传统软件和实施 vs 句子互动</span>
         <span class="ft-tab"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="3" width="12" height="10" rx="2"/><path d="M2 6.6h12M6.5 6.6V13"/></svg>对照表</span>
         <div class="ft-bar-r">
-          <span class="ft-count">共 4 条记录</span>
+          <span class="ft-count">共 5 条记录</span>
           <span class="ft-seg-cap">强调</span>
           <div class="ft-seg" id="ftSeg" data-pos="1" role="tablist" aria-label="切换强调的一栏">
             <span class="ft-seg-thumb" aria-hidden="true"></span>
-            <button type="button" class="ft-seg-btn" role="tab" data-emph="old" aria-selected="false">买软件</button>
-            <button type="button" class="ft-seg-btn" role="tab" data-emph="new" aria-selected="true">买句子互动</button>
+            <button type="button" class="ft-seg-btn" role="tab" data-emph="old" aria-selected="false">传统做法</button>
+            <button type="button" class="ft-seg-btn" role="tab" data-emph="new" aria-selected="true">句子互动</button>
           </div>
         </div>
       </div>
@@ -1792,34 +1792,39 @@ document.addEventListener('DOMContentLoaded',function(){
           <span class="ft-col"><svg class="ft-fi" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 5h10M4 9h10M4 13h6"/></svg><span class="ft-h">对照维度</span></span>
         </div>
         <div class="ft-cell">
-          <span class="ft-col"><svg class="ft-fi" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9" r="6.4"/><path d="M6.4 8l2.6 2.4L11.6 8"/></svg><span class="ctag ft-old-tag">买软件</span></span>
-          <span class="ft-sub">买回来的是工具</span>
+          <span class="ft-col"><svg class="ft-fi" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9" r="6.4"/><path d="M6.4 8l2.6 2.4L11.6 8"/></svg><span class="ctag ft-old-tag">传统软件和实施</span></span>
+          <span class="ft-sub">交付一套软件工具</span>
         </div>
         <div class="ft-cell ft-new">
-          <span class="ft-col"><svg class="ft-fi" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9" r="6.4"/><path d="M6.4 8l2.6 2.4L11.6 8"/></svg><span class="ctag ft-new-tag">买句子互动</span></span>
-          <span class="ft-sub">买回来的是<span class="acc">干完的活</span></span>
+          <span class="ft-col"><svg class="ft-fi" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9" r="6.4"/><path d="M6.4 8l2.6 2.4L11.6 8"/></svg><span class="ctag ft-new-tag">句子互动</span></span>
+          <span class="ft-sub">交付<span class="acc">能上岗的 AI 员工</span></span>
         </div>
       </div>
 
       <div class="ft-row">
-        <div class="ft-cell ft-c0">你买到的</div>
-        <div class="ft-cell"><span class="chip chip-no"><span class="st">✕</span>买席位</span>员工用不用、用得好不好，公司自己背</div>
-        <div class="ft-cell ft-new"><span class="chip chip-yes"><span class="st">✓</span>按结果交付</span>AI 带来的转化是人工对照组的 <b><span class="cnum" data-to="3">0</span> 倍</b>，直接帮你把业绩做出来</div>
+        <div class="ft-cell ft-c0">从哪进</div>
+        <div class="ft-cell"><span class="chip chip-no"><span class="st">·</span>从部门进</span>对接业务部门和部门主管</div>
+        <div class="ft-cell ft-new"><span class="chip chip-yes"><span class="st">✓</span>从老板进</span>先和老板定：哪些岗位交给 AI，谁来考它，出了错谁改</div>
       </div>
       <div class="ft-row">
-        <div class="ft-cell ft-c0">多久见效</div>
-        <div class="ft-cell"><span class="chip chip-no"><span class="st">✕</span>还要培训</span>员工三个月学会、半年才上手</div>
-        <div class="ft-cell ft-new"><span class="chip chip-yes"><span class="st">✓</span>开通即上岗</span>AI 接所有消息，人只处理需要的那一档</div>
+        <div class="ft-cell ft-c0">AI 怎么来</div>
+        <div class="ft-cell"><span class="chip chip-no"><span class="st">·</span>加一层 AI</span>在原有系统和人力服务上加 AI</div>
+        <div class="ft-cell ft-new"><span class="chip chip-yes"><span class="st">✓</span>按 AI 重做</span>大模型出来后整家公司按 AI 重做，每一代都换到当时最前沿的做法</div>
       </div>
       <div class="ft-row">
-        <div class="ft-cell ft-c0">结果谁兜</div>
-        <div class="ft-cell"><span class="chip chip-no"><span class="st">✕</span>厂商不担责</span>软件出问题，业绩算你头上</div>
-        <div class="ft-cell ft-new"><span class="chip chip-yes"><span class="st">✓</span>对齐业务指标</span>服务用户数、有效线索、业务产出，按你的场景落到看得见的结果</div>
+        <div class="ft-cell ft-c0">交付的是</div>
+        <div class="ft-cell"><span class="chip chip-no"><span class="st">·</span>软件工具</span>员工用不用、用得好不好，企业自己负责</div>
+        <div class="ft-cell ft-new"><span class="chip chip-yes"><span class="st">✓</span>AI 员工</span>能自己上岗，接进 ERP、CRM 和企业的工作群</div>
       </div>
       <div class="ft-row">
-        <div class="ft-cell ft-c0">持续产出</div>
-        <div class="ft-cell"><span class="chip chip-no"><span class="st">✕</span>靠人盯</span>钱花了，业绩不一定来</div>
-        <div class="ft-cell ft-new"><span class="chip chip-yes"><span class="st">✓</span>24×7 在岗</span>不会离职跳槽，话术也不会忘</div>
+        <div class="ft-cell ft-c0">怎么变好</div>
+        <div class="ft-cell"><span class="chip chip-no"><span class="st">·</span>靠人维护</span>规则、知识、报表由人来配、人来维护</div>
+        <div class="ft-cell ft-new"><span class="chip chip-yes"><span class="st">✓</span>自己变好</span>错例每晚回流，句子守护复测一遍，越改越准</div>
+      </div>
+      <div class="ft-row">
+        <div class="ft-cell ft-c0">自己用不用</div>
+        <div class="ft-cell"><span class="chip chip-no"><span class="st">·</span>做给别人用</span>产品做出来，交给客户去用</div>
+        <div class="ft-cell ft-new"><span class="chip chip-yes"><span class="st">✓</span>自己先用</span>句子互动自己先这样干活：几个 Mio Tag 加一群业务 Agent</div>
       </div>
     </div>
   </div>
@@ -1915,51 +1920,51 @@ document.addEventListener('DOMContentLoaded',function(){
   <div class="wrap">
     <div class="sec-head rv">
       <span class="sec-eyebrow">FDE · 我们怎么交付</span>
-      <h2>一个团队，懂生意也懂 AI，<span class="hl"><span>对结果负责</span></span>。</h2>
-      <p class="sub">大模型本身不会直接变成业务生产力，中间缺的是把模型嵌入业务流程的角色。句子互动派出 FDE（Forward Deployed Engineer，前线部署工程师）团队补上这一层：以六个产品基建为支撑，把 AI 嵌入客户的真实业务，对最终的业务结果负责。</p>
+      <h2>FDE 带着产品进现场，<span class="hl"><span>对业务指标负责</span></span>。</h2>
+      <p class="sub">FDE 是前线部署工程师（Forward Deployed Engineer），团队 2023 年组建。从启动会到上线运营是同一个人。产品有问题，同一家公司的研发来改。指标不动，活就没干完。</p>
     </div>
     <div class="fde-flow" id="fdeFlow">
-      <div class="fde-stepper" id="fdeStepper" role="group" aria-label="FDE 四步交付 · 步骤导航">
+      <div class="fde-stepper" id="fdeStepper" role="group" aria-label="FDE 交付四步 · 步骤导航">
         <span class="fst-track" aria-hidden="true"><i class="fst-fill" id="fstFill"></i></span>
-        <button class="fst-node is-active" type="button" data-step="0" aria-current="step" aria-label="第 1 步 · 先理解业务，再落地系统">
-          <span class="fst-dot">01</span><span class="fst-lbl">理解业务</span>
+        <button class="fst-node is-active" type="button" data-step="0" aria-current="step" aria-label="第 1 步 · 诊断：先摸清业务">
+          <span class="fst-dot">01</span><span class="fst-lbl">诊断</span>
         </button>
-        <button class="fst-node" type="button" data-step="1" aria-label="第 2 步 · 业务与工程，同一支团队">
-          <span class="fst-dot">02</span><span class="fst-lbl">同一支团队</span>
+        <button class="fst-node" type="button" data-step="1" aria-label="第 2 步 · 共建：把 AI 员工搭出来">
+          <span class="fst-dot">02</span><span class="fst-lbl">共建</span>
         </button>
-        <button class="fst-node" type="button" data-step="2" aria-label="第 3 步 · 现场经验，沉淀为产品">
-          <span class="fst-dot">03</span><span class="fst-lbl">沉淀为产品</span>
+        <button class="fst-node" type="button" data-step="2" aria-label="第 3 步 · 落地：逐环节比数据">
+          <span class="fst-dot">03</span><span class="fst-lbl">落地</span>
         </button>
-        <button class="fst-node" type="button" data-step="3" aria-label="第 4 步 · 按业务结果交付">
-          <span class="fst-dot">04</span><span class="fst-lbl">按结果交付</span>
+        <button class="fst-node" type="button" data-step="3" aria-label="第 4 步 · 做回产品">
+          <span class="fst-dot">04</span><span class="fst-lbl">做回产品</span>
         </button>
       </div>
       <div class="fde-grid" id="fdeGrid" role="group" aria-label="FDE 四步交付方法，自动播放；点击卡片或上方步骤可重点查看">
         <div class="fde-card rv is-active" role="button" tabindex="0" aria-pressed="true">
           <div class="fde-num">01</div>
-          <h4>先理解业务，再落地系统</h4>
-          <p>懂行业的成员先到客户业务现场，摸清客户的 SOP、知识库，以及从获客到转化的每个环节。先弄懂业务，再上 AI。</p>
+          <h4>诊断：先摸清业务</h4>
+          <p>懂这个行业的业务专家到客户业务现场，摸清 SOP、知识库和整条链路：怎么获客、怎么转化、卡在哪个环节。</p>
         </div>
         <div class="fde-card rv rv-d1" role="button" tabindex="0" aria-pressed="false">
           <div class="fde-num">02</div>
-          <h4>业务与工程，同一支团队</h4>
-          <p>懂业务的人在前线，工程和六个产品基建在后方。前线不写代码，系统负责落地。</p>
+          <h4>共建：把 AI 员工搭出来</h4>
+          <p>业务专家和 FDE 一起，用 Mio Builder 搭。句子守护拿企业自己的历史数据出题，考过了再上岗。</p>
         </div>
         <div class="fde-card rv rv-d2" role="button" tabindex="0" aria-pressed="false">
           <div class="fde-num">03</div>
-          <h4>现场经验，沉淀为产品</h4>
-          <p>现场打磨出的能力沉淀回产品。下一个客户起点更高，一次投入、多次复用。</p>
+          <h4>落地：逐环节比数据</h4>
+          <p>和客户的业务团队做对照测试。AI 组和人工组只差用不用 AI，触达、响应、转化每一步都有数据，全程留痕。</p>
         </div>
         <div class="fde-card rv rv-d3" role="button" tabindex="0" aria-pressed="false">
           <div class="fde-num">04</div>
-          <h4>按业务结果交付</h4>
-          <p>不卖软件，也不卖订阅。约定可量化目标，直接交付结果:转化率、人效的实际改善。</p>
+          <h4>做回产品</h4>
+          <p>现场做出来的做法存成技能，留在产品里。同类岗位的下一家直接用，下一个 AI 员工搭得更快。</p>
         </div>
       </div>
     </div>
     <div class="fde-punch rv">
-      <div class="h">我们交付给客户的不是软件，而是按业务结果交付的产出。</div>
-      <div class="s">最快 <b>1 天</b>，让你的 AI 员工上岗，直接交付结果。</div>
+      <div class="h">搭和测都由 AI 来做，人定目标、做验收。</div>
+      <div class="s">简单岗位最快 <b>1 天</b>，从立项到员工上岗。<a href="agentcamp.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px">AgentCamp</a> 两天，在你自己的数据上看到结果。</div>
     </div>
   </div>
 </section>
@@ -1972,7 +1977,7 @@ document.addEventListener('DOMContentLoaded',function(){
         <span class="sec-eyebrow">已经在岗的 AI 员工</span>
         <h2>已经在岗的 <span class="hl warm"><span>AI 员工</span></span>。</h2>
       </div>
-      <p class="sub">从销售、客服、导购，到社工、调解员、理财师，我们已造出一支覆盖四大行业的 AI 员工天团，且仍在不断扩编。拖一拖，点开看看这些已经上岗干活的同事。</p>
+      <p class="sub">销售、客服、导购、社工、调解员、理财顾问，这些 AI 员工已经在客户的业务里上岗。拖一拖，点开看他们各自在干什么。</p>
     </div>
     <div class="gal-filters rv" id="galFilters" role="group" aria-label="按行业筛选 AI 员工"></div>
   </div>
@@ -2083,10 +2088,10 @@ document.addEventListener('DOMContentLoaded',function(){
   <div class="wrap">
     <div class="sec-top rv">
       <div>
-        <span class="sec-eyebrow">Agent 流水线</span>
-        <h2>从客户场景到 <span class="hl warm"><span>Agent 上岗</span></span>，4 步走完。</h2>
+        <span class="sec-eyebrow">AI 员工怎么上岗</span>
+        <h2>从一件活到 <span class="hl warm"><span>AI 员工上岗</span></span>，四步。</h2>
       </div>
-      <p class="sub">这条流水线沉淀了多年的行业落地经验，不是简单照搬就能复制的。</p>
+      <p class="sub">每一步对应一个产品基建。点开看每一步在做什么。</p>
     </div>
     <div class="flow-band rv">
       <svg class="fb-loop" viewBox="0 0 1000 66" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
@@ -2102,12 +2107,12 @@ document.addEventListener('DOMContentLoaded',function(){
             <span class="fs-no">01</span>
             <span class="fs-caret" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 6l4 4 4-4"/></svg></span>
           </div>
-          <h4>构建</h4>
-          <p>把客户的业务流程、合规规则、知识积累，封装成可执行的 Agent workflow。</p>
-          <span class="fs-pill">workflow</span>
+          <h4>接知识</h4>
+          <p>资料和业务系统的表进句子懂行，企业不用先把知识整理好。</p>
+          <span class="fs-pill">句子懂行</span>
           <div class="fs-more">
-            <p>FDE 把客户的业务流程、合规红线、私域知识，拆成一个个可执行节点，配成能复用的 Agent workflow。不是写死的脚本，是能改、能扩的工作流。</p>
-            <div class="fm-tags"><span>流程拆解</span><span>合规规则</span><span>知识接入</span></div>
+            <p>整理、归档、找冲突、找缺口，AI 来做。两份资料说法打架，并排给人选一条为准。每个答案带出处，点得开。</p>
+            <div class="fm-tags"><span>答案带出处</span><span>冲突并排选</span><span>缺口自己找</span></div>
           </div>
         </div>
 
@@ -2119,12 +2124,12 @@ document.addEventListener('DOMContentLoaded',function(){
             <span class="fs-no">02</span>
             <span class="fs-caret" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 6l4 4 4-4"/></svg></span>
           </div>
-          <h4>发布</h4>
-          <p>一键发布到 IM 通道、网页、API、企业内部系统。哪里有业务，Agent 就在哪里上岗。</p>
-          <span class="fs-pill">deploy</span>
+          <h4>搭出来</h4>
+          <p>说一句需求，AI 写业务代码，搭完就在线上跑。现有系统不用改。</p>
+          <span class="fs-pill">Mio Builder · 句子 CLI</span>
           <div class="fs-more">
-            <p>同一套 Agent 一键铺到微信客服、小程序、公众号、网页、抖音、API 和企业内部系统。哪里有客户，Agent 就在哪里上岗，换渠道不用重做一遍。</p>
-            <div class="fm-tags"><span>多渠道</span><span>一键上线</span><span>系统对接</span></div>
+            <p>登录权限、密钥、数据库、发布检查、回滚、监控，平台现成。句子 CLI 给它一个授权账号，按权限读写现有业务系统。</p>
+            <div class="fm-tags"><span>搭完就能跑</span><span>一家企业一个库</span><span>按权限读写</span></div>
           </div>
         </div>
 
@@ -2136,12 +2141,12 @@ document.addEventListener('DOMContentLoaded',function(){
             <span class="fs-no">03</span>
             <span class="fs-caret" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 6l4 4 4-4"/></svg></span>
           </div>
-          <h4>优化</h4>
-          <p>每一次对话的成败都反馈回 Agent。攒 BadCase、调模型，越用越懂业务。</p>
-          <span class="fs-pill">optimize</span>
+          <h4>考过再上</h4>
+          <p>每个 AI 员工一套自己的考卷，从它自己的业务里出题。</p>
+          <span class="fs-pill">句子守护</span>
           <div class="fs-more">
-            <p>线上每一通对话的成败都自动回流。攒 BadCase、做标注、调 Prompt 与模型，效果曲线持续往上走，越用越懂业务。</p>
-            <div class="fm-tags"><span>BadCase</span><span>持续调优</span><span>效果可量化</span></div>
+            <p>AI 生成测试用例，多轮验收，回归全部通过才发布。新版本先放一小部分流量，和老版本并排跑，达标再往上放。</p>
+            <div class="fm-tags"><span>六道关口</span><span>新旧并排跑</span><span>每改一版重考</span></div>
           </div>
         </div>
 
@@ -2153,28 +2158,28 @@ document.addEventListener('DOMContentLoaded',function(){
             <span class="fs-no">04</span>
             <span class="fs-caret" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 6l4 4 4-4"/></svg></span>
           </div>
-          <h4>迭代</h4>
-          <p>每个行业踩出来的打法都攒回产品里，新客户一上来的起点就比上一个高。</p>
-          <span class="fs-pill">iterate</span>
+          <h4>越干越好</h4>
+          <p>干完的结果和人的纠正存回句子懂行，下一件活照新的做。</p>
+          <span class="fs-pill">RSI</span>
           <div class="fs-more">
-            <p>每个行业踩出来的打法，都沉淀回产品底座。</p>
+            <p>线上点踩自动生成工单，改过的错转成测试用例。白天被纠正的事，夜里写成经验和技能。</p>
             <div class="fm-steps" aria-hidden="true"><span style="--h:30%"></span><span style="--h:62%"></span><span class="hi" style="--h:92%"></span></div>
-            <p class="fm-cap">新客户一上来的起点 <b>=</b> 上一个客户的终点，比从零开始高得多。</p>
+            <p class="fm-cap">用得越久，句子懂行里这家企业的东西越多，判断越有依据。</p>
           </div>
         </div>
       </div>
-      <div class="fb-loop-label"><i></i>结果回流 · 新客户起点更高</div>
+      <div class="fb-loop-label"><i></i>结果和纠正存回句子懂行 · 下一件活照新的做</div>
     </div>
   </div>
 </section>
 
-<!-- ════════════ 企业级 · Anthropic 同判断 ════════════ -->
+<!-- ════════════ 企业级 ════════════ -->
 <section class="sec pad" id="enterprise">
   <div class="wrap">
     <div class="sec-head rv">
       <span class="sec-eyebrow">生来就是企业级</span>
-      <h2>企业上线 AI，先问的不是<span class="hl"><span>「能多聪明」</span></span>，而是<span style="white-space:nowrap">「能不能放心交给它」</span>。</h2>
-      <p class="sub">TO B 要的是输出稳、行为查得到、企业管得住。Anthropic 在美国走这条路，我们在中国也干了这些年。</p>
+      <h2>企业上线 AI，先问的是<br/><span class="hl"><span>能不能放心交给它</span></span>。</h2>
+      <p class="sub">企业要的是输出稳、行为查得到、自己管得住。下面七项，每一项都落在产品里。</p>
     </div>
     <div class="pipeline" id="pipeline" aria-label="一个真问题，七项企业级能力给出答案">
       <div class="pl-stage">
@@ -2185,52 +2190,52 @@ document.addEventListener('DOMContentLoaded',function(){
         <div class="pl-track" id="plTrack">
           <article class="pl-node enter" data-i style="--ac:#4338CA">
             <span class="pl-meta"><i class="pl-dot"></i><b>真问题</b></span>
-            <h3>客户最常问的，<br>不是「哪个模型最强」</h3>
-            <p>而是「哪个能放心装进我的系统」。过去一年，这句话我们听了无数遍。</p>
+            <h3>客户最常问的一句：<br>能放心装进我的系统吗</h3>
+            <p>比「哪个模型最强」问得多。答案拆开是下面七项。</p>
           </article>
           <article class="pl-node prod" data-i style="--ac:#4F46E5">
             <span class="pl-meta"><i class="pl-dot"></i><b>01</b><span class="pl-tag">输出稳</span></span>
             <h3>可预测</h3>
-            <p>多年真实业务数据沉淀，Agent 每次输出都能对照、复盘。</p>
+            <p>上线前拿企业自己的历史数据出题考试，准确率测出来再上；每改一版重考一遍。</p>
           </article>
           <article class="pl-node prod" data-i style="--ac:#6366F1">
             <span class="pl-meta"><i class="pl-dot"></i><b>02</b><span class="pl-tag">数据稳</span></span>
             <h3>数据安全</h3>
-            <p>支持私有化 / 私域部署，客户数据不出域。</p>
+            <p>支持私有化和一体机部署，数据不出企业；一家企业一个独立数据库。</p>
           </article>
           <article class="pl-node prod" data-i style="--ac:#14B8A6">
             <span class="pl-meta"><i class="pl-dot"></i><b>03</b><span class="pl-tag">管得住</span></span>
             <h3>可管控</h3>
-            <p>workflow 引擎里把能说什么提前写死 + 5 个高合规行业策略库。</p>
+            <p>规则写清边界，关键动作由人确认；规则按版本发布，改错了能退回。</p>
           </article>
           <article class="pl-node prod" data-i style="--ac:#14B8A6">
             <span class="pl-meta"><i class="pl-dot"></i><b>04</b><span class="pl-tag">查得到</span></span>
             <h3>可审计</h3>
-            <p>每一次 Agent 决策可追溯，金融、政务客户特别在意这一条。</p>
+            <p>每一步怎么判的都能点开，全程留记录。金融、政务客户验收时直接查这条。</p>
           </article>
           <article class="pl-node prod" data-i style="--ac:#14B8A6">
             <span class="pl-meta"><i class="pl-dot"></i><b>05</b><span class="pl-tag">接得进</span></span>
             <h3>能对接</h3>
-            <p>多年 IM 通道适配 + 企业 CRM / 工单 / 知识库直连。</p>
+            <p>现有系统不用换。句子 CLI 给智能体一个授权账号，按权限读写 ERP、CRM、工单。</p>
           </article>
           <article class="pl-node prod" data-i style="--ac:#14B8A6">
             <span class="pl-meta"><i class="pl-dot"></i><b>06</b><span class="pl-tag">上得了量</span></span>
             <h3>能规模化</h3>
-            <p>1000+ 客户验证过的部署能力，不是只能跑 demo。</p>
+            <p>1000+ 企业客户每天在生产环境里跑。</p>
           </article>
           <article class="pl-node prod" data-i style="--ac:#6366F1">
             <span class="pl-meta"><i class="pl-dot"></i><b>07</b><span class="pl-tag">换得了</span></span>
             <h3>不锁模型</h3>
-            <p>底层不绑死任何一家模型，智谱 / DeepSeek / Qwen 想换就换。</p>
+            <p>100+ 国内外主流模型可以切换，不绑定任何一家；切模型之前先拿同一套题考。</p>
           </article>
           <article class="pl-node exit" data-i style="--ac:#4338CA">
             <span class="pl-meta"><i class="pl-dot"></i><b>答案</b></span>
-            <h3>于是，<br>能放心交给它</h3>
-            <p>输出稳、行为查得到、企业管得住，这是 TO B 要的，也是我们干了这些年的事。</p>
+            <h3>七项都答上，<br>才能放心交给它</h3>
+            <p>输出稳、行为查得到、企业管得住，七项都有对应的产品在管。</p>
           </article>
         </div>
         <div class="pl-fde" aria-hidden="true">
-          <span class="fde-badge"><b>TO B</b><i>生来企业级</i></span>
+          <span class="fde-badge"><b>企业级</b><i>七项都在产品里</i></span>
           <span class="fde-rail"></span>
           <span class="fde-txt"><em>一条线贯穿 7 项能力</em> · 输出稳 · 行为查得到 · 企业管得住</span>
         </div>
@@ -2239,13 +2244,13 @@ document.addEventListener('DOMContentLoaded',function(){
   </div>
 </section>
 
-<!-- ════════════ harness 工程 ════════════ -->
+<!-- ════════════ 自研智能体引擎 ════════════ -->
 <section class="sec pad" id="moat">
   <div class="wrap">
     <div class="sec-head rv">
-      <span class="sec-eyebrow">harness 工程</span>
-      <h2>模型是发动机，<span class="hl"><span>harness 才是能跑起来的车</span></span>。</h2>
-      <p class="sub">LLM 本身产不出业务成果，要给它工具、上下文、沙盒、记忆、评估的完整工程支撑。卖模型的越来越多，做这层 harness 的很少。这层工程，正是我们一直在做的事。</p>
+      <span class="sec-eyebrow">自研智能体引擎</span>
+      <h2>六个产品基建底下，<br/><span class="hl"><span>是自研的智能体引擎</span></span>。</h2>
+      <p class="sub">模型本身产不出业务结果，要给它工具、上下文、沙盒、记忆和评估。这一层我们自己做，每一代都换到当时最前沿的做法。</p>
     </div>
     <div class="moat">
       <div class="mcard m1 rv"><div class="mbody"><span class="mglow" aria-hidden="true"></span><span class="mghost" aria-hidden="true">01</span><div class="mnum">01</div><div class="men">Agentic Loop</div><h4>决策主循环</h4><p>决策 → 调工具 → 拿结果 → 再决策的迭代引擎。</p></div></div>
@@ -2273,7 +2278,7 @@ document.addEventListener('DOMContentLoaded',function(){
     </div>
     <div class="cta-stats">
       <div class="cta-stat rv" style="--ac:#4338CA"><div class="csv cu" data-count="1" data-prefix="最快 " data-suffix=" 天">最快 1 天</div><div class="csl">从立项到员工上岗</div></div>
-      <div class="cta-stat rv rv-d1" style="--ac:#14B8A6"><div class="csv">按结果</div><div class="csl">底薪 + 提成，对齐你的业务结果</div></div>
+      <div class="cta-stat rv rv-d1" style="--ac:#14B8A6"><div class="csv">越干越懂</div><div class="csl">学到的东西存在句子懂行，归企业自己</div></div>
       <div class="cta-stat rv rv-d2" style="--ac:#6366F1"><div class="csv cu" data-count="1000" data-suffix="+">1000+</div><div class="csl">大型企业客户验证过的部署能力</div></div>
     </div>
   </div>
@@ -2332,36 +2337,36 @@ document.addEventListener('DOMContentLoaded',function(){
   <div class="modal" role="dialog" aria-modal="true">
     <div class="modal-hd">
       <button class="mclose" onclick="closeModal('introModal')" aria-label="关闭">×</button>
-      <div class="meyebrow">1000+ 企业已在用 · 接入 10+ 主流 IM 渠道</div>
+      <div class="meyebrow">1000+ 企业客户 · 从营销增长做到 CRM、ERP</div>
       <h3>你的同行已经在用了，不如看看他们怎么做的。</h3>
       <div class="modal-kpis">
         <div class="mkpi"><div class="v cu" data-count="1000" data-suffix="+">1000+</div><div class="l">大型企业<br/>客户</div></div>
         <div class="mkpi"><div class="v cu" data-count="10" data-suffix="+">10+</div><div class="l">主流 IM<br/>渠道</div></div>
-        <div class="mkpi"><div class="v cu" data-count="5" data-suffix=" 个">5 个</div><div class="l">高合规<br/>行业</div></div>
+        <div class="mkpi"><div class="v cu" data-count="5" data-suffix=" 个">5 个</div><div class="l">重点<br/>领域</div></div>
         <div class="mkpi"><div class="v cu" data-count="6" data-suffix=" 个">6 个</div><div class="l">产品<br/>基建</div></div>
       </div>
     </div>
     <div class="modal-bd">
       <div class="m-use-cases">
         <div class="m-uc">
-          <span class="uc-icon">📚</span>
+          <span class="uc-icon">🛒</span>
           <div class="uc-text">
-            <strong>在线教育 / 直播带货</strong>
-            <span>直播结束私域加 2000 人，AI 销售当晚全部回完，不漏一条</span>
+            <strong>消费品零售</strong>
+            <span>品牌心智、经销商管理、电商私域，AI 承接 86% 的线上咨询</span>
           </div>
         </div>
         <div class="m-uc">
-          <span class="uc-icon">🛍️</span>
+          <span class="uc-icon">🏭</span>
           <div class="uc-text">
-            <strong>消费品电商 / 零售品牌</strong>
-            <span>长尾客户人手跟不过来，AI 导购 24 小时接着，几百家头部品牌在用</span>
+            <strong>能源制造业</strong>
+            <span>ERP 财务月结清账，15 万行真实数据上跑通</span>
           </div>
         </div>
         <div class="m-uc">
           <span class="uc-icon">🏦</span>
           <div class="uc-text">
-            <strong>金融 / 政务 / 合规场景</strong>
-            <span>能说什么、不能说什么提前写死，每句 AI 输出可追溯</span>
+            <strong>金融 · 司法政务</strong>
+            <span>规则写清边界，每一步怎么判的都能点开</span>
           </div>
         </div>
       </div>
@@ -2473,7 +2478,7 @@ function openContact(){openModal('contactModal');if(window.JZContactQr)window.JZ
   window.addEventListener('scroll',onScroll,{passive:true});onScroll();
 })();
 
-/* ── Hero 背景：径向光斑轻微跟随光标（呼应 harness 卡片光斑；触屏 / 减动效不启用） ── */
+/* ── Hero 背景：径向光斑轻微跟随光标（呼应引擎卡片光斑；触屏 / 减动效不启用） ── */
 (function(){
   var hero=document.querySelector('.hero');if(!hero)return;
   if(matchMedia('(pointer:coarse)').matches)return;
@@ -2614,7 +2619,7 @@ function openContact(){openModal('contactModal');if(window.JZContactQr)window.JZ
   if(!ft)return;
   var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* —— 聚光开关：在“买软件 / 买句子互动”两栏间切换强调 —— */
+  /* —— 聚光开关：在两栏间切换强调 —— */
   var seg=ft.querySelector('.ft-seg');
   if(seg){
     var btns=seg.querySelectorAll('.ft-seg-btn');
@@ -2701,7 +2706,7 @@ function openContact(){openModal('contactModal');if(window.JZContactQr)window.JZ
   }
 })();
 
-/* ── harness 卡片：光标光斑 + 轻微 3D 倾斜 ── */
+/* ── 引擎卡片：光标光斑 + 轻微 3D 倾斜 ── */
 (function(){
   if(matchMedia('(pointer:coarse)').matches)return;            /* 触屏不做倾斜 */
   if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
@@ -2741,7 +2746,7 @@ function openContact(){openModal('contactModal');if(window.JZContactQr)window.JZ
       cap:['7×24 主动加微、破冰、跟进，线索不过夜','按客户阶段自动切换话术，高意向优先推进','对话、跟进、转化全程留痕，主管可随时复盘'],
       story:'在头部客户的真实销售流程里，AI 已能独立承接九成以上的日常触达与跟进动作，人只需处理最后的临门一脚。',link:'workforce/sales.html'},
     {n:'GEO 优化师',i:'consume',d:'让品牌在豆包、DeepSeek 等 AI 答案里被推荐',m:'让品牌被 AI 推荐',f:'emp-v2-geo.svg',
-      cap:['监测品牌在 AI 答案里的提及率、推荐位与引用来源','把品牌资料做成 AI 愿意引用的内容，多渠道铺成证据链','公域意向自动沉到企微，AI 客服 / 销售接力复购'],
+      cap:['监测品牌在 AI 答案里的提及率、推荐位与引用来源','把品牌资料做成 AI 愿意引用的内容，多渠道铺成证据链','公域意向接到私域，AI 客服、AI 营销接力复购'],
       story:'GEO 是 AI 时代的 SEO：用户越来越多直接问 AI「怎么选」，GEO 优化师让品牌进入这些答案，再把意向接到私域复购。零售电商场景试点中。',link:'workforce/geo.html'},
     {n:'AI 跨境电商店长',i:'consume',d:'从规则驱动进化到智能决策，深度链接出海消费者',m:'有效服务时间 ↓55%',f:'emp-v2-ecom.png',
       cap:['多语种 7×24 接待，自动识别时区与下单意图','从“按规则回话”升级为“按情境决策”，复杂咨询也接得住','打通商品、物流、售后数据，一站答清'],
@@ -2779,9 +2784,9 @@ function openContact(){openModal('contactModal');if(window.JZContactQr)window.JZ
     {n:'AI 保险顾问',i:'gov',d:'“十步一心”法助力金融产品转化成交',m:'客户满意度 98%',f:'emp-v2-insurance.png',
       cap:['用“十步一心”法引导金融产品转化','合规话术内置，能说什么提前写死','按客户画像匹配合适的保障方案'],
       story:'在保险销售这类强合规场景里，AI 顾问既守住合规边界又把服务做细，客户满意度接近满分。',link:'workforce/finance.html'},
-    {n:'AI 理财规划师',i:'gov',d:'用户分层精细营销，关怀高净值客户',m:'预期收益率 7.8%',f:'emp-v2-finance.png',
+    {n:'AI 理财规划师',i:'gov',d:'用户分层精细营销，关怀高净值客户',m:'分层关怀高净值客户',f:'emp-v2-finance.png',
       cap:['按资产与风险偏好做用户分层','针对高净值客户提供精细化关怀','组合建议合规可追溯，顾问可复核'],
-      story:'通过精细分层与持续陪伴，组合测算的预期年化约 7.8%（具体以实际产品与风险评估为准），且全程留痕便于合规复核。',link:'workforce/finance.html'},
+      story:'按资产和风险偏好分层，持续陪伴。每一条建议全程留痕，顾问可复核，便于合规检查。',link:'workforce/finance.html'},
     {n:'AI 法律文书专员',i:'gov',d:'定制代写诉状 / 合同 / 协议，秒级响应',m:'文书生成 100%',f:'emp-v2-legal.png',
       cap:['定制代写诉状、合同、协议等文书','按场景套用模板，秒级出稿','输出可编辑，专业人员复核后即用'],
       story:'常见法律文书已能由 AI 全量起草，专业人员从“从零写”变成“审与改”，出稿从小时级压缩到秒级。',link:'workforce/government.html'},
@@ -3510,7 +3515,7 @@ if(!sessionStorage.getItem('intro_shown')){
       a:"标准 IM 渠道（微信客服 / 小程序 / 公众号 / 抖音 / 飞书等）最快 1–3 天就能上岗；复杂业务由我们的 FDE 团队陪跑落地。",
       next:["channels","safety","demo"]},
     safety:{q:"数据安全吗？",
-      a:"支持私有化 / 专属部署，数据不出域、全程加密可审计，已服务金融、政务等高合规行业。",
+      a:"支持私有化 / 专属部署，数据不出域、全程加密可审计，已服务金融、司法政务客户。",
       next:["deploy","result","demo"]},
     channels:{q:"支持哪些渠道？",
       a:"微信客服、小程序、公众号、抖音、小红书、飞书、WhatsApp 等 10+ 主流 IM，全部收进一个工作台统一接待。",
@@ -3701,16 +3706,17 @@ if(!sessionStorage.getItem('intro_shown')){
 (function(){
   var SECTIONS=[
     {id:'top',      label:'概览'},
-    {id:'why-now',  label:'落地难题'},
-    {id:'paradigm', label:'卖结果'},
+    {id:'why-now',  label:'卡在哪'},
+    {id:'paradigm', label:'不一样'},
     {id:'products', label:'产品基建'},
+    {id:'rsi',label:'RSI'},
     {id:'howwework',label:'交付'},
     {id:'workforce',label:'AI 员工'},
     {id:'biz',label:'业务'},
     {id:'industries',label:'案例'},
-    {id:'factory',  label:'流水线'},
+    {id:'factory',  label:'怎么上岗'},
     {id:'enterprise',label:'企业级'},
-    {id:'moat',     label:'harness'},
+    {id:'moat',     label:'自研引擎'},
     {id:'cta',      label:'联系我们'}
   ];
   var reduce=window.matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -3784,9 +3790,9 @@ if(!sessionStorage.getItem('intro_shown')){
 })();
 </script>
 <!-- 全站对话层（AI-native 大改核心） -->
-<script src="assets/analytics.js?v=20261216" defer></script>
+<script src="assets/analytics.js?v=20261217" defer></script>
 <script src="assets/contact-qr.js?v=20261211" defer></script>
 <script>window.SITE_REL='';window.PAGE_CTX=null;</script>
-<script src="assets/askbar.js?v=20261216b" defer></script>
+<script src="assets/askbar.js?v=20261217" defer></script>
 </body>
 </html>
