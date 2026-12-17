@@ -4,10 +4,11 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <title>AI 原生组织 · 句子互动</title>
-<meta name="description" content="句子互动是一家 AI 原生组织：不只把 AI 卖给客户，公司内部从管理层到一线，每个部门、每个人每天都在用 Agent 完成工作。已服务 1000+ 大型企业客户。国家高新技术企业、北京市专精特新「小巨人」、公安部等保三级。" />
+<meta name="description" content="句子互动为企业部署会持续进化的 AI 员工，自己先按 AI 重做了一遍：几个 Mio Tag 加一群业务 Agent，采集、干活、决策一圈三步，取数、传话、催进度交给 AI。已服务 1000+ 企业客户。国家高新技术企业、北京市专精特新「小巨人」、公安部等保三级。" />
 <link rel="icon" href="logo.png" />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
 <link rel="stylesheet" href="assets/site.css?v=20260921" />
+<link rel="stylesheet" href="assets/product.css?v=20261216b" />
 <style>
   /* scoped：仅补首页设计系统未覆盖的轻量结构（面包屑 / 页头 lede·pills / 部门卡网格 / 思考卡）
      全部沿用 site.css 的 CSS 变量与节奏，无新配色、无新字号体系；与 enterprise.html / 首页同色同令牌 */
@@ -98,6 +99,11 @@
     .ab-kpis{gap:12px}
     .ab-kpi .l{font-size:12px}
   }
+  /* site.css 对 .sec-head h2 没有字号规则（跌回 24px），对齐同页 .sec-top h2；sub 和下方内容留出间距 */
+  .sec-head h2{font-size:clamp(28px,3.8vw,50px);font-weight:840;letter-spacing:-.035em;line-height:1.2;text-wrap:balance}
+  .sec-head{margin-bottom:clamp(24px,3vw,36px)}
+  /* 短语整体不断行（手机上也保持）：只用在 12 个字以内的短语上 */
+  .nwk{white-space:nowrap}
 </style>
 </head>
 <body>
@@ -112,12 +118,12 @@
           <a href="index.html">首页</a><span class="sep">/</span><span class="here">AI 原生组织</span>
         </nav>
         <span class="sec-eyebrow">关于句子互动</span>
-        <h1>我们自己，<span class="hl"><span>就是一家 AI 原生组织</span></span></h1>
-        <p class="lede">我们不只把 AI 卖给客户。公司内部，从管理层到一线，每个部门、每个人每天都在用 Agent 完成工作。已服务 <strong>1000+ 大型企业客户</strong>。</p>
+        <h1>句子互动自己，<span class="hl"><span>先按 AI 重做了一遍</span></span></h1>
+        <p class="lede">交付给企业的这一套，先用在自己身上：几个 Mio Tag 加一群业务 Agent，管全公司的数和活。取数、传话、催进度交给 AI，<strong>每个人直接对结果负责</strong>。</p>
         <div class="ab-pills">
-          <span class="ab-pill"><span class="dot"></span>1000+ 大型企业客户</span>
+          <span class="ab-pill"><span class="dot"></span>1000+ 企业客户</span>
           <span class="ab-pill"><span class="dot"></span>国家高新 · 专精特新</span>
-          <span class="ab-pill"><span class="dot"></span>每个部门都在用 AI</span>
+          <span class="ab-pill"><span class="dot"></span>采集、干活、决策，一圈三步</span>
         </div>
       </div>
     </div>
@@ -128,66 +134,119 @@
     <div class="wrap">
       <div class="sec-head rv">
         <span class="sec-eyebrow">公司简介</span>
-        <h2>我们做的事，<span class="hl"><span>让 AI 在企业真实业务里跑起来</span></span></h2>
+        <h2><span class="nwk">为企业部署</span><span class="hl nwk"><span>会持续进化的 AI 员工</span></span></h2>
+        <p class="sub">2019 年成立。2023 年整家公司转向大模型，同年组建 FDE 团队。业务从营销增长做到 CRM、ERP。</p>
       </div>
       <div class="ab-kpis rv rv-d1">
-        <div class="ab-kpi"><div class="v">1000+</div><div class="l">大型企业客户</div></div>
-        <div class="ab-kpi"><div class="v">多年</div><div class="l">企业服务经验</div></div>
-        <div class="ab-kpi"><div class="v">4 个</div><div class="l">重点行业</div></div>
-        <div class="ab-kpi"><div class="v">10+</div><div class="l">覆盖 IM 渠道</div></div>
+        <div class="ab-kpi"><div class="v">2019</div><div class="l">成立</div></div>
+        <div class="ab-kpi"><div class="v">1000+</div><div class="l">企业客户</div></div>
+        <div class="ab-kpi"><div class="v">6 个</div><div class="l">产品基建</div></div>
+        <div class="ab-kpi"><div class="v">5 个</div><div class="l">重点领域</div></div>
       </div>
     </div>
   </section>
 
-  <!-- ════════ AI 下沉到每个部门 ════════ -->
-  <section class="sec pad">
+  <!-- ════════ 一圈三步 · 采集 / 干活 / 决策 ════════ -->
+  <section class="sec pad" id="loop">
     <div class="wrap">
       <div class="sec-top rv">
         <div>
-          <span class="sec-eyebrow">AI 下沉到每个部门</span>
-          <h2>不是某个部门在试，是每个部门、每个人都在用</h2>
+          <span class="sec-eyebrow">我们自己怎么干活</span>
+          <h2><span class="nwk">采集、干活、决策，</span><span class="hl nwk"><span>一圈三步</span></span></h2>
         </div>
-        <p class="sub">一家公司是不是真正的 AI 原生，关键不在口号，而在 AI 是否落到了每个具体岗位。在句子互动，从管理层到一线，每个部门都有自己日常运行的 AI 工作流。</p>
+        <p class="sub">2023 年起，财务、销售、HR 都用 Agent 干自己的活。下面三步，是句子互动每天在跑的一圈。</p>
+      </div>
+      <div class="pp-rows">
+        <div class="pp-row rv">
+          <div class="pp-row-tx"><span class="n">01 · 采集</span><h3>人去现场，记录交给 AI</h3><p>见客户、看设备、建立信任，这一步要人去。会谈录音、现场照片、工作群和文档评论里的讨论，由 AI 整理，存进公司智脑。</p><ul class="pp-list"><li>会一开完，纪要、待办、下一步清单就出来</li><li>需求、讨论、拍板都在工作群里，AI 同事也在群里</li><li>数据从会议、群聊、照片里取，没人需要专门填表</li></ul></div>
+          <div class="pp-row-art"><img class="pp-shot" src="assets/product-shots/miotag-v-memo.webp" alt="客户会后，Mio Tag 写好备忘录和待办" width="1600" height="715" loading="lazy" decoding="async" /><div class="pp-cap">示意图 · 按真实记录重画，人名和客户名已隐去</div></div>
+        </div>
+        <div class="pp-row rv">
+          <div class="pp-row-tx"><span class="n">02 · 干活</span><h3>会上定的事说一次，它跟到办完</h3><p>周会开完，在备忘录评论里交代一句，它去更新线索表、重跑仪表盘，改完回读一遍再回复。交代它盯的事，到点它 @ 负责人，回了结果才停。</p><ul class="pp-list"><li>催之前先翻聊天记录，办了的不催</li><li>做完发回原来的群或文档</li><li>拿不准的地方单独列出来，等人定</li></ul></div>
+          <div class="pp-row-art"><img class="pp-shot" src="assets/product-shots/miotag-v-chase.webp" alt="Mio Tag 在群里跟进待办进度" width="1600" height="715" loading="lazy" decoding="async" /><div class="pp-cap">示意图 · 按真实记录重画，人名和客户名已隐去</div></div>
+        </div>
+        <div class="pp-row rv">
+          <div class="pp-row-tx"><span class="n">03 · 决策</span><h3>每个部门一块仪表盘</h3><p>各部门和管理层看的是同一份数。数据从群聊、CRM、纪要里算出来，预警按规则算，第一屏是今天该办的事。周会的内容从汇报做了什么，变成定客户的下一步。</p><ul class="pp-list"><li>销售：该跟进谁、跟进什么</li><li>财务：合同、交付、回款对上同一个客户</li><li>交付：每个项目卡在哪一步</li></ul></div>
+          <div class="pp-row-art"><img class="pp-shot" src="assets/product-shots/miotag-v-brain.webp" alt="公司智脑：群聊、文档、会议和业务数据汇进句子懂行，交回带出处的答案和仪表盘建议" width="1600" height="715" loading="lazy" decoding="async" /><div class="pp-cap">示意图</div></div>
+        </div>
+      </div>
+      <div class="pp-note rv"><b>决策再回到下一圈。</b>缺哪块数据就让人补，该派的活派下去，规矩改了，下一圈照新的做。</div>
+    </div>
+  </section>
+
+  <!-- ════════ 两种 AI 员工 · 一张 Agent 网 ════════ -->
+  <section class="sec pad" id="net">
+    <div class="wrap">
+      <div class="sec-top rv">
+        <div>
+          <span class="sec-eyebrow">一张 Agent 网</span>
+          <h2><span class="nwk">两种 AI 员工，</span><span class="hl nwk"><span>连成一张网</span></span></h2>
+        </div>
+        <p class="sub">Mio Tag 拿来就用，接日常的问数、派活、跟进。复杂的活交给业务 Agent。一件活从 Mio Tag 派给业务 Agent，结果回到群里。</p>
+      </div>
+      <div class="pp-cards c2">
+        <div class="pp-card rv"><small>第一种 · 拿来就用</small><h3>Mio Tag，工作群里的 AI 同事</h3><p>群里、私聊、文档评论里都能 @ 它：问数、出报告、写文档、派活、到点催。我们自己配了几个，全公司共用一个，技术团队一个，财务团队一个，数据互相隔离。</p></div>
+        <div class="pp-card rv rv-d1"><small>第二种 · 按业务搭出来</small><h3>业务 Agent，一个岗位一个</h3><p>多步骤、要接系统、要按规则判的活，在 Mio Builder 上搭成业务 Agent。句子 CLI 接系统，句子懂行给知识和规则，句子守护考过才上岗。</p></div>
       </div>
 
-      <div class="ab-dept">
+      <div class="ab-dept" style="margin-top:clamp(14px,1.6vw,20px)">
 
         <article class="ab-dept-card rv" style="--ac:#4338CA">
-          <div class="ad-tag"><i class="fa-solid fa-chess-king"></i>战略</div>
-          <h3>一句话，75 分钟调研三家公司</h3>
-          <p>一句「判断这家是否为竞争对手」，AI 自动检索、撰写并发布到飞书群。出错后把教训写进 skill，下次自动规避。</p>
+          <div class="ad-tag"><i class="fa-solid fa-coins"></i>财务</div>
+          <h3>对账 Agent</h3>
+          <p>银行流水、发票和合同，逐笔对上。</p>
         </article>
 
-        <article class="ab-dept-card rv rv-d1" style="--ac:#2DD4BF">
-          <div class="ad-tag"><i class="fa-solid fa-flask"></i>技术</div>
-          <h3>AI 自己测 AI、压测自己的系统</h3>
-          <p>测试 Agent、流量回放压测系统，都是团队用 AI 搭出来的，连提示词改动都能跑回归。</p>
-        </article>
-
-        <article class="ab-dept-card rv rv-d2" style="--ac:#0D9488">
+        <article class="ab-dept-card rv rv-d1" style="--ac:#0D9488">
           <div class="ad-tag"><i class="fa-solid fa-handshake"></i>销售</div>
-          <h3>跟单小二，每个销售都在用</h3>
-          <p>拜访录音自动转成纪要、回填 CRM、列出下一步该跟进的客户，销售不用再手动记单。</p>
+          <h3>线索 Agent</h3>
+          <p>录线索、回填 CRM，交给对应的销售。</p>
+        </article>
+
+        <article class="ab-dept-card rv rv-d2" style="--ac:#2DD4BF">
+          <div class="ad-tag"><i class="fa-solid fa-file-lines"></i>客户会议</div>
+          <h3>纪要 Agent</h3>
+          <p>把客户会议整理成备忘录，把待办派出去。</p>
         </article>
 
         <article class="ab-dept-card rv" style="--ac:#6366F1">
-          <div class="ad-tag"><i class="fa-solid fa-scale-balanced"></i>法务</div>
-          <h3>全量合同走「秒审」</h3>
-          <p>销售发合同，AI 分钟级返回审核结果，过的自动走用章，异常的带修改建议推回来。</p>
+          <div class="ad-tag"><i class="fa-solid fa-bell"></i>跟进</div>
+          <h3>催办 Agent</h3>
+          <p>到点去催，对方回了结果才停。</p>
         </article>
 
         <article class="ab-dept-card rv rv-d1" style="--ac:#14B8A6">
-          <div class="ad-tag"><i class="fa-solid fa-people-group"></i>HR · 运营</div>
-          <h3>一场全靠 AI 办起来的 Hackathon</h3>
-          <p>海报、议程、记分牌、开场视频全是 AI 做的；还把「AI 员工上岗机制」写成了制度。</p>
+          <div class="ad-tag"><i class="fa-solid fa-shield-halved"></i>风控</div>
+          <h3>风控 Agent</h3>
+          <p>盯账号异常，出看板和报告。</p>
         </article>
 
         <article class="ab-dept-card rv rv-d2" style="--ac:#4338CA">
-          <div class="ad-tag"><i class="fa-solid fa-coins"></i>财务</div>
-          <h3>财务跑在 AI CRM 上</h3>
-          <p>客户、合同、回款、续约都在 AI CRM 里，到期自动提醒、对账异常主动推送，不用人去翻表对数。</p>
+          <div class="ad-tag"><i class="fa-solid fa-flask"></i>研发</div>
+          <h3>测试 Agent</h3>
+          <p>AI 写的代码由它来测，它自己也有评测来考。</p>
         </article>
 
+      </div>
+      <div class="pp-note rv"><b>Agent 之间直接派活。</b>客户会开完，纪要 Agent 整理出待办，催办 Agent 接着盯，要人拍板时回群里问人。每次调用都带着身份和权限：谁提的、替谁办、能看哪些数据。</div>
+    </div>
+  </section>
+
+  <!-- ════════ 组织跟着变 ════════ -->
+  <section class="sec pad" id="org">
+    <div class="wrap">
+      <div class="sec-top rv">
+        <div>
+          <span class="sec-eyebrow">组织跟着变</span>
+          <h2><span class="nwk">取数、传话、催进度，</span><span class="hl warm nwk"><span>交给 AI</span></span></h2>
+        </div>
+        <p class="sub">信息不用一层层往上报、一层层往下传，直接到干活的人手里。</p>
+      </div>
+      <div class="pp-cards c4">
+        <div class="pp-card rv"><small>岗位</small><h3>没有专门的协调岗</h3><p>上传下达、对数、催进度这些事交给 AI，不设专人。</p></div>
+        <div class="pp-card rv rv-d1"><small>责任</small><h3>每件事一个具名负责人</h3><p>每个人直接对结果负责。谁来问，拿到的都是同一份数和出处。</p></div>
+        <div class="pp-card rv rv-d2"><small>研发</small><h3>研发面向同一个代码库</h3><p>产品、设计直接对着代码库提需求，实时预览，看着真实结果改。</p></div>
+        <div class="pp-card rv rv-d3"><small>全员</small><h3>每两周一次 AI 工作坊</h3><p>财务、运营、销售、HR 都上去讲过自己的用法。每季度还有一次内部 Hackathon。</p></div>
       </div>
     </div>
   </section>
@@ -198,9 +257,9 @@
       <div class="sec-top rv">
         <div>
           <span class="sec-eyebrow">我们怎么看</span>
-          <h2>AI 原生组织，<span class="hl"><span>长什么样</span></span></h2>
+          <h2><span class="nwk">AI 原生组织，</span><span class="hl nwk"><span>长什么样</span></span></h2>
         </div>
-        <p class="sub">这些不是写在墙上的口号，是我们自己每天在跑的工作方式。</p>
+        <p class="sub">这套工作方式，我们在公开场合讲过，也写成了交付给客户的方法。</p>
       </div>
       <div class="ab-think">
 
@@ -218,11 +277,11 @@
           <span class="at-link">查看分享 <i class="fa-solid fa-arrow-right"></i></span>
         </a>
 
-        <a class="ab-think-card rv rv-d2" style="--ac:#2DD4BF" href="https://rui.juzi.bot/thought/2026-06-04-pe-to-fde.html" target="_blank" rel="noopener">
-          <div class="at-kind">思考</div>
-          <h4>硅谷今年最火的岗位 FDE，我们闷头干了三年</h4>
-          <p>被中国客户逼着，三年只做一件事：对客户的业务结果负责。这是 AI 原生组织对外的样子。</p>
-          <span class="at-link">阅读全文 <i class="fa-solid fa-arrow-right"></i></span>
+        <a class="ab-think-card rv rv-d2" style="--ac:#2DD4BF" href="fde.html">
+          <div class="at-kind">交付</div>
+          <h4>FDE 对客户的业务指标负责</h4>
+          <p>这套做法怎么交付给企业：从启动会到上线运营是同一个人，AgentCamp 两天让客户在自己的数据上看到结果。</p>
+          <span class="at-link">了解 FDE 怎么交付 <i class="fa-solid fa-arrow-right"></i></span>
         </a>
 
       </div>
@@ -234,7 +293,7 @@
     <div class="wrap cta-inner">
       <div class="rv">
         <h2>聊聊你想部署的<br/><span class="acc">AI 员工</span></h2>
-        <p class="sub">从一个 AI 角色起步，逐步扩展到多个 Agent。简单角色最快 1 天上岗，复杂角色 90 天。</p>
+        <p class="sub">先在一个岗位上跑通，再扩到更多岗位。最快 1 天，从立项到员工上岗。</p>
         <div class="cta-actions">
           <button type="button" class="btn btn-blue btn-lg ar-host" onclick="openContact('AI原生组织·底部CTA·预约演示')">
             预约演示
@@ -243,8 +302,8 @@
         </div>
       </div>
       <div class="cta-stats">
-        <div class="cta-stat rv" style="--ac:#4338CA"><div class="csv">1000+</div><div class="csl">大型企业客户</div></div>
-        <div class="cta-stat rv rv-d1" style="--ac:#14B8A6"><div class="csv">每个部门</div><div class="csl">从管理层到一线都在用 Agent 完成工作</div></div>
+        <div class="cta-stat rv" style="--ac:#4338CA"><div class="csv">1000+</div><div class="csl">企业客户</div></div>
+        <div class="cta-stat rv rv-d1" style="--ac:#14B8A6"><div class="csv">一圈三步</div><div class="csl">采集、干活、决策，我们自己每天在跑</div></div>
         <div class="cta-stat rv rv-d2" style="--ac:#6366F1"><div class="csv">国家高新 · 专精特新</div><div class="csl">公安部等保三级</div></div>
       </div>
     </div>
@@ -253,6 +312,6 @@
 </main>
 <div id="site-footer"></div>
 <script>window.SITE_REL='';window.PAGE_CTX={entity:'about',type:'page',title:'AI 原生组织'};</script>
-<script src="assets/site.js?v=20261216b"></script>
+<script src="assets/site.js?v=20261217"></script>
 </body>
 </html>

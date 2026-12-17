@@ -3,11 +3,12 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-<title>企业级能力 · 和 Anthropic 同判断 | 句子互动</title>
-<meta name="description" content="句子互动企业级 AI 能力：输出稳定、行为可审计、企业级可控。7 个 TO B 必过的门槛 + 公有云 / 私有化 / 混合 / 一体机部署 + 等保三级合规。" />
+<title>企业级能力 · 企业把活交给 AI 之前先问的七件事 | 句子互动</title>
+<meta name="description" content="句子互动企业级 AI 能力：结果稳不稳、AI 会不会乱做、出了问题查得到吗、数据会不会出去、现有系统要不要换、会不会被一家模型绑定、量上去撑得住吗，七个问题逐项有做法。句子守护六道关口，公有云 / 私有化 / 混合 / 一体机部署，等保三级合规。" />
 <link rel="icon" href="logo.png" />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
 <link rel="stylesheet" href="assets/site.css?v=20260921" />
+<link rel="stylesheet" href="assets/product.css?v=20261216b" />
 <style>
   /* scoped：仅补首页设计系统未覆盖的 3 个轻量结构（面包屑 / 引用块 / 双栏 split / 能力点清单 / KPI 带）
      全部沿用 site.css 的 CSS 变量与节奏，无新配色、无新字号体系 */
@@ -25,7 +26,7 @@
     background:#fff;border:1px solid var(--line);padding:8px 15px;border-radius:999px;box-shadow:var(--shadow-soft)}
   .ep-pill .dot{width:7px;height:7px;border-radius:50%;background:var(--green);flex-shrink:0}
 
-  /* 引用块（和 Anthropic 同判断） */
+  /* 引用块 */
   .ep-quote{position:relative;max-width:920px;background:linear-gradient(180deg,#FBFCFF,var(--blue-50));
     border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:0 var(--radius) var(--radius) 0;
     padding:clamp(26px,3vw,38px) clamp(26px,3vw,40px);display:flex;gap:20px;align-items:flex-start;box-shadow:var(--shadow-soft)}
@@ -184,6 +185,18 @@
     .ep-quote{padding:20px 16px}
     .ep-card{padding:22px 18px}
   }
+  /* 第 7 张卡独占一行：左文右图 */
+  .ep-card.wide{grid-column:1/-1}
+  .ep-card.wide .ec-two{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(20px,3vw,40px);align-items:center}
+  .ep-card.wide .ec-visual{margin-top:0}
+  .ep-card.wide h3{margin-left:0}
+  .ev-ok{white-space:nowrap}
+  @media(max-width:880px){.ep-card.wide .ec-two{grid-template-columns:1fr}}
+  /* site.css 对 .sec-head h2 没有字号规则（跌回 24px），对齐同页 .sec-top h2；sub 和下方内容留出间距 */
+  .sec-head h2{font-size:clamp(28px,3.8vw,50px);font-weight:840;letter-spacing:-.035em;line-height:1.2;text-wrap:balance}
+  .sec-head{margin-bottom:clamp(24px,3vw,36px)}
+  /* 短语整体不断行（手机上也保持）：只用在 12 个字以内的短语上 */
+  .nwk{white-space:nowrap}
 </style>
 </head>
 <body>
@@ -198,31 +211,31 @@
           <a href="index.html">首页</a><span class="sep">/</span><span class="here">企业级能力</span>
         </nav>
         <span class="sec-eyebrow">生来就是企业级</span>
-        <h1>企业要的 AI，<span class="hl"><span>不是更聪明，是更可控</span></span></h1>
-        <p class="lede">TO B 要的是<strong>输出稳定、行为可审计、企业级可控</strong>。这也是 Anthropic 在 2026 年走的路。我们服务企业客户多年，结论一致。</p>
+        <h1>企业把活交给 AI 之前，<span class="hl"><span>先问这七件事</span></span></h1>
+        <p class="lede">结果稳不稳，AI 会不会乱做，出了问题查不查得到，数据会不会出去，现有系统要不要换，会不会被一家模型绑定，量上去撑不撑得住。<strong>每一件都有对应的做法和产品</strong>。</p>
         <div class="ep-pills">
-          <span class="ep-pill"><span class="dot"></span>和 Anthropic 同判断</span>
-          <span class="ep-pill"><span class="dot"></span>1000+ 企业验证</span>
+          <span class="ep-pill"><span class="dot"></span>上岗前先考试</span>
+          <span class="ep-pill"><span class="dot"></span>每一步查得到</span>
           <span class="ep-pill"><span class="dot"></span>公有云 / 私有化 / 混合 / 一体机</span>
-          <span class="ep-pill"><span class="dot"></span>100% 决策可审计</span>
+          <span class="ep-pill"><span class="dot"></span>现有系统不用换</span>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ════════ 和 Anthropic 一个判断 ════════ -->
+  <!-- ════════ 企业先问什么 ════════ -->
   <section class="sec pad">
     <div class="wrap">
       <div class="sec-head rv">
-        <span class="sec-eyebrow">和 Anthropic 一个判断</span>
-        <h2>企业上线 AI，先问的往往不是它能多聪明，而是敢不敢把活真交给它</h2>
-        <p class="sub">TO B 要的是输出稳定、行为可审计、企业级可控。这也是 Anthropic 在 2026 年走的路，更是我们 多年的判断。</p>
+        <span class="sec-eyebrow">企业上线 AI 先问什么</span>
+        <h2><span class="nwk">企业先问的，</span><span class="nwk">是敢不敢把活交给它</span></h2>
+        <p class="sub">模型有公开榜单，企业自己的 Agent 没有。它的考卷得从这家企业自己的业务里出，之后每改一版都重考一遍。</p>
       </div>
       <div class="ep-quote rv rv-d1">
         <div class="qmark">&ldquo;</div>
         <div class="qbody">
-          客户问得最多的，不是「哪个模型最强」，而是「哪个能放心接入我的系统」。
-          <small class="qcite">—— 过去一年，几乎每位客户都会提出这个问题</small>
+          哪个能放心接进我的系统？
+          <small class="qcite">企业客户在立项前最常问的一句</small>
         </div>
       </div>
     </div>
@@ -234,123 +247,122 @@
       <div class="sec-top rv">
         <div>
           <span class="sec-eyebrow">7 件事</span>
-          <h2>客户上线企业 AI 时，会问的 7 个问题，<span class="hl"><span>逐项有答案</span></span></h2>
+          <h2><span class="nwk">客户会问的 7 个问题，</span><span class="hl nwk"><span>逐项有做法</span></span></h2>
         </div>
-        <p class="sub">这些是客户在每个项目里真问过的问题，不是功能清单。每一项都讲清楚痛点，再讲我们怎么答。</p>
+        <p class="sub">每一项按同一个顺序写：客户会问什么，我们怎么做，靠哪个产品。</p>
       </div>
 
       <div class="ep-grid">
 
-        <!-- 01 可预测 -->
+        <!-- 01 结果稳不稳 -->
         <article class="ep-card rv" style="--ac:#4338CA">
-          <div class="ec-head"><span class="ec-num">01</span><span class="ec-en">可预测</span><h3>输出可重复</h3></div>
-          <span class="label">企业的真实痛点</span>
-          <p class="pain">消费场景里偶尔答错影响有限，企业场景则不可接受。生成财务摘要、起草法律文书时，同一个问题三次给出三种答案，业务无法推进。</p>
-          <span class="label">句子互动怎么做</span>
-          <p class="ours">多年带结果标注的部署数据让 Agent 行为可标定、可回归。<strong>同一个问题，每次给的回答是一致的，不是重新掷一次骰子</strong>。Anthropic 走的是模型对齐这条路，我们靠的是这些行业结果数据。</p>
+          <div class="ec-head"><span class="ec-num">01</span><span class="ec-en">句子守护</span><h3>结果稳不稳</h3></div>
+          <span class="label">客户会问</span>
+          <p class="pain">测试的时候好好的，上线碰到真实数据会不会变差。同一个问题问三次，会不会给出三种答案。</p>
+          <span class="label">我们怎么做</span>
+          <p class="ours"><strong>上线前拿企业自己的历史数据出题考试</strong>，准确率测出来再上，之后每次改动再考一遍。退款、改价、对账这类有规则的活写成程序执行，同一批数据跑几遍结果一样。</p>
           <div class="ec-visual">
-            <div class="ev-cap">同一个 query × 3</div>
-            <div class="ev-line"><span>→ 您的退款政策是 7 天无理由</span></div>
-            <div class="ev-line"><span>→ 您的退款政策是 7 天无理由</span></div>
-            <div class="ev-line"><span>→ 您的退款政策是 7 天无理由</span></div>
-            <div class="ev-note" style="text-align:right">✓ 一致</div>
+            <div class="ev-cap">回归测试 · 放行条件</div>
+            <div class="ev-line"><span>测试用例</span><span class="ev-ok">不少于 50 条</span></div>
+            <div class="ev-line"><span>通过率</span><span class="ev-ok">100% 才放行</span></div>
+            <div class="ev-line"><span>每改一版</span><span class="ev-ok">重考一遍</span></div>
+            <div class="ev-line"><span>线上错例</span><span class="ev-ok">每晚回流成用例</span></div>
           </div>
         </article>
 
-        <!-- 02 数据安全 -->
+        <!-- 02 AI 会不会乱做 -->
         <article class="ep-card rv rv-d1" style="--ac:#0D9488">
-          <div class="ec-head"><span class="ec-num">02</span><span class="ec-en">数据安全</span><h3>数据隔离</h3></div>
-          <span class="label">企业的真实痛点</span>
-          <p class="pain">内部文档、客户信息、专有数据，企业担心被模型留存并泄露给他人。企业 AI 落地，这往往是第一道门槛。</p>
-          <span class="label">句子互动怎么做</span>
-          <p class="ours"><strong>支持私有化 / 一体机部署，客户数据不出域</strong>。多租户严格隔离 + TLS 1.3 传输 + AES-256 存储 + 数据脱敏。客户数据不用于模型训练（合同里写明）。</p>
-          <div class="ec-visual">
-            <div class="ev-cap">数据流向</div>
-            <div class="ev-line"><span>企业内部&nbsp;&nbsp;→</span><span class="ev-tag-ok">私有化 Agent</span></div>
-            <div class="ev-line"><span>企业内部&nbsp;&nbsp;↛</span><span class="ev-tag-no">公网模型</span></div>
-            <div class="ev-note">✓ 数据不出域</div>
-          </div>
-        </article>
-
-        <!-- 03 行为管控 -->
-        <article class="ep-card rv" style="--ac:#14B8A6">
-          <div class="ec-head"><span class="ec-num">03</span><span class="ec-en">行为管控</span><h3>行为可管控</h3></div>
-          <span class="label">企业的真实痛点</span>
-          <p class="pain">要 AI 按公司政策回答：能说什么、不能说什么、出了事谁负责，都得事先划好红线。仅在 prompt 里写「请不要 xxx」并不可靠。</p>
-          <span class="label">句子互动怎么做</span>
-          <p class="ours">workflow 引擎里把<strong>能说什么、不能说什么</strong>提前写死，再配 5 个高合规行业策略库，不靠 prompt 软提示。金融的合规话术、政务的法规引用，AI 跨不出去。</p>
+          <div class="ec-head"><span class="ec-num">02</span><span class="ec-en">句子守护</span><h3>AI 会不会乱做</h3></div>
+          <span class="label">客户会问</span>
+          <p class="pain">能说什么、不能说什么、哪些动作不能自己做，能不能事先定好。只在提示词里写一句「请不要」，企业不放心。</p>
+          <span class="label">我们怎么做</span>
+          <p class="ours"><strong>规则写清边界，关键动作由人确认</strong>。赔付、改价、承诺这几类触发就转人工。规则按版本发布，谁在什么时候改了哪条都有记录，改错了能退回上一版。</p>
           <div class="ec-visual">
             <div class="ev-cap">行为边界</div>
             <div class="ev-line"><span>解读产品条款</span><span class="ev-ok">✓ 允许</span></div>
-            <div class="ev-line"><span>引用合规话术库</span><span class="ev-ok">✓ 允许</span></div>
-            <div class="ev-line"><span>给具体投资建议</span><span class="ev-no">✗ 拒答</span></div>
+            <div class="ev-line"><span>查订单、查物流</span><span class="ev-ok">✓ 允许</span></div>
             <div class="ev-line"><span>承诺保本保收益</span><span class="ev-no">✗ 拒答</span></div>
+            <div class="ev-line"><span>赔付、改价</span><span class="ev-no">转人工确认</span></div>
           </div>
         </article>
 
-        <!-- 04 可审计 -->
-        <article class="ep-card rv rv-d1" style="--ac:#6366F1">
-          <div class="ec-head"><span class="ec-num">04</span><span class="ec-en">可审计</span><h3>全程可审计</h3></div>
-          <span class="label">企业的真实痛点</span>
-          <p class="pain">银保监来检查、政务来巡检、客户起诉，AI 的每一次回答都得能回溯：用了哪个知识库、参考了什么 context、谁批准的版本上线。</p>
-          <span class="label">句子互动怎么做</span>
-          <p class="ours"><strong>每一次 Agent 决策可追溯</strong>：调用的知识库、用的模型、参考的上下文、决策路径、版本号，全量日志记录。金融、政务客户特别在意这一条，过得了等保三级。</p>
+        <!-- 03 出了问题查得到吗 -->
+        <article class="ep-card rv" style="--ac:#6366F1">
+          <div class="ec-head"><span class="ec-num">03</span><span class="ec-en">句子守护</span><h3>出了问题查得到吗</h3></div>
+          <span class="label">客户会问</span>
+          <p class="pain">监管来检查、客户来投诉的时候，AI 当时为什么这么答，依据是哪份资料，能不能查出来。</p>
+          <span class="label">我们怎么做</span>
+          <p class="ours"><strong>每一步怎么判的都能点开，全程留记录</strong>。每个答案带出处：哪份文件、哪一段、哪张表。金融、政务客户验收时直接查这一条。</p>
           <div class="ec-visual">
-            <div class="ev-cap">Agent 决策日志</div>
-            <div class="ev-log">[09:23:04] query → "退款 7 天"<br/>[09:23:04] kb_search → K3#FAQ#142<br/>[09:23:05] model → claude-3.5 v2.1<br/>[09:23:05] reply → "您可享 7 天无理由..."<br/>[09:23:05] log_id → AGT-2026050609234</div>
-            <div class="ev-note">✓ 全量日志归档 7 年</div>
+            <div class="ev-cap">一次回答的记录 · 示意</div>
+            <div class="ev-log">[09:23:04] 提问 → 「退款几天内可以办」<br/>[09:23:04] 取知识 → 售后政策 · 第 3 节<br/>[09:23:05] 按规则 → 退款规则 · 版本 v2.1<br/>[09:23:05] 回复 → 「7 天内无理由可退……」</div>
+            <div class="ev-note">✓ 每一步都能点开</div>
           </div>
         </article>
 
-        <!-- 05 能对接 -->
+        <!-- 04 数据会不会出去 -->
+        <article class="ep-card rv rv-d1" style="--ac:#14B8A6">
+          <div class="ec-head"><span class="ec-num">04</span><span class="ec-en">句子懂行</span><h3>数据会不会出去</h3></div>
+          <span class="label">客户会问</span>
+          <p class="pain">内部文档、客户信息、经营数据交给 AI 之后，会不会被留存，会不会被别的部门、别的企业看到。</p>
+          <span class="label">我们怎么做</span>
+          <p class="ours"><strong>支持私有化和一体机部署，数据不出企业</strong>，公司智脑可以部署在内网。企业之间数据隔离；一家公司可以配几个 Mio Tag，数据互相隔离。客户数据不用于模型训练（合同里写明）。</p>
+          <div class="ec-visual">
+            <div class="ev-cap">数据流向</div>
+            <div class="ev-line"><span>企业资料&nbsp;&nbsp;→</span><span class="ev-tag-ok">内网里的公司智脑</span></div>
+            <div class="ev-line"><span>企业资料&nbsp;&nbsp;×</span><span class="ev-tag-no">企业之外</span></div>
+            <div class="ev-note">✓ 数据不出企业</div>
+          </div>
+        </article>
+
+        <!-- 05 现有系统要不要换 -->
         <article class="ep-card rv" style="--ac:#14B8A6">
-          <div class="ec-head"><span class="ec-num">05</span><span class="ec-en">能对接</span><h3>对接现有系统</h3></div>
-          <span class="label">企业的真实痛点</span>
-          <p class="pain">AI 不能孤立运行，得接客户已有的 CRM、工单、知识库、订单系统。Agent 上岗第一天就要能查到客户的真实数据，不然就是摆设。</p>
-          <span class="label">句子互动怎么做</span>
-          <p class="ours"><strong>多年 IM 通道适配 + 企业 CRM / 工单 / 知识库直连</strong>。11 个 IM 通道，加主流企业系统的对接经验。Agent 上岗即接管真实业务流，而非闲置空转。</p>
+          <div class="ec-head"><span class="ec-num">05</span><span class="ec-en">句子 CLI</span><h3>现有系统要不要换</h3></div>
+          <span class="label">客户会问</span>
+          <p class="pain">CRM、ERP、工单、订单系统已经用了很多年。上 AI 要不要先换系统，没有接口的老系统怎么办。</p>
+          <span class="label">我们怎么做</span>
+          <p class="ours"><strong>不换。给智能体一个授权账号，按权限读写企业现有的业务系统</strong>。一个应用转成一个 CLI，做好一个，所有 Agent 都能调。默认只读，每一步留痕，授权随时能收回。</p>
           <div class="ec-visual">
             <div class="ev-cap">系统对接</div>
-            <div class="ev-grid3"><div class="ev-chip">CRM</div><div class="ev-chip">工单</div><div class="ev-chip">订单</div></div>
+            <div class="ev-grid3"><div class="ev-chip">CRM</div><div class="ev-chip">ERP</div><div class="ev-chip">工单</div></div>
             <div class="ev-arrow">↕</div>
-            <div class="ev-hub">句子互动 Agent</div>
+            <div class="ev-hub">句子 CLI · 授权账号</div>
             <div class="ev-arrow">↕</div>
-            <div class="ev-grid5"><div class="ev-mini">微</div><div class="ev-mini">红</div><div class="ev-mini">抖</div><div class="ev-mini">飞</div><div class="ev-mini">+</div></div>
+            <div class="ev-grid3"><div class="ev-chip">Mio Tag</div><div class="ev-chip">业务 Agent</div><div class="ev-chip">Mio</div></div>
           </div>
         </article>
 
-        <!-- 06 可规模化 -->
+        <!-- 06 会不会被一家模型绑定 -->
         <article class="ep-card rv rv-d1" style="--ac:#4338CA">
-          <div class="ec-head"><span class="ec-num">06</span><span class="ec-en">可规模化</span><h3>规模化</h3></div>
-          <span class="label">企业的真实痛点</span>
-          <p class="pain">许多公司的 AI 止步于试点：demo 能跑通，扩到几千客户、几十种业务场景就崩溃。企业 AI 必须从第一天就规划稳定运行。</p>
-          <span class="label">句子互动怎么做</span>
-          <p class="ours"><strong>1000+ 大型企业客户验证过的部署能力</strong>，在生产环境跑了多年，不是 demo。从单一场景到多职能 Agent 矩阵，从一个客户的私域到集团央企的多租户隔离，都跑得通。</p>
+          <div class="ec-head"><span class="ec-num">06</span><span class="ec-en">智能体引擎</span><h3>会不会被一家模型绑定</h3></div>
+          <span class="label">客户会问</span>
+          <p class="pain">模型涨价、出故障、监管要求变了怎么办。有的企业要求数据不出境，只能用国产模型。</p>
+          <span class="label">我们怎么做</span>
+          <p class="ours"><strong>自研智能体引擎接入 100+ 国内外主流模型，不绑定任何一家</strong>。切模型之前先拿同一套题考一遍。判断类的环节用小模型，生成类的环节用快模型。</p>
           <div class="ec-visual">
-            <div class="ev-cap">部署规模</div>
-            <div class="ev-stat"><span>大型企业客户</span><b>1000+</b></div>
-            <div class="ev-stat"><span>覆盖高合规行业</span><b>5 大</b></div>
-            <div class="ev-stat"><span>日均处理消息</span><b>200 万 +</b></div>
-            <div class="ev-stat"><span>公有云服务可用性</span><b class="g">99.9%</b></div>
+            <div class="ev-cap">模型怎么选</div>
+            <div class="ev-line"><span>国产模型</span><span class="ev-ok">✓ 可切换</span></div>
+            <div class="ev-line"><span>海外模型</span><span class="ev-ok">✓ 可切换</span></div>
+            <div class="ev-line"><span>私有部署的模型</span><span class="ev-ok">✓ 可切换</span></div>
+            <div class="ev-line"><span>切换之前</span><span class="ev-ok">同一套题先考一遍</span></div>
           </div>
         </article>
 
-        <!-- 07 不锁模型 -->
-        <article class="ep-card rv" style="--ac:#0D9488">
-          <div class="ec-head"><span class="ec-num">07</span><span class="ec-en">不锁模型</span><h3>不绑死单一模型</h3></div>
-          <span class="label">企业的真实痛点</span>
-          <p class="pain">企业不愿绑定单一供应商。这个月用 GPT，下个月想切到智谱，年底可能改用 DeepSeek。模型涨价、出现故障、遭遇监管，任何一项都会让企业陷入被动。</p>
-          <span class="label">句子互动怎么做</span>
-          <p class="ours"><strong>底层不绑死任何一家模型</strong>：DeepSeek、智谱、Qwen、文心一言、GPT 都能换。客户可按场景选择模型，依据价格与性能随时切换。</p>
-          <div class="ec-visual">
-            <div class="ev-cap">模型矩阵</div>
-            <div class="ev-models">
-              <div class="ev-model"><span>DeepSeek-V3</span><span class="on">●</span></div>
-              <div class="ev-model"><span>智谱 GLM-4</span><span class="on">●</span></div>
-              <div class="ev-model"><span>Qwen 3</span><span class="on">●</span></div>
-              <div class="ev-model"><span>文心 5.0</span><span class="on">●</span></div>
-              <div class="ev-model"><span>GPT-5</span><span class="on">●</span></div>
-              <div class="ev-model more">+ 100 种</div>
+        <!-- 07 量上去撑得住吗 -->
+        <article class="ep-card wide rv" style="--ac:#0D9488">
+          <div class="ec-head"><span class="ec-num">07</span><span class="ec-en">全套产品</span><h3>量上去撑得住吗</h3></div>
+          <div class="ec-two">
+            <div>
+              <span class="label">客户会问</span>
+              <p class="pain">试点能跑通，扩到更多客户、更多业务场景之后还稳不稳。</p>
+              <span class="label">我们怎么做</span>
+              <p class="ours"><strong>1000+ 企业客户每天在生产环境里跑</strong>。新版本先放 5%，再到 20%、50%、100%，每一档都和老版本比，达标才放下一档。</p>
+            </div>
+            <div class="ec-visual">
+              <div class="ev-cap">在跑的规模</div>
+              <div class="ev-stat"><span>企业客户</span><b>1000+</b></div>
+              <div class="ev-stat"><span>重点领域</span><b>5 个</b></div>
+              <div class="ev-stat"><span>新版本放量</span><b class="g">5% → 100%</b></div>
             </div>
           </div>
         </article>
@@ -359,33 +371,32 @@
     </div>
   </section>
 
-  <!-- ════════ 自研引擎 ════════ -->
-  <section class="sec pad">
+  <!-- ════════ 句子守护 · 六道关口 ════════ -->
+  <section class="sec pad" id="gates">
     <div class="wrap">
       <div class="sec-top rv">
         <div>
-          <span class="sec-eyebrow">自研引擎</span>
-          <h2>成本和交付周期压下来，<span class="hl"><span>才扩得起来</span></span></h2>
+          <span class="sec-eyebrow">句子守护</span>
+          <h2><span class="nwk">每个 Agent 上线，</span><span class="hl nwk"><span>都要过六道关口</span></span></h2>
         </div>
-        <p class="sub">AI 员工要能上岗、能复制、还得算得过账。自研 Token 成本控制引擎和 Agent 工厂 2.0，对的就是企业最担心的两件事：烧钱、上线慢。</p>
+        <p class="sub">前四道在上线前，后两道在上线后。每改一版，六道关口重走一遍。</p>
       </div>
-      <div class="ep-eng">
-        <div class="ep-eng-card rv" style="--ac:#4338CA">
-          <div class="v">↓ 87%</div>
-          <h4>大模型调用成本</h4>
-          <p>自研 Token 成本控制引擎 + 按任务分层做模型路由，把大模型调用成本降低约 87%。</p>
-        </div>
-        <div class="ep-eng-card rv rv-d1" style="--ac:#0D9488">
-          <div class="v">↓ 70%</div>
-          <h4>AI 员工定制交付周期</h4>
-          <p>Agent 工厂 2.0 的 SOP 模板化能力，让 AI 员工定制与交付周期缩短约 70%。</p>
-        </div>
-        <div class="ep-eng-card rv rv-d2" style="--ac:#14B8A6">
-          <div class="v">↑ 30–40%</div>
-          <h4>客户转化率</h4>
-          <p>在销售与服务场景，AI 员工帮客户把转化率提升约 30%—40%。</p>
+      <div class="pp-cards c3">
+        <div class="pp-card rv"><small>第一关 · 上线前</small><h3>AI 生成测试用例</h3><p>读懂业务场景和企业的历史数据，几分钟生成上百条用例。</p></div>
+        <div class="pp-card rv rv-d1"><small>第二关 · 上线前</small><h3>批量验收</h3><p>设好轮数和并发跑多轮，逐条判断回复对不对，找出单轮测不出的问题。</p></div>
+        <div class="pp-card rv rv-d2"><small>第三关 · 上线中</small><h3>灰度测试</h3><p>只让指定的会话进新版本，其余保持原版本，有问题可以切回。</p></div>
+        <div class="pp-card rv"><small>第四关 · 放行前</small><h3>回归测试</h3><p>用例不少于 50 条，通过率 100% 才放行。</p></div>
+        <div class="pp-card rv rv-d1"><small>第五关 · 上线后</small><h3>AI 工单</h3><p>用户点踩就生成工单，推给负责的 FDE，跟到解决并回执。</p></div>
+        <div class="pp-card rv rv-d2"><small>第六关 · 上线后</small><h3>AI 质检</h3><p>线上对话批量抽检，发现的问题转成错例，每晚回流成新的测试用例。</p></div>
+      </div>
+      <div class="pp-rows">
+        <div class="pp-row rv">
+          <div class="pp-row-tx"><span class="n">放量</span><h3>新版本和老版本并排跑</h3><p>新版本只放一部分流量，和老版本同时跑，逐环节比转人工率、客诉和转化。数据掉了，掉在哪一步看得清。</p><ul class="pp-list"><li>5%、20%、50%、100%，一档一档放</li><li>每一档都和老版本比，达标才放下一档</li><li>没达标就停在这一档</li></ul></div>
+          <div class="pp-row-art"><img class="pp-shot" src="assets/product-shots/shouhu-v-gray.webp" alt="句子守护灰度发布：新旧版本输出并排对比" width="1600" height="715" loading="lazy" decoding="async" /><div class="pp-cap">示意图 · 演示数据</div></div>
         </div>
       </div>
+      <div class="pp-note rv"><b>试答模式：AI 先不上线，和人并排答。</b>同一个问题，人照常回客户，AI 在后台也答一遍，两份并排比，AI 的回答不发出去。比过一段时间，企业再决定要不要让它上线。</div>
+      <a class="pp-more" href="products/shouhu.html">了解句子守护 →</a>
     </div>
   </section>
 
@@ -396,12 +407,12 @@
         <div class="ep-split-text">
           <span class="sec-eyebrow">部署模式</span>
           <h3>四种部署模式，按合规要求任选</h3>
-          <p>不同行业对部署模式要求不同：电商客户用公有云即可，金融政务客户要私有化或一体机交付。我们四种模式都跑得通，按客户合规要求选。</p>
+          <p>不同企业对部署的要求不同：多数企业用公有云即可，金融、司法政务客户要私有化或一体机交付。四种模式都有客户在用，按合规要求选。</p>
           <ul class="ep-list">
-            <li><strong>公有云</strong>：开箱即用，适合电商 / 教育 / 互联网</li>
-            <li><strong>私有化部署</strong>：数据不出域，部署在客户自己的机房或专有云，适合金融 / 政务 / 大型央企</li>
+            <li><strong>公有云</strong>：开箱即用，适合对部署没有特殊要求的企业</li>
+            <li><strong>私有化部署</strong>：数据不出企业，部署在客户自己的机房或专有云，适合金融、司法政务和大型央企</li>
             <li><strong>混合部署</strong>：模型在客户私有云，控制台在公有云，兼顾合规和运维便利</li>
-            <li><strong>一体机交付</strong>：软硬件一体预装，离线即用，适合等保四级、央企总部、绝密场景</li>
+            <li><strong>一体机交付</strong>：软硬件一体预装，离线即用，适合等保四级、央企总部这类对隔离要求高的场景</li>
             <li><strong>多租户隔离</strong>：集团客户子公司之间数据严格隔离，权限按组织架构分发</li>
           </ul>
         </div>
@@ -409,9 +420,9 @@
           <div class="epp-cap">部署架构选项</div>
           <div class="ep-dep">
             <div class="ep-dep-row b"><b>公有云</b><span>5 分钟开通，开箱即用</span></div>
-            <div class="ep-dep-row o"><b>私有化 · 客户机房</b><span>数据不出域，金融政务级合规</span></div>
+            <div class="ep-dep-row o"><b>私有化 · 客户机房</b><span>数据不出企业，金融政务级合规</span></div>
             <div class="ep-dep-row g"><b>混合 · 模型私有 + 平台公有云</b><span>兼顾合规和运维便利</span></div>
-            <div class="ep-dep-row p"><b>一体机 · 软硬件一体交付</b><span>离线即用，等保四级 / 绝密场景</span></div>
+            <div class="ep-dep-row p"><b>一体机 · 软硬件一体交付</b><span>离线即用，适合对隔离要求高的场景</span></div>
           </div>
         </div>
       </div>
@@ -425,7 +436,7 @@
         <div class="ep-split-text">
           <span class="sec-eyebrow">安全与合规</span>
           <h3>从底层就为企业级合规设计</h3>
-          <p>合规不是上线之后再补，架构第一天就在做数据隔离、行为审计、权限分发。</p>
+          <p>数据隔离、行为审计、权限分发，在架构设计的第一天就做进去了。</p>
           <ul class="ep-list">
             <li>数据加密：传输 TLS 1.3 + 存储 AES-256</li>
             <li>权限管理：RBAC + 细粒度数据权限</li>
@@ -454,14 +465,14 @@
     <div class="wrap">
       <div class="sec-head rv">
         <span class="sec-eyebrow">结果</span>
-        <h2>已经验证过的企业级部署能力</h2>
-        <p class="sub">1000+ 大型企业 多年的部署积累，不是 demo。</p>
+        <h2>已经在生产环境里跑着</h2>
+        <p class="sub">能源制造业、消费品零售、金融、司法政务、企业职能，五个领域都有在跑或在做的 AI 员工。</p>
       </div>
       <div class="ep-kpis rv rv-d1">
-        <div class="ep-kpi"><div class="v">1000+</div><div class="l">大型企业客户</div></div>
-        <div class="ep-kpi"><div class="v">5 个</div><div class="l">高合规高垂直行业</div></div>
-        <div class="ep-kpi"><div class="v">100%</div><div class="l">Agent 决策可追溯</div></div>
-        <div class="ep-kpi"><div class="v">99.9%</div><div class="l">公有云服务可用性</div></div>
+        <div class="ep-kpi"><div class="v">1000+</div><div class="l">企业客户</div></div>
+        <div class="ep-kpi"><div class="v">5 个</div><div class="l">重点领域</div></div>
+        <div class="ep-kpi"><div class="v">6 道</div><div class="l">上线关口</div></div>
+        <div class="ep-kpi"><div class="v">100+</div><div class="l">可切换的模型</div></div>
       </div>
     </div>
   </section>
@@ -471,7 +482,7 @@
     <div class="wrap cta-inner">
       <div class="rv">
         <h2>把 AI 员工<br/>装进你的<span class="acc">合规边界内</span>。</h2>
-        <p class="sub">从一个 AI 角色起步，逐步扩展到多个 Agent。简单角色最快 1 天上岗，复杂角色 90 天。</p>
+        <p class="sub">先在一个岗位上跑通，再扩到更多岗位。最快 1 天，从立项到员工上岗。</p>
         <div class="cta-actions">
           <button type="button" class="btn btn-blue btn-lg ar-host" onclick="openContact('企业级·底部CTA·预约演示')">
             预约演示
@@ -480,9 +491,9 @@
         </div>
       </div>
       <div class="cta-stats">
-        <div class="cta-stat rv" style="--ac:#4338CA"><div class="csv">1000+</div><div class="csl">大型企业客户验证过的部署能力</div></div>
-        <div class="cta-stat rv rv-d1" style="--ac:#14B8A6"><div class="csv">100%</div><div class="csl">Agent 决策可追溯，过得了等保三级</div></div>
-        <div class="cta-stat rv rv-d2" style="--ac:#6366F1"><div class="csv">99.9%</div><div class="csl">公有云服务可用性</div></div>
+        <div class="cta-stat rv" style="--ac:#4338CA"><div class="csv">1000+</div><div class="csl">企业客户每天在生产环境里跑</div></div>
+        <div class="cta-stat rv rv-d1" style="--ac:#14B8A6"><div class="csv">6 道关口</div><div class="csl">每个 Agent 考过再上岗，每改一版重考</div></div>
+        <div class="cta-stat rv rv-d2" style="--ac:#6366F1"><div class="csv">4 种部署</div><div class="csl">公有云、私有化、混合、一体机</div></div>
       </div>
     </div>
   </section>
@@ -490,6 +501,6 @@
 </main>
 <div id="site-footer"></div>
 <script>window.SITE_REL='';window.PAGE_CTX={entity:'enterprise',type:'page',title:'企业级能力'};</script>
-<script src="assets/site.js?v=20261216b"></script>
+<script src="assets/site.js?v=20261217"></script>
 </body>
 </html>

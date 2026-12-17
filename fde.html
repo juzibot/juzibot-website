@@ -3,11 +3,12 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-<title>FDE 交付结果 · 对结果负责的工程师 | 句子互动</title>
-<meta name="description" content="FDE（Forward Deployed Engineer，前线部署工程师）是前移到客户业务现场的工程师团队。不只装软件，对客户的业务结果负责：先搞懂这门生意，按结果交付，把现场踩出来的能力回流成产品。" />
+<title>FDE 交付结果 · 对客户业务指标负责 | 句子互动</title>
+<meta name="description" content="FDE（Forward Deployed Engineer，前线部署工程师）是句子互动 2023 年组建的交付团队，对客户的业务指标负责。从启动会到上线运营是同一个人；AgentCamp 两天让客户在自己的数据上看到结果；现场做出来的做法做回产品里。" />
 <link rel="icon" href="logo.png" />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
 <link rel="stylesheet" href="assets/site.css?v=20260921" />
+<link rel="stylesheet" href="assets/product.css?v=20261216b" />
 <style>
   /* scoped：仅补 site.css 未覆盖的轻量结构（面包屑 / 引用块 / 对照表 / 双栏 split / 能力点清单 / 链接行 / 双人卡）
      全部沿用 site.css 的 CSS 变量与节奏，无新配色、无新字号体系，与 enterprise.html / 首页同色同令牌 */
@@ -45,7 +46,7 @@
   .fde-cmp .cmp-c.l{color:var(--ink-2)}
   .fde-cmp .cmp-c.r{color:var(--ink);background:#FBFCFF}
 
-  /* 双人卡（Echo / Delta） */
+  /* 双卡（现场 / 产品） */
   .fde-duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,1.6vw,18px);max-width:1000px}
   .duo-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(24px,2.6vw,30px);
     box-shadow:var(--shadow-soft);transition:transform .4s var(--ease),box-shadow .4s var(--ease),border-color .4s var(--ease)}
@@ -140,7 +141,7 @@
   .sec-head .sub.fde-def{text-wrap:balance;max-width:50ch}
   @media(max-width:760px){.sec-head .sub.fde-def .db{display:none}}
 
-  /* —— Echo/Delta 双人卡：渐变底 + 图标 + 代号右对齐胶囊 + 顶部彩条 —— */
+  /* —— 双卡：渐变底 + 图标 + 代号右对齐胶囊 + 顶部彩条 —— */
   .fde-duo{max-width:1040px;gap:clamp(16px,2vw,24px)}
   .duo-card{position:relative;overflow:hidden;border-radius:16px;
     padding:clamp(26px,3vw,34px) clamp(24px,2.6vw,30px);
@@ -194,6 +195,31 @@
     .hv-scene{padding:15px 16px}
     .hv-step{padding:12px 13px;font-size:13px;min-height:44px}
   }
+  /* —— 三列对照表（岗位 / 对什么负责 / 什么时候算完）：手机上也保持三列 —— */
+  .fde-cmp.c3{max-width:860px}
+  .fde-cmp.c3 .cmp-row{grid-template-columns:.8fr 1fr 1fr}
+  .fde-cmp.c3 .cmp-row.me .cmp-c{background:var(--blue-50);color:var(--blue);font-weight:800}
+  .fde-cmp.c3 .cmp-h.l,.fde-cmp.c3 .cmp-c.l{border-bottom:0}
+  /* —— 十个问题 —— */
+  .q10{display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(12px,1.4vw,16px);margin-top:clamp(28px,3.4vw,44px)}
+  .q10-i{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 18px 19px;box-shadow:var(--shadow-soft);min-width:0}
+  .q10-n{display:block;font-family:var(--mono);font-size:12px;font-weight:800;letter-spacing:.08em;color:var(--blue);margin-bottom:8px}
+  .q10-i b{display:block;font-size:16.5px;font-weight:820;letter-spacing:-.01em;color:var(--ink)}
+  .q10-i p{font-size:13.5px;line-height:1.6;color:var(--ink-2);margin-top:6px}
+  .pp-card .who{margin-top:14px;padding-top:12px;border-top:1px dashed var(--line);font-size:13.5px}
+  .pp-card .who b{display:block;font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;color:var(--blue);margin-bottom:3px}
+  #fde-q10 .sec-top .sub{max-width:44ch}
+  @media(max-width:1000px){.q10{grid-template-columns:repeat(3,1fr)}}
+  @media(max-width:900px){.fde-cmp.c3 .cmp-row{grid-template-columns:.8fr 1fr 1fr}}
+  @media(max-width:640px){
+    .q10{grid-template-columns:1fr 1fr;gap:10px}
+    .q10-i{padding:14px 14px 15px}
+    .q10-i b{font-size:15.5px}
+    .fde-cmp.c3 .cmp-h,.fde-cmp.c3 .cmp-c{padding:11px 12px;font-size:13px}
+  }
+  .nwk{white-space:nowrap}
+  .sec-head{margin-bottom:clamp(24px,3vw,36px)}
+  .hv-grid{align-items:center}
 </style>
 </head>
 <body>
@@ -208,160 +234,169 @@
           <a href="index.html">首页</a><span class="sep">/</span><span class="here">FDE 交付结果</span>
         </nav>
         <span class="sec-eyebrow">FDE · 我们怎么交付</span>
-        <h1><span class="nw">一支<span class="hl"><span>对结果负责</span></span>的</span> <span class="nw">FDE 团队</span></h1>
-        <p class="lede">传统软件交付完就结束，用得好不好是客户自己的事。句子互动派出的是 FDE（<strong>Forward Deployed Engineer，前线部署工程师</strong>），前移到客户业务现场：先理解客户的业务，再按业务结果交付；现场积累的能力会回流到产品中。</p>
+        <h1><span class="nw">对客户<span class="hl"><span>业务指标</span></span>负责的</span> <span class="nw">FDE 团队</span></h1>
+        <p class="lede">FDE（<strong>Forward Deployed Engineer，前线部署工程师</strong>）是句子互动 2023 年组建的交付团队。他们带着六个产品基建到客户业务现场，把业务 Agent 搭出来，接上现有系统，在客户自己的数据上跑通。客户的业务指标没动，这件活就没干完。</p>
         <div class="fde-pills">
-          <span class="fde-pill"><span class="dot"></span>前移到客户现场</span>
-          <span class="fde-pill"><span class="dot"></span>对业务结果负责</span>
-          <span class="fde-pill"><span class="dot"></span>按结果交付</span>
-          <span class="fde-pill"><span class="dot"></span>能力回流产品</span>
+          <span class="fde-pill"><span class="dot"></span>2023 年组建</span>
+          <span class="fde-pill"><span class="dot"></span>对业务指标负责</span>
+          <span class="fde-pill"><span class="dot"></span>启动会到上线运营，同一个人</span>
+          <span class="fde-pill"><span class="dot"></span>现场的做法做回产品</span>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ════════ FDE 是什么 · 对照表 ════════ -->
+  <!-- ════════ FDE 对什么负责 · 对照表 ════════ -->
   <section class="sec pad">
     <div class="wrap">
       <div class="sec-head rv">
-        <span class="sec-eyebrow">FDE 是什么</span>
-        <h2><span class="nw">把工程师派到客户现场，</span><span class="nw">对结果负责</span></h2>
-        <p class="sub fde-def">FDE，Forward Deployed Engineer（前线部署工程师），<br class="db">是前移到客户业务现场的工程师。不止于交付软件，而是与客户一起理解业务，让 AI 真正在其中产出结果。</p>
+        <span class="sec-eyebrow">FDE 对什么负责</span>
+        <h2><span class="nw">指标不动，</span><span class="nw">活就没干完</span></h2>
+        <p class="sub fde-def">传统软件和实施的做法里，每个岗位各管一段，交出去就算完成。FDE 管的是一个客户身上的真实结果。</p>
       </div>
-      <div class="fde-cmp rv rv-d1" style="margin:0 auto">
+      <div class="fde-cmp c3 rv rv-d1" style="margin:0 auto">
         <div class="cmp-row">
-          <div class="cmp-h l">普通产品工程师</div>
-          <div class="cmp-h r">FDE</div>
+          <div class="cmp-h l">岗位</div>
+          <div class="cmp-h l">对什么负责</div>
+          <div class="cmp-h l">什么时候算完</div>
         </div>
         <div class="cmp-row">
-          <div class="cmp-c l">关心「一个能力，给很多客户」</div>
-          <div class="cmp-c r">关心「一个客户，很多能力」</div>
+          <div class="cmp-c l">产品</div>
+          <div class="cmp-c l">产品规划</div>
+          <div class="cmp-c l">功能上线</div>
         </div>
         <div class="cmp-row">
-          <div class="cmp-c l">交一套搭好的流程，就算完</div>
-          <div class="cmp-c r">对客户的业务结果负责，结果没出来不算完</div>
+          <div class="cmp-c l">售前</div>
+          <div class="cmp-c l">签单</div>
+          <div class="cmp-c l">合同签完</div>
         </div>
         <div class="cmp-row">
-          <div class="cmp-c l">在公司里写通用功能</div>
-          <div class="cmp-c r">写两头的代码：现场的定制，抽回产品的标准能力</div>
+          <div class="cmp-c l">实施</div>
+          <div class="cmp-c l">验收</div>
+          <div class="cmp-c l">验收通过</div>
+        </div>
+        <div class="cmp-row">
+          <div class="cmp-c l">客户成功</div>
+          <div class="cmp-c l">续约</div>
+          <div class="cmp-c l">客户续约</div>
+        </div>
+        <div class="cmp-row me">
+          <div class="cmp-c r">FDE</div>
+          <div class="cmp-c r">客户的业务指标</div>
+          <div class="cmp-c r">指标动了才算完</div>
         </div>
       </div>
+      <p class="fde-duo-note rv rv-d2" style="border-top:0;padding-top:0">每交接一次，客户讲过的业务背景就丢一些。所以从启动会到上线运营，是同一个 FDE 跟到底。</p>
     </div>
   </section>
 
-  <!-- ════════ FDE 怎么干 · 四步方法 ════════ -->
-  <section class="sec pad" id="fde-how">
-    <div class="wrap">
-      <div class="sec-top rv">
-        <div>
-          <span class="sec-eyebrow">FDE 怎么干</span>
-          <h2><span class="nw">贴着客户的业务跑，</span><span class="nw"><span class="hl"><span>把脏活在现场解决</span></span></span></h2>
-        </div>
-        <p class="sub">AI 落地的难点从来不是模型，而是客户各不相同的真实业务。FDE 正是去解决这一部分。</p>
-      </div>
-      <div class="fde-flow">
-        <div class="fde-grid">
-          <div class="fde-card k1 rv">
-            <div class="fde-hd"><span class="fde-ic"><i class="fa-solid fa-magnifying-glass-chart"></i></span><div class="fde-num">01</div></div>
-            <h4>先搞懂这门生意</h4>
-            <p>不是先装软件，而是先与客户梳理清楚业务、流程与症结。AI 要承接的工作，必须先有人真正理解。</p>
-          </div>
-          <div class="fde-card k2 rv rv-d1">
-            <div class="fde-hd"><span class="fde-ic"><i class="fa-solid fa-handshake"></i></span><div class="fde-num">02</div></div>
-            <h4>对结果负责</h4>
-            <p>按结果交付，衡量标准是客户的转化和人效有没有改善。</p>
-          </div>
-          <div class="fde-card k3 rv rv-d2">
-            <div class="fde-hd"><span class="fde-ic"><i class="fa-solid fa-arrows-rotate"></i></span><div class="fde-num">03</div></div>
-            <h4>能力回流产品</h4>
-            <p>在一个客户现场踩出来的能力，抽象成产品里的标准能力，下一个客户起步就用得上。做一次，卖多次。</p>
-          </div>
-          <div class="fde-card k4 rv rv-d3">
-            <div class="fde-hd"><span class="fde-ic"><i class="fa-solid fa-user-group"></i></span><div class="fde-num">04</div></div>
-            <h4>不一定是工程师</h4>
-            <p>FDE 不限于会写代码的人，很多最好的 FDE 不写代码。真正重要的是理解业务、肯往一线钻，技术背景只是其次。</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ════════ Echo / Delta · 两种人搭班子 ════════ -->
-  <section class="sec pad">
-    <div class="wrap">
-      <div class="sec-top rv">
-        <div>
-          <span class="sec-eyebrow">FDE 由两种人搭班子</span>
-          <h2><span class="nw">Echo 懂行业，</span><span class="nw"><span class="hl warm"><span>Delta 写代码</span></span></span></h2>
-        </div>
-        <p class="sub">FDE 不是一个全才，而是两种能力的组合。后方还有产品团队，把现场的粗糙定制抽象成可复用的标准产品。</p>
-      </div>
-      <div class="fde-duo rv rv-d1" style="margin:0 auto">
-        <div class="duo-card b">
-          <div class="duo-hd"><span class="duo-ic"><i class="fa-solid fa-compass"></i></span><h4>懂行业</h4><span class="duo-tag">ECHO</span></div>
-          <p>钻进客户的生意里，找出真正该解决的问题。FDE 进场的第一件事不是写代码，是把这门生意先搞清楚。</p>
-        </div>
-        <div class="duo-card o">
-          <div class="duo-hd"><span class="duo-ic"><i class="fa-solid fa-code"></i></span><h4>写代码</h4><span class="duo-tag">DELTA</span></div>
-          <p>快速把现场需要的东西搭出来。Echo 定义问题，Delta 当场实现，两人扎进同一个客户。</p>
-        </div>
-      </div>
-      <p class="fde-duo-note rv rv-d2">现场踩出来的粗糙定制，后方产品团队再抽象成能跑 5–10 个客户的标准能力。上一个客户踩的坑，成了下一个 FDE 进场的杠杆。</p>
-    </div>
-  </section>
-
-  <!-- ════════ 全球验证过的模式 ════════ -->
-  <section class="sec pad">
-    <div class="wrap">
-      <div class="sec-head rv">
-        <span class="sec-eyebrow">全球验证过的模式</span>
-        <h2>FDE，我们 2023 年就在做</h2>
-        <p class="sub">FDE 由 Palantir 首创，如今 OpenAI、Anthropic、谷歌云等都在组建 FDE 团队，把 AI 真正落进企业。句子互动被中国客户逼着，从 2023 年起就按结果交付。</p>
-      </div>
-      <p class="fde-cite rv rv-d1">想了解我们这三年怎么走过来的？<a href="https://rui.juzi.bot/thought/2026-06-04-pe-to-fde.html" target="_blank">读创始人的完整复盘 →</a></p>
-    </div>
-  </section>
-
-  <!-- ════════ 从高价值场景切入 · 场景选择台 ════════ -->
+  <!-- ════════ AgentCamp · 两天看到结果 ════════ -->
   <section class="sec pad">
     <div class="wrap">
       <div class="hv-band rv">
         <div class="hv-head">
-          <span class="sec-eyebrow">从高价值场景切入</span>
-          <h3>先从最影响业绩的场景做起</h3>
-          <p class="hv-lede">AI 客服降本，AI 销售增收。FDE 进场的第一步，是帮客户找到对收入影响最大的场景。同一套底层能力，用在销售环节的价值，往往高于客服。</p>
+          <span class="sec-eyebrow">AgentCamp</span>
+          <h3>两天，在客户自己的数据上看到结果</h3>
+          <p class="hv-lede">客户听过很多方案和演示。AgentCamp 让客户带着数据来，先在自己的业务上看到 AI 员工干活，再决定下一步。</p>
         </div>
         <div class="hv-grid">
           <div class="hv-scenes">
             <div class="hv-scene t">
-              <span class="hv-ic"><i class="fa-solid fa-headset"></i></span>
-              <div class="hv-scene-t"><b>AI 客服</b>：接住所有进线，把服务成本降下来</div>
+              <span class="hv-ic"><i class="fa-solid fa-database"></i></span>
+              <div class="hv-scene-t"><b>客户带数据来</b>：客户的人动手，行业顾问和 FDE 在旁边陪着梳理岗位、搭建、考试</div>
             </div>
             <div class="hv-scene o">
-              <span class="hv-ic"><i class="fa-solid fa-chart-line"></i></span>
-              <div class="hv-scene-t"><b>AI 销售</b>：从建联到成交全程接管，直接带来增长</div>
+              <span class="hv-ic"><i class="fa-solid fa-user-check"></i></span>
+              <div class="hv-scene-t"><b>两天做出一个 AI 员工</b>：拿客户的历史数据考过，能上岗</div>
             </div>
-            <div class="hv-rule"><i class="fa-solid fa-route"></i>优先从高价值场景切入，再逐步向外扩展</div>
-            <div class="hv-rule"><i class="fa-solid fa-bullseye"></i>按结果交付：以业务结果的产出为准</div>
+            <div class="hv-rule"><i class="fa-solid fa-box-open"></i>带走三样：一个能上岗的 AI 员工、一份实施计划、一份业务本体草稿</div>
+            <div class="hv-rule"><i class="fa-solid fa-bullseye"></i>做过的例子：一家央企的财务清账，不到 4 小时出原型</div>
           </div>
           <aside class="hv-steps">
-            <div class="hv-cap">FDE 进场 · 如何选择场景</div>
-            <div class="hv-step"><span class="hn">1</span><span>先理清业务，找到最影响收入的环节</span></div>
-            <div class="hv-step"><span class="hn">2</span><span>从高价值场景切入，跑出可量化的结果</span></div>
-            <div class="hv-step key"><span class="hn">3</span><span>按结果交付，对客户的业绩增长负责</span></div>
+            <div class="hv-cap">AgentCamp · 怎么安排</div>
+            <div class="hv-step"><span class="hn">1</span><span>开营前两周：人、数据、用例、业务本体、环境五件事备齐</span></div>
+            <div class="hv-step"><span class="hn">2</span><span>现场两天：梳理岗位，搭出 AI 员工，拿历史数据考</span></div>
+            <div class="hv-step key"><span class="hn">3</span><span>展示日：管理层看结果，当场定下一步</span></div>
           </aside>
         </div>
-        <p class="hv-note">这也是 FDE 与单纯卖软件的根本区别：软件交付即结束，而 FDE 在客户业绩增长之后才获得收入。利益一致，才会有人把繁重的落地工作做到底。</p>
+        <p class="hv-note">AgentCamp 之后是两周试点：先定指标、测基线，再接系统、导入知识、拿历史数据考，然后在真实业务里跑几天。达标了再扩到更多岗位和部门。 <a href="agentcamp.html" style="color:var(--blue);font-weight:700;white-space:nowrap">了解 AgentCamp →</a></p>
       </div>
     </div>
   </section>
 
-  <!-- ════════ 收尾 punch ════════ -->
+  <!-- ════════ 接项目之前 · 十个问题 ════════ -->
+  <section class="sec pad" id="fde-q10">
+    <div class="wrap">
+      <div class="sec-top rv">
+        <div>
+          <span class="sec-eyebrow">接项目之前</span>
+          <h2><span class="nw">十个问题，</span><span class="nw"><span class="hl"><span>启动会上逐条问清</span></span></span></h2>
+        </div>
+        <p class="sub">启动会现场一条条过，写下来双方确认。客户暂时答不上来的，就是这个项目的风险点。</p>
+      </div>
+      <div class="q10">
+        <div class="q10-i rv"><span class="q10-n">01</span><b>成功标准</b><p>看哪个指标，到多少算成功</p></div>
+        <div class="q10-i rv"><span class="q10-n">02</span><b>范围边界</b><p>这期哪些做，哪些明确不做</p></div>
+        <div class="q10-i rv"><span class="q10-n">03</span><b>接管程度</b><p>全自动、人机协作，还是仅辅助</p></div>
+        <div class="q10-i rv"><span class="q10-n">04</span><b>话术红线</b><p>什么不能说，什么不能承诺</p></div>
+        <div class="q10-i rv"><span class="q10-n">05</span><b>转人工规则</b><p>什么情况必须转真人，转给谁</p></div>
+        <div class="q10-i rv"><span class="q10-n">06</span><b>系统对接</b><p>接哪些系统，谁给接口</p></div>
+        <div class="q10-i rv"><span class="q10-n">07</span><b>知识来源</b><p>资料谁提供，多久更新</p></div>
+        <div class="q10-i rv"><span class="q10-n">08</span><b>数据合规</b><p>数据能不能用，存在哪，谁可见</p></div>
+        <div class="q10-i rv"><span class="q10-n">09</span><b>决策对接</b><p>谁拍板，日常找谁，出事找谁</p></div>
+        <div class="q10-i rv"><span class="q10-n">10</span><b>时间验收</b><p>何时要结果，灰度怎么放</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════ 三个阶段 · 各上什么人 ════════ -->
+  <section class="sec pad" id="fde-how">
+    <div class="wrap">
+      <div class="sec-top rv">
+        <div>
+          <span class="sec-eyebrow">一个项目三个阶段</span>
+          <h2><span class="nwk">诊断、共建、落地，</span><span class="nwk"><span class="hl"><span>各上什么人</span></span></span></h2>
+        </div>
+        <p class="sub">懂业务的人管业务，工程的事交给工程师。三个阶段换的是配合的人，负责的 FDE 不换。</p>
+      </div>
+      <div class="pp-cards c3">
+        <div class="pp-card rv"><small>阶段一 · 诊断</small><h3>把这门生意摸清楚</h3><p>客户的流程、知识库、整条业务链路：怎么获客，怎么转化，卡在哪个环节。</p><p class="who"><b>谁上</b>懂这个行业的业务专家，到客户业务现场 3–5 天</p></div>
+        <div class="pp-card rv rv-d1"><small>阶段二 · 共建</small><h3>把 Agent 搭起来，内部先测</h3><p>用产品基建搭出业务 Agent，接上现有系统，句子守护拿历史数据考过再上岗。</p><p class="who"><b>谁上</b>业务专家和 FDE 一起，研发在后方支持</p></div>
+        <div class="pp-card rv rv-d2"><small>阶段三 · 落地</small><h3>和客户一起做 AB Test</h3><p>AI 组和对照组只差用不用 AI。整条链路逐环节比数据，全程留痕。</p><p class="who"><b>谁上</b>FDE 和客户的业务团队</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════ 现场的做法做回产品 ════════ -->
+  <section class="sec pad">
+    <div class="wrap">
+      <div class="sec-top rv">
+        <div>
+          <span class="sec-eyebrow">做回产品</span>
+          <h2><span class="nwk">现场做出来的做法，</span><span class="nwk"><span class="hl warm"><span>做回产品里</span></span></span></h2>
+        </div>
+        <p class="sub">FDE 在一家企业做成的岗位，做法留在产品里。同类岗位的下一家企业直接用，不用从头搭。</p>
+      </div>
+      <div class="fde-duo rv rv-d1" style="margin:0 auto">
+        <div class="duo-card b">
+          <div class="duo-hd"><span class="duo-ic"><i class="fa-solid fa-compass"></i></span><h4>FDE 带着产品到现场</h4><span class="duo-tag">现场</span></div>
+          <p>资料导进句子懂行，现有系统用句子 CLI 接上，业务 Agent 在 Mio Builder 里搭出来，句子守护考过再上岗。</p>
+        </div>
+        <div class="duo-card o">
+          <div class="duo-hd"><span class="duo-ic"><i class="fa-solid fa-code"></i></span><h4>研发在同一家公司</h4><span class="duo-tag">产品</span></div>
+          <p>现场遇到的问题，由同一家公司的研发来改。六个产品基建，每一个都是在现场遇到问题之后做出来的。</p>
+        </div>
+      </div>
+      <p class="fde-duo-note rv rv-d2">每个项目的做法沉淀成技能，线上错例每晚回流成测试用例，回归全部通过才发布新版本。</p>
+    </div>
+  </section>
+
+  <!-- ════════ 收尾 ════════ -->
   <section class="sec pad">
     <div class="wrap">
       <div class="fde-punch rv">
         <div class="h">让 FDE 团队进场，把 AI 跑进你的业务</div>
-        <div class="s">从一个 AI 角色起步，逐步扩展到多个 Agent。简单角色<b>最快 1 天</b>上岗，复杂角色 90 天。</div>
+        <div class="s">先在一个岗位上跑通，再扩到更多岗位。<b>最快 1 天</b>，从立项到员工上岗。</div>
       </div>
     </div>
   </section>
@@ -371,7 +406,7 @@
     <div class="wrap cta-inner">
       <div class="rv">
         <h2>让 FDE 团队进场，<br/>把 AI 跑进你的<span class="acc">业务</span>。</h2>
-        <p class="sub">从一个 AI 角色起步，逐步扩展到多个 Agent。简单角色最快 1 天上岗，复杂角色 90 天。</p>
+        <p class="sub">先在一个岗位上跑通，再扩到更多岗位。最快 1 天，从立项到员工上岗。</p>
         <div class="cta-actions">
           <button type="button" class="btn btn-blue btn-lg ar-host" onclick="openContact('FDE·底部CTA·预约演示')">
             预约演示
@@ -380,9 +415,9 @@
         </div>
       </div>
       <div class="cta-stats">
-        <div class="cta-stat rv" style="--ac:#4338CA"><div class="csv">先搞懂这门生意</div><div class="csl">不是先装软件，而是先与客户梳理清楚业务、流程与症结</div></div>
-        <div class="cta-stat rv rv-d1" style="--ac:#0D9488"><div class="csv">按结果交付</div><div class="csl">衡量标准是客户的转化和人效有没有改善</div></div>
-        <div class="cta-stat rv rv-d2" style="--ac:#6366F1"><div class="csv">能力回流产品</div><div class="csl">做一次，卖多次。上一个客户踩的坑，成了下一个 FDE 进场的杠杆</div></div>
+        <div class="cta-stat rv" style="--ac:#4338CA"><div class="csv">对业务指标负责</div><div class="csl">按结果交付，衡量标准是客户的转化和人效有没有改善</div></div>
+        <div class="cta-stat rv rv-d1" style="--ac:#0D9488"><div class="csv">同一个人跟到底</div><div class="csl">从启动会到上线运营，中间不换人交接</div></div>
+        <div class="cta-stat rv rv-d2" style="--ac:#6366F1"><div class="csv">做法做回产品</div><div class="csl">一家企业做成的岗位，同类岗位的下一家直接用</div></div>
       </div>
     </div>
   </section>
@@ -390,6 +425,6 @@
 </main>
 <div id="site-footer"></div>
 <script>window.SITE_REL='';window.PAGE_CTX={entity:'fde',type:'page',title:'FDE 交付结果'};</script>
-<script src="assets/site.js?v=20261216b"></script>
+<script src="assets/site.js?v=20261217"></script>
 </body>
 </html>
