@@ -179,3 +179,13 @@
   .rsi-loop ol{grid-template-columns:1fr 1fr}
   .cases{grid-auto-columns:76%}
 }
+
+/* —— Mio Tag 记忆：两个来源 —— */
+.mem-h{font-size:clamp(20px,2vw,26px);font-weight:840;letter-spacing:-.02em;margin-top:clamp(32px,4vw,52px)}
+.mem-sub{font-size:15px;line-height:1.75;color:var(--ink-2);margin-top:8px;max-width:62ch}
+.mem-bar{display:grid;grid-template-columns:1fr 1.4fr 7fr;margin-top:18px;border-radius:12px;overflow:hidden;font-size:13px;font-weight:700;color:#fff}
+.mem-bar span{padding:10px 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mem-bar span:nth-child(1){background:#94A3B8}.mem-bar span:nth-child(2){background:var(--blue-deep)}.mem-bar span:nth-child(3){background:var(--blue)}
+.mem-cards{margin-top:14px !important}
+.mem-cards .pp-list{margin-top:10px}
+@media(max-width:640px){.mem-bar{grid-template-columns:1fr;font-size:12.5px}.mem-bar span{white-space:normal}}
