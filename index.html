@@ -4,14 +4,14 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <title>句子互动 · 为企业部署会持续进化的 AI 员工</title>
-<meta name="description" content="句子互动为企业部署会持续进化的 AI 员工：六个产品基建加一支 FDE 团队，AI 员工接手公司运行的各个环节，边干边学，越干越懂这家企业。1000+ 大型企业客户。" />
+<meta name="description" content="句子互动为企业部署会持续进化的 AI 员工：六个产品基建加一支 FDE 团队，AI 员工接手公司运行的各个环节，边干边学，越干越懂这家企业。1000+ 企业客户。" />
 <meta name="facebook-domain-verification" content="mdzexyil6q7yndj65vpyusmvque7t9" />
 <link rel="icon" href="logo.png" />
-<link rel="stylesheet" href="assets/product.css?v=20261217" />
+<link rel="stylesheet" href="assets/product.css?v=20261218" />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="句子互动 · 为企业部署会持续进化的 AI 员工" />
-<meta property="og:description" content="为企业部署会持续进化的 AI 员工。AI 员工接手公司运行的各个环节，边干边学，越干越懂这家企业。1000+ 大型企业客户。" />
+<meta property="og:description" content="为企业部署会持续进化的 AI 员工。AI 员工接手公司运行的各个环节，边干边学，越干越懂这家企业。1000+ 企业客户。" />
 <style>
   /* ============================================================
      句子互动 · 首页
@@ -146,6 +146,18 @@
   .nav-burger{display:none;background:none;border:0;padding:6px;margin-right:-6px;color:var(--ink);line-height:0}
   .nav-burger svg{width:26px;height:26px;display:block}
   .nav-burger .bg-close{display:none}
+  /* 1241–1500：八个菜单项放得下，收紧间距，不折行 */
+  .nav-right{flex-shrink:0}
+  .nav-cta,.nav-login,.nav .jzab-trigger{white-space:nowrap}
+  @media(min-width:1241px) and (max-width:1500px){
+    .nav .brand small{display:none}
+    .nav-links{gap:clamp(8px,1vw,16px)}
+    .nav-item > a,.nav-item > button{font-size:14px}
+    .nav-right{gap:8px}
+    .nav-cta{padding:9px 14px}
+    .nav-login{padding:8px 12px}
+    .nav .jzab-kbd{display:none}
+  }
   @media(max-width:1240px){
     .nav-links,.nav-right .nav-login{display:none}
     .nav-burger{display:inline-flex;align-items:center}
@@ -2279,7 +2291,7 @@ document.addEventListener('DOMContentLoaded',function(){
     <div class="cta-stats">
       <div class="cta-stat rv" style="--ac:#4338CA"><div class="csv cu" data-count="1" data-prefix="最快 " data-suffix=" 天">最快 1 天</div><div class="csl">从立项到员工上岗</div></div>
       <div class="cta-stat rv rv-d1" style="--ac:#14B8A6"><div class="csv">越干越懂</div><div class="csl">学到的东西存在句子懂行，归企业自己</div></div>
-      <div class="cta-stat rv rv-d2" style="--ac:#6366F1"><div class="csv cu" data-count="1000" data-suffix="+">1000+</div><div class="csl">大型企业客户验证过的部署能力</div></div>
+      <div class="cta-stat rv rv-d2" style="--ac:#6366F1"><div class="csv cu" data-count="1000" data-suffix="+">1000+</div><div class="csl">企业客户验证过的部署能力</div></div>
     </div>
   </div>
 </section>
@@ -3790,9 +3802,9 @@ if(!sessionStorage.getItem('intro_shown')){
 })();
 </script>
 <!-- 全站对话层（AI-native 大改核心） -->
-<script src="assets/analytics.js?v=20261217" defer></script>
+<script src="assets/analytics.js?v=20261218" defer></script>
 <script src="assets/contact-qr.js?v=20261211" defer></script>
 <script>window.SITE_REL='';window.PAGE_CTX=null;</script>
-<script src="assets/askbar.js?v=20261217" defer></script>
+<script src="assets/askbar.js?v=20261218" defer></script>
 </body>
 </html>

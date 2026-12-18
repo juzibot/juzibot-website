@@ -132,7 +132,19 @@
   .nav-burger{display:none;background:none;border:0;padding:6px;margin-right:-6px;color:var(--ink);line-height:0}
   .nav-burger svg{width:26px;height:26px;display:block}
   .nav-burger .bg-close{display:none}
-  @media(max-width:1400px){
+  /* 1241–1500：八个菜单项放得下，收紧间距，不折行 */
+  .nav-right{flex-shrink:0}
+  .nav-cta,.nav-login,.nav .jzab-trigger{white-space:nowrap}
+  @media(min-width:1241px) and (max-width:1500px){
+    .nav .brand small{display:none}
+    .nav-links{gap:clamp(8px,1vw,16px)}
+    .nav-item > a,.nav-item > button{font-size:14px}
+    .nav-right{gap:8px}
+    .nav-cta{padding:9px 14px}
+    .nav-login{padding:8px 12px}
+    .nav .jzab-kbd{display:none}
+  }
+  @media(max-width:1240px){
     .nav-links,.nav-right .nav-login{display:none}
     .nav-burger{display:inline-flex;align-items:center}
     .nav.menu-open{background:rgba(255,255,255,.98);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
