@@ -189,3 +189,27 @@
 .mem-cards{margin-top:14px !important}
 .mem-cards .pp-list{margin-top:10px}
 @media(max-width:640px){.mem-bar{grid-template-columns:1fr;font-size:12.5px}.mem-bar span{white-space:normal}}
+
+/* —— Mio Tag 记忆：每晚复盘六步、配图、一条记忆 —— */
+.mem-steps{list-style:none;counter-reset:m;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,1.4vw,18px);margin-top:18px}
+.mem-steps li{counter-increment:m;background:#fff;border:1px solid var(--line);border-radius:var(--radius-sm);padding:16px 18px;font-size:14.5px;line-height:1.7;color:var(--ink-2);box-shadow:var(--shadow-soft)}
+.mem-steps li b{display:block;font-size:16.5px;font-weight:820;color:var(--ink);margin-bottom:4px}
+.mem-steps li b::before{content:counter(m) " · ";color:var(--blue)}
+.mem-figs{display:grid;grid-template-columns:1.55fr 1fr;gap:clamp(16px,2vw,28px);margin-top:clamp(20px,2.4vw,32px);align-items:start}
+.mem-figs figure{margin:0;min-width:0}
+.mem-figs figcaption{font-size:14.5px;line-height:1.7;color:var(--ink-2);margin-top:12px}
+.mem-figs figcaption b{color:var(--ink)}
+.mem-figs figcaption .pp-cap{display:block;margin-top:6px}
+.mem-rec{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(18px,2vw,26px);box-shadow:0 1px 2px rgba(14,20,48,.05),0 30px 60px -30px rgba(67,56,202,.30)}
+.mem-rec-q{font-size:16.5px;font-weight:750;line-height:1.6;color:var(--ink);background:var(--blue-50);border-left:3px solid var(--blue);border-radius:8px;padding:12px 14px}
+.mem-rec dl{margin-top:12px}
+.mem-rec dl div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;padding:9px 2px;border-bottom:1px dashed var(--line);font-size:14px;line-height:1.6}
+.mem-rec dl div:last-child{border-bottom:0}
+.mem-rec dt{color:var(--ink-3);font-weight:650}
+.mem-rec dd{color:var(--ink-2);margin:0}
+.mem-rec dd i{font-style:normal;font-weight:700;color:var(--blue);background:var(--blue-50);border-radius:6px;padding:2px 9px}
+@media(max-width:860px){.mem-steps{grid-template-columns:1fr 1fr}.mem-figs{grid-template-columns:1fr}}
+@media(max-width:640px){.mem-steps{grid-template-columns:1fr}.mem-rec dl div{grid-template-columns:92px minmax(0,1fr)}}
+.mem-figs-r{min-width:0}
+.mem-facts{margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+.mem-facts li b{color:var(--ink)}
