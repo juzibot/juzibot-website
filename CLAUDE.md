@@ -48,8 +48,9 @@ When adding a workforce page, the fastest correct path is to **copy an existing 
 
 ## Product & role vocabulary
 
-Seven products, each with a body-part metaphor — use these exact names in copy:
-Mio·AI 办公搭子（2026-09 改名，旧名对照见 `juzibot-redlines` skill，仓库里不再出现旧名；页面 `products/mio.html`，旧 `canmou.html` 只留跳转桩；2026-09-21 起所有产品列表 Mio 排第一）、秒回·工作台、秒懂·大脑、守护·主管、懂行·记忆、CLI·手、制造·地基。
+Six product infra (2026-12, replaces the old seven-product lineup and the body-part metaphors — do not write 大脑 / 手 / 记忆 / 主管 / 地基 any more). Use these exact names, in this order:
+Mio·AI 办公搭子（`products/mio.html`）、Mio Tag·工作群里的 AI 同事（`mio-tag.html`）、Mio Builder·智能体运行时（`mio-builder.html`）、句子 CLI·连接（`cli.html`）、句子懂行·公司智脑（`dongxing.html`）、句子守护·全程把关（`shouhu.html`）。The six-infra diagram (`.ix`) and the new product-page blocks (`.pp-*`) live in `assets/product.css`.
+句子秒懂、句子制造 are no longer products: `miaodong.html` / `zhizao.html` are redirect stubs to Mio Builder. 句子秒回 keeps its page (`miaohui.html`) but is not in the product menu. One-line company intro: 「为企业部署会持续进化的 AI 员工」. Say RSI / 自我学习 / 自我进化, never 「做梦」.
 Seven AI workforce roles: 销售（sales）、导购（marketing）、客服（service）、社工/调解员（government）、理财顾问（finance）、HR（hr）、GEO 优化师（geo）. GEO 优化师 is the only one without an "AI" prefix — it's framed as "AI 时代的 SEO"（生成式引擎优化）, deliberately standing out in the menu.
 
 ## Copy & naming rules
