@@ -213,3 +213,13 @@
 .mem-figs-r{min-width:0}
 .mem-facts{margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
 .mem-facts li b{color:var(--ink)}
+
+/* —— Mio Tag 记忆：三种做法、评测数字 —— */
+.mem-why{margin-top:clamp(24px,3vw,36px) !important}
+.mem-why .pp-card.is-on{border-color:var(--blue);background:var(--blue-50)}
+.mem-why .pp-card.is-on small{color:var(--blue)}
+.mem-nums{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,1.4vw,18px);margin-top:18px}
+.mem-nums div{background:var(--blue-50);border-radius:var(--radius-sm);padding:14px 16px;min-width:0}
+.mem-nums b{display:block;font-size:clamp(20px,1.9vw,24px);font-weight:840;letter-spacing:-.02em;color:var(--blue-deep);white-space:nowrap}
+.mem-nums span{display:block;font-size:13.5px;line-height:1.6;color:var(--ink-2);margin-top:4px}
+@media(max-width:860px){.mem-nums{grid-template-columns:1fr 1fr}}
