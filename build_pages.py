@@ -107,7 +107,7 @@ def footer_html(rel):
       </div>
     </div>
     <div class="footer-bottom">
-      <div>Copyright © 2019 北京句子互动科技有限公司　京ICP备19049435号-1　京公网安备 11010802033527号</div>
+      <div>Copyright © 2019 北京句子互动科技有限公司　<a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">京ICP备19049435号-1</a>　京公网安备 11010802033527号</div>
       <div>为企业部署 AI 员工</div>
     </div>
   </div>
